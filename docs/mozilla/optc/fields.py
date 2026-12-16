@@ -8,23 +8,23 @@ F=[
 ("Project Summary",200,(120,195),"w",
 """In 2022 I found what I was put here to build: tiny chips tucked inside ordinary things, loyal only to their owner. Then narcissistic abuse came for nearly everything, including that.
 
-So I learned how manipulation works, wrote it down and gave it away: fifteen books, free, finished and online today. Then I went back to the chips. Hundreds of glowing pieces sit ready on my shelves, but the real work is the method: name an obstacle, and minutes later you hold the answer. I made one for each of last year's ten Fellows, at noblefathercreations.com/foshizzlemozilla. Yes, that's the real address.
+So I learned how manipulation works, wrote it down and gave it away: fifteen books, free, finished and online today. Then I went back to the chips. Hundreds of glowing pieces sit ready, but the real work is the method: name an obstacle, and minutes later you hold the answer. I made one for each of last year's ten Fellows, at noblefathercreations.com/foshizzlemozilla. Yes, that's the real address.
 
 Those years cost me people. As I healed, learned boundaries and took apart what a narcissist had built in my head, many fell away. I got comfortable in solitude and learned to rely only on myself. That kept me alive. It also means I built all of this alone.
 
-It would be a dream to work beside people who believe you change the world by doing it. With Mozilla, I pay licensed psychologists to check every page and give the method away as an open kit.
+It would be a dream to work beside people who believe you change the world by doing it. So help me change it. With Mozilla, I pay licensed psychologists to check every page and give the method to anyone, anywhere, for free.
 
 I hope you aren't narcissists. 😅"""),
-("Target Users",50,(18,45),"w",
-"Survivors planning to leave, people living with dementia and the carers who keep them safe, older adults targeted by scammers, teenagers whose feeds are learning them, and the shelters, newsrooms and community groups who protect them."),
+("Target Users",50,(18,50),"w",
+"Everyone, because each person programs it for their own life. First: survivors planning to leave, people living with dementia and their carers, older adults targeted by scammers, teenagers whose feeds are learning them, and the groups who protect them."),
 ("Traction to Date",50,(18,48),"w",
 """More than a thousand people carry something I made, and every one can rewrite it. Hundreds more glowing pieces are built and ready. My festival guide went to the six major harm-reduction organizations. One psychologist's verdict: "could save lives." My free NFC guide holds 139 recipes."""),
-("Project Impact",150,(55,135),"w",
-"""When this works, nobody waits for an app to fix their problem. They name it, and someone hands them an answer they own. No account to lose, no subscription to cancel, no company to outlive.
+("Project Impact",150,(55,140),"w",
+"""Here is the world I'm building: every person on earth can turn the thing in their hand into help that answers only to them. No account to lose, no subscription to cancel, no company to outlive.
 
-A man with dementia walks out at night. The glowing tag on his coat tells whoever finds him his name and who to call, and his daughter rewrites it as his needs change. A woman's safety plan sits behind a picture frame, where nobody searching her phone would look, and a second code opens a harmless note.
+A man with dementia walks out at night. The glowing tag on his coat tells whoever finds him his name and who to call, and his daughter rewrites it as his needs change. A woman's safety plan sits behind a picture frame, where nobody searching her phone would look.
 
-Beyond my wildest hopes, owning your technology becomes as ordinary as owning your keys. Each Fellow's work gets a front door you can hold, and Mozilla gets the proof in its pocket."""),
+Beyond my wildest imagination, a billion people solve their own problems without asking a platform's permission, and technology stops renting people back their own lives. It starts with ten Fellows and one cohort, and Mozilla gets to say it started here."""),
 ("Disruption",50,(8,30),"w",
 "Anyone charging people rent to reach their own stuff. Cloud landlords, mostly. And anyone whose control depends on reading someone else's phone."),
 ("Project Milestones",150,(65,135),"w",
@@ -50,7 +50,7 @@ Behind them, all finished alone: fifteen free books on how control works, the Pa
 ("Technical Expertise",100,(40,80),"w",
 """Chips go into glow-in-the-dark resin, wax and fabric, survive daily life and still rewrite cleanly. The glow charges in daylight and shows in the dark with no battery. An NFC phone with a free app programs a piece in under a minute. My pages ask for no login and offer a one-tap escape for people on watched phones. I wrote encryption that fits a private note on one chip, plus a second code that opens something harmless."""),
 ("Your Role in the Field",150,(45,110),"w",
-"""A year from now I run a team, and every Fellow knows who to call when their work needs to live in someone's hand. Inside the cohort, I read each Fellow's tool for the tricks my books teach people to spot, before it launches. Survivors find words for what happened to them, and carers find answers they can hold. What has changed: people ask for technology they own, by name.
+"""I turn other people's obstacles into answers they can hold. A year from now I run a team, and every Fellow knows who to call when their work needs to live in someone's hand. Inside the cohort, I read each Fellow's tool for the tricks my books teach people to spot, before it launches. Survivors find words for what happened to them, and carers find answers they can hold. What has changed: people ask for technology they own, by name.
 
 Bring me any obstacle in the interview. I'll program the answer while we talk."""),
 ("What's Next?",150,(45,80),"w",

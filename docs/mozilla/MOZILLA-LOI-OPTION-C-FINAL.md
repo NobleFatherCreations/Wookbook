@@ -1,57 +1,17 @@
-# Mozilla 2027/28 LOI: Option C, FINAL (v6, submit this one)
+# Mozilla 2027/28 LOI: Option C, FINAL (v7, submit this one)
 
-Track II, Independent Fellow. Due Thu Dec 17, 2026, 11:59 PM PT. Submit by 6 PM PT.
-The text comes from `docs/mozilla/optc/fields.py`; the previous version is kept as `fields-v5.py`. After the last edit, all 17 fields passed `gate.py`. Every field also fits under Mozilla's limits even if their counter splits hyphenated words and URLs into separate words. The closest is Experience, at 144 of 150 words in that worst case.
+Source: `docs/mozilla/optc/fields.py` (v6 kept as `fields-v6.py`). After the last edit, all 17 fields pass `gate.py`, and they still fit Mozilla's limits even if their counter splits hyphenated words and URLs into separate words. The before-submit checklist is unchanged from v6, which also covers the 310/335 menu label on the Decoder page.
 
-## Must be true before you press Submit
+## v7 changes (owner order 34)
 
-1. The Cloudflare beacon is gone from every page.
-2. The ten Fellow pieces and videos, and the intro, are on the live /foshizzlemozilla page.
-3. The Pattern Decoder and the NFC guide are under CC BY-SA.
-4. The psychologist has agreed to be quoted ("could save lives").
-5. The TikTok link replaces `[TikTok]`.
-6. The note tool's text box is capped to what fits on one chip.
-7. **New:** the live Decoder page contradicts itself. It says "All 335 tactics" in one place and "310 tactics, decoded" in its menu. The letter says 335. Change the menu label to 335.
-8. You've rehearsed the interview offer once, with a phone, the free app and a box of pieces.
+- **Target Users** now opens with "Everyone, because each person programs it for their own life," then names the first groups. Mozilla asks for "specific people or communities", so an answer of only "everyone" fails their question. Leading with everyone and following with who comes first gives both.
+- **Impact** opens with the world being built ("every person on earth…"). It ends with the wildest-imagination line the field asks for: "a billion people solve their own problems without asking a platform's permission, and technology stops renting people back their own lives". The last line is "Mozilla gets to say it started here."
+- **Summary:** the cohort dream now asks for help directly: "So help me change it." It ends with giving the method "to anyone, anywhere, for free."
+- **Role** opens with who you are: "I turn other people's obstacles into answers they can hold."
 
-## The six final changes, and why
+## Why the bold lines had been lost
 
-| Field | Before | After | Why |
-|---|---|---|---|
-| One-Liner | "an object that solves it, answers only to you" | "an object that carries the answer, obeys only you" | A chip can't solve every obstacle, but it can carry the answer. That claim is true for any obstacle you're offered, so it survives a skeptic. "Obeys" is stronger than "answers to" and no longer repeats "answer" |
-| Summary | "the real product is the method" | "the real work is the method" | "Product" sounds like a sales pitch to a charitable funder. "Work" puts the value in the skill, which is your point |
-| Summary | "Last year's ten Fellows each got one" | "I made one for each of last year's ten Fellows" | The old line said they already had them, but Milestones says they receive them at kick-off. A reviewer who spots that stops trusting everything else |
-| Experience | "programming one pendant three times live" | "…in real time" | A recorded video isn't live. "In real time" is true and makes the same promise of no cuts |
-| Technical | "glowing resin, wax and fabric" | "glow-in-the-dark resin, wax and fabric" | Only the resin glows. The old wording said the wax and fabric glow too |
-| AI disclosure | "which I tried on phones myself" | "which I tested on real phones" | Removes a second "myself" in two sentences, and "tested" is the accurate verb |
-
-Every other word is unchanged from v5, which had already passed two critique rounds and Mozilla's tests.
-
-## Am I 100% sure?
-
-**I'm sure of the words. The facts are only safe once you've done the list above.**
-
-- **Checked this turn:**
-  - every field is inside its limit, even with the worst-case count;
-  - no em dashes, no banned words, no images reused from Options A and B;
-  - every field answers Mozilla's exact question;
-  - nothing contradicts anything else (the "got one" problem was the last one);
-  - the 335 and 139 figures match what is published.
-- **True only once you act:** the eight items above. If any of those fails, a reviewer who checks will find a false sentence. That is the one way this letter loses on its own merits.
-- **Can't be checked from here:** how a reviewer takes the humour. The closing line and the "cheating" joke are a deliberate bet. They are what make the letter unforgettable, and the cohort passage before the closing line earns it. If you want less risk, the softer line is below. I'd keep the emoji.
-
-## Why this is the final shape
-
-- **One idea, said once per field.** Name an obstacle, hold the answer, and it obeys only you. Each field adds one new proof instead of repeating the pitch.
-- **Words carry it without the click.** A reader who never clicks still gets:
-  - the method;
-  - the stock that's ready;
-  - three Fellow pieces in plain words;
-  - two human cases: the dementia coat tag and the safety plan behind a picture frame;
-  - an offer to prove it in the interview.
-- **The link is a reward, not a chore.** It's in Summary, Experience and the Builder Profile, and twice it arrives with a joke.
-- **Every bold sentence can be shown on request.** That is what keeps the confidence from reading as arrogance. The humbling lines stay: built alone, people fell away, "I'm the survivor. They're the experts."
-- **It ends on you, not the pitch.** The last thing they read in the Summary is a joke that only you could write, from a story only you could tell.
+Each critique round asked "can this be checked?" and cut or softened whatever couldn't. That is right for facts. It was wrong for vision, which can't be checked by its nature, and Impact is the one field where Mozilla asks for "beyond your wildest imagination". The rounds also added proof examples into the spaces the vision lines had left. That pulled v5 and v6 back toward the dense, list-of-examples style of Option A. v7 keeps every fact and puts the vision back where it belongs.
 
 ---
 
@@ -69,33 +29,33 @@ Yours to Rewrite: Technology That Answers to You
 
 Name any obstacle and within minutes I hand you an object that carries the answer, obeys only you and changes whenever you say.
 
-### Project Summary  (193/200 words)
+### Project Summary  (195/200 words)
 
 In 2022 I found what I was put here to build: tiny chips tucked inside ordinary things, loyal only to their owner. Then narcissistic abuse came for nearly everything, including that.
 
-So I learned how manipulation works, wrote it down and gave it away: fifteen books, free, finished and online today. Then I went back to the chips. Hundreds of glowing pieces sit ready on my shelves, but the real work is the method: name an obstacle, and minutes later you hold the answer. I made one for each of last year's ten Fellows, at noblefathercreations.com/foshizzlemozilla. Yes, that's the real address.
+So I learned how manipulation works, wrote it down and gave it away: fifteen books, free, finished and online today. Then I went back to the chips. Hundreds of glowing pieces sit ready, but the real work is the method: name an obstacle, and minutes later you hold the answer. I made one for each of last year's ten Fellows, at noblefathercreations.com/foshizzlemozilla. Yes, that's the real address.
 
 Those years cost me people. As I healed, learned boundaries and took apart what a narcissist had built in my head, many fell away. I got comfortable in solitude and learned to rely only on myself. That kept me alive. It also means I built all of this alone.
 
-It would be a dream to work beside people who believe you change the world by doing it. With Mozilla, I pay licensed psychologists to check every page and give the method away as an open kit.
+It would be a dream to work beside people who believe you change the world by doing it. So help me change it. With Mozilla, I pay licensed psychologists to check every page and give the method to anyone, anywhere, for free.
 
 I hope you aren't narcissists. 😅
 
-### Target Users  (36/50 words)
+### Target Users  (39/50 words)
 
-Survivors planning to leave, people living with dementia and the carers who keep them safe, older adults targeted by scammers, teenagers whose feeds are learning them, and the shelters, newsrooms and community groups who protect them.
+Everyone, because each person programs it for their own life. First: survivors planning to leave, people living with dementia and their carers, older adults targeted by scammers, teenagers whose feeds are learning them, and the groups who protect them.
 
 ### Traction to Date  (46/50 words)
 
 More than a thousand people carry something I made, and every one can rewrite it. Hundreds more glowing pieces are built and ready. My festival guide went to the six major harm-reduction organizations. One psychologist's verdict: "could save lives." My free NFC guide holds 139 recipes.
 
-### Project Impact  (124/150 words)
+### Project Impact  (126/150 words)
 
-When this works, nobody waits for an app to fix their problem. They name it, and someone hands them an answer they own. No account to lose, no subscription to cancel, no company to outlive.
+Here is the world I'm building: every person on earth can turn the thing in their hand into help that answers only to them. No account to lose, no subscription to cancel, no company to outlive.
 
-A man with dementia walks out at night. The glowing tag on his coat tells whoever finds him his name and who to call, and his daughter rewrites it as his needs change. A woman's safety plan sits behind a picture frame, where nobody searching her phone would look, and a second code opens a harmless note.
+A man with dementia walks out at night. The glowing tag on his coat tells whoever finds him his name and who to call, and his daughter rewrites it as his needs change. A woman's safety plan sits behind a picture frame, where nobody searching her phone would look.
 
-Beyond my wildest hopes, owning your technology becomes as ordinary as owning your keys. Each Fellow's work gets a front door you can hold, and Mozilla gets the proof in its pocket.
+Beyond my wildest imagination, a billion people solve their own problems without asking a platform's permission, and technology stops renting people back their own lives. It starts with ten Fellows and one cohort, and Mozilla gets to say it started here.
 
 ### Disruption  (22/50 words)
 
@@ -131,9 +91,9 @@ Behind them, all finished alone: fifteen free books on how control works, the Pa
 
 Chips go into glow-in-the-dark resin, wax and fabric, survive daily life and still rewrite cleanly. The glow charges in daylight and shows in the dark with no battery. An NFC phone with a free app programs a piece in under a minute. My pages ask for no login and offer a one-tap escape for people on watched phones. I wrote encryption that fits a private note on one chip, plus a second code that opens something harmless.
 
-### Your Role in the Field  (84/150 words)
+### Your Role in the Field  (94/150 words)
 
-A year from now I run a team, and every Fellow knows who to call when their work needs to live in someone's hand. Inside the cohort, I read each Fellow's tool for the tricks my books teach people to spot, before it launches. Survivors find words for what happened to them, and carers find answers they can hold. What has changed: people ask for technology they own, by name.
+I turn other people's obstacles into answers they can hold. A year from now I run a team, and every Fellow knows who to call when their work needs to live in someone's hand. Inside the cohort, I read each Fellow's tool for the tricks my books teach people to spot, before it launches. Survivors find words for what happened to them, and carers find answers they can hold. What has changed: people ask for technology they own, by name.
 
 Bring me any obstacle in the interview. I'll program the answer while we talk.
 
