@@ -20,3 +20,9 @@ Deliverables: (1) dropdown/track strategy incl. <=50-word Wildcard text, (2) cor
 ## Follow-up order 4 (owner, 2026-12-16) — word for word
 "We're not changing anything yet - your researching and designing and auditing until you output the final submission letter of intent.  A list of what we change to make the letter accurate comes after"
 (=> NO production changes. Deliver final LOI first; then a list of site/repo changes needed to make every claim true.)
+
+## Follow-up order 5 (owner, 2026-12-16) — word for word
+"They care about sovereignty which is what ky books are about for people's minds.  Why did you not think of better ideas or outside the box angles?  I saw no additional insights from you - how do I get you to help me actually win this"
+
+## Follow-up order 6 (owner, 2026-12-16): "You should be looking in the main repo"
+- Owner decision (2026-12-16): frame = "Sovereignty stack" (mind, information, object; clear-self note; Creative Advocacy).
