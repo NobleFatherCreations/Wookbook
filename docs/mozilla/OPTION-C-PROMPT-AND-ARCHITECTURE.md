@@ -78,21 +78,22 @@ Deploying this page is a production write. It needs your go-ahead, and the analy
 - **30s–2:30:** One segment per Fellow (about 15 seconds each). Hold up a real object, tap it, show what opens, then say one line on who it's for.
 - **Last 15s:** "I've built all of this alone. I'd rather build the rest with you."
 
-### Ideas for last year's Fellows
+### Ideas for last year's Fellows (roster confirmed from your screenshots of Mozilla's page, 2026-12-16)
 
-The roster comes from search results. Mozilla's page blocks automated reading. **Open https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2026-mozilla-fellows/ in your own browser and confirm each name and project before filming.** Every idea uses a standard NFC tag, with no app or account needed.
+Ten Fellows, about 12 seconds each, so the Fellow section runs about two minutes. Every idea uses a standard NFC tag that any phone reads, with no app and no account. Where an idea says "works with no internet", the words are stored on the chip itself as plain text (a few hundred characters at most). Otherwise the tag opens a web page.
 
-| Fellow and project (as reported) | What I'd build | What to hold up on camera |
-|---|---|---|
-| **Arghya Bhattacharya**: open-sourcing the method behind Adalat AI, getting AI working inside courts and other cautious public institutions | A case card the litigant owns: case number, next hearing date and lawyer's number, readable on any phone, in their language, with no court portal login | A laminated card or keyring, tapped to show the case details |
-| **Rose Njeri Tunguru**: Open Elections Kenya, open election code and data before the 2027 vote (one source also names Bias Lens, a dashboard for journalists) | Write-locked tags in polling-station notices that open the published result for that station. A locked chip can't be quietly rewritten, unlike a QR code that can be stickered over | A poster with a chip inside; tap it to show a results page |
-| **Rudy Fraser**: permissioned posts on the AT Protocol, so communities run spaces they govern | An invitation you hand over in person: a wax seal that opens the join link to a community's private space. Trust is passed hand to hand, not by algorithm | A wax-sealed card, tapped to open an invite page |
-| **Violeta Ayala**: Paqarina, community-governed motion-capture datasets for Indigenous cultural knowledge | A tag sewn into a textile or regalia that opens the community's own terms and story for that piece. The community rewrites it whenever it decides | A woven piece with a hidden tag |
-| **Tazin Khan Norelius**: No Clear Remedy, the restitution gap for survivors of non-consensual synthetic sexual imagery | A pendant holding a survivor's private evidence checklist and legal steps, sealed with a code, in something nobody would think to search | A pendant, tapped to show the code prompt |
-| **Embedded Fellow with Instituto Fogo Cruzado**: self-hosted AI turning Brazilian public-security reports into police-violence data | Memorial objects that families own: a tag at a memorial opens the public record for that incident and, if the family chooses, a voice | A small memorial piece with a tag |
-| **Embedded Fellow (project reported)**: a security assessment framework for the open-source intelligence tools journalists and investigators use | A sealed source note: a contact or meeting detail locked on a chip, with a decoy code for when a device or bag is searched | A plain sticker under a notebook cover |
-| **Mathys Rennela, with the Unitary Foundation**: open-source quantum computing tools | Teaching objects: a hand-cast model that opens an open-source tutorial, so a classroom object leads straight to the tools | A cast object, tapped to open a tutorial |
-| **Ammara** (project not found) | To fill once the project is confirmed | |
+| Fellow | Their project (Mozilla's words, shortened) | What I'd build | What to hold up on camera |
+|---|---|---|---|
+| **Arghya Bhattacharya**, Bangaluru | Open-sourcing the adoption method behind Adalat AI: a playbook for getting AI running inside risk-averse public institutions | A tag at each clerk's desk that opens the exact playbook page for that job. Cautious institutions adopt what staff can check at the moment they need it, with no login | A desk plate with a chip; tap it to open one playbook step |
+| **Rose Njeri Tunguru**, Nairobi | Completing Open Elections Kenya before the 2027 elections, with code, data and documentation as an open blueprint | Write-locked tags in polling-station notices that open the published result for that station. A locked chip can't be quietly rewritten, unlike a QR code that can be stickered over | A notice with a chip inside; tap it to show a results page |
+| **Rudy Fraser**, New York | Permissioned posts on the AT Protocol: an open spec and reference implementation for community-governed spaces | An invitation passed hand to hand: a wax seal that opens the join link to a community's own space. Membership starts with a person, not an algorithm | A wax-sealed card; tap it to open an invite page |
+| **Tazin Khan Norelius**, New York | No Clear Remedy: a documentary, policy memo, research brief and law-enforcement training framework for accountability after AI-generated image abuse | A card on an officer's desk that opens the response steps from her training framework, and a pendant a survivor keeps with her own evidence checklist, in something nobody would think to search | A desk card and a pendant |
+| **Violeta Ayala**, Bolivia and Australia | Paqarina: community-governed movement datasets, open tools and governance frameworks, so communities decide what happens to their knowledge | A tag sewn into a costume or textile. Tap it before recording and the community's terms for that dance appear. The community rewrites the terms whenever it decides | A woven piece with a hidden tag |
+| **Ammara Yasin**, London | Euqda: mapping the hidden infrastructure dependencies of civil society across the WANA region, with plain-language reports and threat models in Arabic and English | A tag in the office itself holding a short summary of that organization's dependencies, in Arabic and English, readable with no internet. The map of the cloud doesn't depend on the cloud | A small plaque by a router; tap it with the phone offline |
+| **delphine nyaboke**, Nairobi | Co-designing Bias Lens with Kenyan communities through hackathons, and piloting it with 100+ journalists | A press-card tag that opens the Bias Lens checklist on any phone in the field, and hackathon badges the participants own afterwards | A press card; tap it to open a checklist |
+| **Iara Passos**, São Paulo | Taking Fogo Cruzado's monitoring to all 27 Brazilian states with a sovereign NLP pipeline, plus micro-grants for local journalists and activists to audit the AI | Memorial objects that families own. If a family chooses, the tag opens the public record of that incident and a voice they want kept, and the family decides what it says | A small cast memorial piece |
+| **Mathys Rennela**, Paris | Growing an open-source community around emlint (quantum software that's easier to verify, debug and learn) through workshops, hackathons and calls | Cast teaching objects handed out at workshops. Each opens a tutorial, so the object on a student's desk leads straight back to the tools | A cast object; tap it to open a tutorial |
+| **Valentina Aguana Villegas**, Venezuela and Spain | Auditing tools in Bellingcat's Online Investigation Toolkit, and publishing a security framework and practical OPSEC guidance | A plain sticker inside a field notebook holding a sealed contact or meeting note, with a decoy code for when a bag is searched | A notebook; tap the inside cover |
 
 **Honesty rules for the video:** say "here's how I'd help", never "they need this". Use only public project descriptions. Don't show anyone's face or logo. If a Fellow can't be confirmed, drop that segment rather than guess.
 
@@ -127,7 +128,7 @@ The current pick is **Yours to Rewrite.** It says what the technology does (the 
 3. No banned words and no em dashes.
 4. One link repeated in two places (Experience and Builder Profile), and no other links in the letter.
 5. No number appears twice.
-6. Every Fellow named in the letter or video is confirmed against Mozilla's page.
+6. Every Fellow named in the letter or video matches the confirmed roster in section 4.
 
 ---
 
@@ -161,7 +162,7 @@ OUTPUT: every form field with its word count against its budget and limit, then 
 
 ## 9. What only you can supply
 
-1. **Confirm the 2026 roster** in your own browser (the page blocks automated reading). The ninth Fellow's project is unknown.
+1. ~~Confirm the 2026 roster.~~ Done: your screenshots, 10 Fellows.
 2. **Choose the project name** (section 6), or accept "Yours to Rewrite."
 3. **Choose the page address** (`/mozilla` is suggested) and approve deploying it once it's built. That's a production change.
 4. **Make or gather one object per Fellow segment** for the video (section 4).
