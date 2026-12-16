@@ -1,112 +1,126 @@
-# Mozilla 2027/28 LOI: Option C, final (v4)
+# Mozilla 2027/28 LOI: Option C, final (v5)
 
 Track II, Independent Fellow. Due Thu Dec 17, 2026, 11:59 PM PT. Aim to submit by 6 PM PT.
-Built from Option C v3 and the pasted "MASTER-FINAL" draft from another AI. Source of truth: `docs/mozilla/optc/fields.py` (previous version kept as `fields-v3.py`). Every field passed `gate.py` after the last edit: inside Mozilla's limit, no em dashes, no banned words, 6.2% phrase overlap with Options A and B.
+Source of truth: `docs/mozilla/optc/fields.py` (v4 kept as `fields-v4.py`). After the last edit, all 17 fields passed `gate.py`:
+- every field is inside Mozilla's limit;
+- no em dashes and no banned words;
+- 5.3% of three-word phrases overlap with Options A and B.
 
-## Not true yet (the letter says these are true)
+## Still to do before submitting (you said you're doing these)
 
-1. The ten Fellow pieces and videos plus the intro video exist. The One-Liner, Summary and Experience say "built". If they aren't done by 4 PM, use the fallback lines at the bottom.
-2. /foshizzlemozilla is live.
-3. The Cloudflare beacon is gone site-wide. Public benefit says the tools "collect nothing".
-4. CC BY-SA is on the Pattern Decoder and the NFC guide. Public benefit says "openly licensed" and "open to copy".
-5. The psychologist has agreed to be quoted ("could save lives").
-6. The TikTok link replaces `[TikTok]`.
-7. The note tool's text box is capped to what fits on a chip (about 238 bytes; it allows 600 today).
+1. **Remove the Cloudflare beacon from every page.** Public benefit says the tools "collect nothing".
+2. **Make the ten Fellow pieces and videos, plus the intro.** The letter says "built" in Summary and Experience.
+3. **Put /foshizzlemozilla live.**
+4. **Add CC BY-SA to the Decoder and the NFC guide.**
+5. **Get the psychologist's permission** for the "could save lives" quote.
+6. **Add the TikTok link.**
+7. **Cap the note tool's text box** to what fits on one chip.
+8. **New in v5: rehearse the interview offer.** Role now says "Bring me any obstacle in the interview. I'll program the answer while we talk." Before the interview, keep a phone, the free app and a box of pieces within reach, and practise once on someone else's obstacle.
 
-## The test this version was built to pass
+## What changed: the method is the project, the stock is the proof
 
-Your rule: the words have to win on their own, and the link is backup. Imagine a reviewer who reads 300 letters and never clicks anything. After reading, they should be able to say four things:
+Earlier versions sold objects. Your point is that the objects are the smaller half. The real offer is a method:
+1. Someone names an obstacle.
+2. In minutes there is a list of uses.
+3. A piece from your ready stock gets programmed with the best one.
 
-1. What the idea is: ordinary objects that hold whatever the owner chooses, answer to no one else, and change whenever the owner says.
-2. That it is real, because they read three of the Fellow pieces described in plain words.
-3. Why it matters: one example of a safety plan hidden where nobody looks, and one of an everyday family use.
-4. What they get in the cohort: someone who turns Fellows' work into objects people can hold, and who checks their tools for manipulation.
+That turns every claim into something you can show on request, so v5 leads with the method everywhere.
 
-Version 3 only got the reader to number 1 without the click. Version 4 gets them to all four.
+## Ten angles, new or revisited, and what each became
 
-## Review of the pasted draft: what I kept, what I cut, and why
+| # | Angle | Used? | Where |
+|---|---|---|---|
+| 1 | **The method is the product.** Name an obstacle, hold the answer in minutes | Yes, it leads | One-Liner, Summary, Current Role |
+| 2 | **The ready stock is the proof.** Hundreds of glowing pieces already built | Yes | Summary, Traction |
+| 3 | **Dementia and carers.** You can help today. The carer rewrites the tag as needs change, which is exactly where "rewritable" matters most | Yes | Target Users, Impact, Milestones (a dementia carer gets a veto; a memory-care pilot) |
+| 4 | **The glow does a job.** It charges in daylight, shows in the dark with no battery, and is findable at night by whoever finds the person | Yes | Technical, Impact |
+| 5 | **A MozFest obstacle booth.** Name yours, leave with a programmed piece. This is the "stunt into a campaign" Mozilla's Creative Advocacy track asks for | Yes | Milestones 4-6 |
+| 6 | **Give the method away**, as a free worksheet, so nobody needs you to do it. That is the strongest commons answer in the letter | Yes | Public benefit, Milestones 10-12 |
+| 7 | **The interview dare.** Bring any obstacle and I'll program the answer while we talk. It makes "words enough" checkable | Yes | Role |
+| 8 | **AI disclosure covers the method.** Claude lists uses fast; you choose, program and test. Saying it first turns a weakness into an honest strength | Yes | AI disclosure |
+| 9 | **The ten Fellow pieces reframed** as the method shown ten times, on the hardest problems Mozilla funded last year | Yes | Summary, Experience |
+| 10 | **Mozilla's own uses** (Firefox stickers, staff badges) | No | Cut. It spends words flattering the funder. The MozFest booth shows the same thing by doing it |
 
-**Kept, because it was better than what we had:**
-- Checking each Fellow's tool for manipulative design before launch. It answers Mozilla's cohort question with your own expertise, and nobody else can offer it. It now sits in Role.
-- The 139-recipe NFC guide. I confirmed the number in `workshop/nfcguide/index.html`. It now appears in Traction and the Builder Profile.
-- A second job for the Decoder, beyond reading: each tactic sits beside its look-alikes, so the Decoder reduces false accusations as well as spotting real ones. I confirmed 378 of 380 Decoder pages carry "compare look-alikes". This now sits in Public benefit.
-- An abuser angle in Disruption: "anyone whose control depends on reading someone else's phone."
-- Full links to the Decoder (/playbook) and the NFC guide (/nfc) in the Builder Profile. I confirmed both paths are on the live site.
+## Critique round 1: a skeptical reviewer
 
-**Cut, because it was false, broken or weaker:**
-- It replaced /foshizzlemozilla with the bare homepage. The line "Yes, that is the real address" became nonsense, and the whole Fellow-video idea lost its address.
-- "Use code with caution." This was another tool's interface text, pasted into What's Next. A reviewer would read it as a sign the letter was pasted without being read.
-- "Six major harm-reduction organizations carry my festival guide." Not true. You sent it to them. Our version says "went to".
-- "Zero cookies" and "collect zero data". Both are false while the Cloudflare beacon is live, and they would be checked first.
-- "Under 900 bytes" and "decoy slot opens first". The first is unverified. The second describes the tool wrongly: the decoy opens with a second code, not first.
-- The Nightlight, the necklace and the statue on a shelf. All three belong to Options A and B. The Nightlight also isn't built.
-- People with dementia and their carers. Nothing you've made serves them yet. A reviewer reads an extra group with no work behind it as padding.
-- The em dashes, and the dropped cohort passage and closing joke. You asked for both of those by name.
-- Swapping the "don't click it" joke for "Watch sixty seconds of live proof". That made the letter depend on the click. With your new rule, the joke fits better than ever: "you'll have to take my word for it" now leads straight into three examples written out.
-- The AI disclosure that opened by apologising for not being a therapist and said "I could not have built this without AI". That hands a doubtful reviewer the case against you. Ours says what Claude did, says what it can't replace, and names the fix.
+| Weakness found | Fix |
+|---|---|
+| "Any ordinary phone" isn't true: older phones lack NFC, and iPhones need an app | "An NFC phone with a free app programs a piece in under a minute" |
+| Traction was at 48 of 50 words, so a different word counter could cut it off | Trimmed to 46 |
+| Role's carer line, "help that fits their own life", was vague | "Survivors find words for what happened to them, and carers find answers they can hold" |
+| The One-Liner no longer mentions the Fellows | Kept as is. The method is what's new and interesting, and the Fellows appear in Summary and Experience. A 30-word cap can't carry both |
 
-## What changed from v3, field by field
+## Critique round 2: Mozilla's own tests
 
-| Field | Change | Why |
-|---|---|---|
-| One-Liner | Added "answer to nobody else and change whenever they say" | Your two core points (owner-only, and changeable any time) are now in the one sentence every reviewer reads |
-| Summary | Full address written out; the last paragraph names the deliverable in plain terms | A reader who never clicks still knows what ships: objects anyone can program, hide in plain sight and rewrite |
-| Traction | Added the 139-recipe guide | A checkable number from the open work |
-| Impact | Replaced the wax seal and the clerk's desk with the pendant that changes from recipes to medical card, and the safety plan behind a picture frame | Shows ownership and changeability on a family object, and makes the hidden-in-plain-sight idea concrete. The court example moved to Experience as a real Fellow piece |
-| Disruption | Added "anyone whose control depends on reading someone else's phone" | Names the second group this disrupts, the one your books are about |
-| Public benefit | Added "each with a safe next step and the look-alikes it can be mistaken for" | Answers a cautious reviewer's first fear: a tool that labels people abusers |
-| Experience | Three Fellow pieces described in words (Rose, Valentina, Arghya) | This is the change that makes the letter work without the click. Mozilla's staff picked these Fellows, so they will recognise each project at once |
-| Role | Added the cohort check of each Fellow's tool for manipulation | Says what the cohort gets from you, which a solo applicant rarely says |
-| Builder Profile | Added /playbook and /nfc | Two more pieces of finished work they can open without the video |
+| Their test | Where v5 answers it |
+|---|---|
+| Agency | "answers only to you and changes whenever you say"; the carer rewrites the tag |
+| Commons | The free method worksheet, the open kit and the openly licensed tactics |
+| Economic conditions | No subscription; the cheapest sticker; business profits keep the books free |
+| Early | The method is new and in use, and the stock is ready |
+| Who for | Survivors, people with dementia and their carers, older adults, teenagers |
+| Can build | Hundreds of pieces are built, and ten Fellow pieces show the method |
+| Who holds power | Disruption: cloud landlords, and controllers who read other people's phones |
+| Cohort | Pieces for each Fellow, a manipulation check of their tools, and the cohort passage |
+| Voice | The "cheating" joke, the real address, the interview dare and the closing line |
 
-Unchanged, because no new idea beat them: Current Role, Title, Target Users, Milestones, Technical, What's Next, External Support, AI disclosure.
+**A risk I kept on purpose.** "Minutes later you hold the answer" could worry a reviewer when the obstacle is abuse. The fix is already in Milestones: psychologists, survivors and a dementia carer hold a veto. I didn't add a warning line, because it would cost words and soften the strongest claim.
 
-## Why each of the three examples won its place
+## Why it landed this way
 
-- **Rose (elections):** the hardest public stakes in the cohort. It also has a one-line advantage anyone can grasp: harder to swap than a QR sticker.
-- **Valentina (security):** shows your encryption with the second code without any jargon, and joins your survivor work to her investigators. It is the same tool for two kinds of people in danger.
-- **Arghya (court AI):** puts AI trust on a physical desk. Mozilla funds trustworthy AI, so this example is aimed squarely at them.
-- **Left out:** the other seven are still in the video. Rudy's needs AT Protocol knowledge to land. Tazin's is the most moving, but it needs care on a heavy subject that 40 words can't give it.
+- **Words carry it.** A reviewer who never clicks learns:
+  - the method (One-Liner);
+  - that the stock is ready (Traction);
+  - three Fellow pieces in plain words (Experience);
+  - two human cases, the dementia coat tag and the safety plan behind a frame (Impact);
+  - an offer to prove it live (Role).
+- **The link is backup.** It appears twice, once with the "real address" joke and once with the "cheating" joke, so clicking feels like a reward rather than a chore.
+- **Confidence without arrogance.**
+  - Every bold line is something you can show on request.
+  - The humbling lines stay: built alone, people fell away, "I'm the survivor. They're the experts."
+  - The closing joke lands because of the cohort passage before it.
 
 ---
 
 ## The letter (paste-ready)
 
-### Current Role & Organization/Affiliation  (104/150 characters)
+### Current Role & Organization/Affiliation  (131/150 characters)
 
-Noble Father Creations: free books about manipulation, and NFC objects their owners program and control.
+Noble Father Creations: free books about manipulation, and glowing NFC pieces that turn anyone's obstacle into something they hold.
 
 ### Proposed Project Title  (8/10 words)
 
 Yours to Rewrite: Technology That Answers to You
 
-### Your One-Liner  (27/30 words)
+### Your One-Liner  (23/30 words)
 
-Any object can carry what matters to its owner, answer to nobody else and change whenever they say; I've built one for each of last year's Fellows.
+Name any obstacle and within minutes I hand you an object that solves it, answers only to you and changes whenever you say.
 
-### Project Summary  (181/200 words)
+### Project Summary  (190/200 words)
 
 In 2022 I found what I was put here to build: tiny chips tucked inside ordinary things, loyal only to their owner. Then narcissistic abuse came for nearly everything, including that.
 
-So I learned how manipulation works, wrote it down and gave it away: fifteen books, free, finished and online today. Then I went back to the chips and built a piece for each of last year's Fellows, at noblefathercreations.com/foshizzlemozilla. Yes, that's the real address.
+So I learned how manipulation works, wrote it down and gave it away: fifteen books, free, finished and online today. Then I went back to the chips. Hundreds of glowing pieces sit ready on my shelves, but the real product is the method: name an obstacle, and minutes later you hold the answer. Last year's ten Fellows each got one, at noblefathercreations.com/foshizzlemozilla. Yes, that's the real address.
 
 Those years cost me people. As I healed, learned boundaries and took apart what a narcissist had built in my head, many fell away. I got comfortable in solitude and learned to rely only on myself. That kept me alive. It also means I built all of this alone.
 
-It would be a dream to finally work beside people who believe you change the world by doing it. With Mozilla, I pay licensed psychologists to check every page, and in twelve months I ship an open kit: objects anyone can program, hide in plain sight and rewrite whenever life changes.
+It would be a dream to work beside people who believe you change the world by doing it. With Mozilla, I pay licensed psychologists to check every page and give the method away as an open kit.
 
 I hope you aren't narcissists. 😅
 
-### Target Users  (25/50 words)
+### Target Users  (36/50 words)
 
-Survivors planning to leave, older adults targeted by scammers, teenagers whose feeds are learning them, and the shelters, newsrooms and community groups who protect them.
+Survivors planning to leave, people living with dementia and the carers who keep them safe, older adults targeted by scammers, teenagers whose feeds are learning them, and the shelters, newsrooms and community groups who protect them.
 
-### Traction to Date  (44/50 words)
+### Traction to Date  (46/50 words)
 
-More than a thousand people carry something I made, and every one can rewrite it. My festival guide went to the six major harm-reduction organizations. One psychologist's verdict: "could save lives." My free NFC guide holds 139 recipes. Two thousand people follow on TikTok.
+More than a thousand people carry something I made, and every one can rewrite it. Hundreds more glowing pieces are built and ready. My festival guide went to the six major harm-reduction organizations. One psychologist's verdict: "could save lives." My free NFC guide holds 139 recipes.
 
-### Project Impact  (108/150 words)
+### Project Impact  (124/150 words)
 
-When this works, the most personal technology people carry takes orders from them. No account to lose, no subscription to cancel, no company to outlive. A pendant holds a mother's recipes this year and a medical card the next, because its owner changed it in ten seconds. A woman's safety plan sits in the back of a picture frame, where nobody searching her phone would think to look, and a second code opens a harmless note.
+When this works, nobody waits for an app to fix their problem. They name it, and someone hands them an answer they own. No account to lose, no subscription to cancel, no company to outlive.
+
+A man with dementia walks out at night. The glowing tag on his coat tells whoever finds him his name and who to call, and his daughter rewrites it as his needs change. A woman's safety plan sits behind a picture frame, where nobody searching her phone would look, and a second code opens a harmless note.
 
 Beyond my wildest hopes, owning your technology becomes as ordinary as owning your keys. Each Fellow's work gets a front door you can hold, and Mozilla gets the proof in its pocket.
 
@@ -114,21 +128,21 @@ Beyond my wildest hopes, owning your technology becomes as ordinary as owning yo
 
 Anyone charging people rent to reach their own stuff. Cloud landlords, mostly. And anyone whose control depends on reading someone else's phone.
 
-### Project Milestones  (98/150 words)
+### Project Milestones  (117/150 words)
 
-Months 1-3: I pay licensed psychologists, survivors and a security expert, and give them a veto. Each Fellow receives their piece in person at kick-off.
+Months 1-3: I pay licensed psychologists, survivors, a dementia carer and a security expert, and give them a veto. Ready pieces start pilots with a shelter and a memory-care group. Each Fellow receives their piece at kick-off.
 
-Months 4-6: At MozFest, people program their own badges and take them home. Psychologists finish reviewing the books' crisis guidance.
+Months 4-6: At MozFest I run an obstacle booth: name yours, leave with a programmed glowing piece. Psychologists finish reviewing the books' crisis guidance.
 
-Months 7-9: The strongest Fellow examples become working pilots, with any Fellow who wants one, tested by real users.
+Months 7-9: Real users test the pilots and the strongest Fellow examples, and I fix what fails.
 
-Months 10-12: The open kit ships: a free build guide for every object in my videos, the note-encryption code and the reviewed books, under open licences, with an honest list of what didn't work.
+Months 10-12: The open kit ships: the method as a free worksheet, a build guide for every object in my videos, the note-encryption code and the reviewed books, under open licences, with an honest list of what didn't work.
 
-### Public benefit  (91/150 words)
+### Public benefit  (111/150 words)
 
-Everything I make is free to read and open to copy, and it runs on the cheapest sticker you can find, no purchase from me required. Shelters, newsrooms and schools get tools that collect nothing about the people using them. Researchers get 335 manipulation tactics, openly licensed, each with a safe next step and the look-alikes it can be mistaken for.
+Everything I make is free to read and open to copy, and it runs on the cheapest sticker you can find, no purchase from me required. The method is free too: a worksheet that turns any obstacle into a programmed tag, so nobody needs me to do it. Shelters, newsrooms, schools and care homes get tools that collect nothing about the people using them. Researchers get 335 manipulation tactics, openly licensed, each with a safe next step and the look-alikes it can be mistaken for.
 
-My books finally get what they've always needed: licensed professionals checking every page before more people lean on them. I'm the survivor. They're the experts. Both belong in the room.
+My books finally get licensed professionals checking every page before more people lean on them. I'm the survivor. They're the experts. Both belong in the room.
 
 ### Most Relevant Professional Experience  (138/150 words)
 
@@ -140,43 +154,45 @@ The other seven, and me programming one pendant three times live: https://noblef
 
 Behind them, all finished alone: fifteen free books on how control works, the Pattern Decoder, and over a thousand pieces their owners can rewrite.
 
-### Technical Expertise  (65/100 words)
+### Technical Expertise  (77/100 words)
 
-Chips go into resin, wax and fabric, survive daily life and still rewrite cleanly. My pages load fast, ask for no login and offer a one-tap escape for people on watched phones. I wrote encryption small enough to fit a whole private note on one chip, plus a fake code that opens something harmless. AI assistants help me code; I test every piece by hand.
+Chips go into glowing resin, wax and fabric, survive daily life and still rewrite cleanly. The glow charges in daylight and shows in the dark with no battery. An NFC phone with a free app programs a piece in under a minute. My pages ask for no login and offer a one-tap escape for people on watched phones. I wrote encryption that fits a private note on one chip, plus a second code that opens something harmless.
 
 ### Your Role in the Field  (84/150 words)
 
-A year from now I run a team, and every Fellow knows who to call when their work needs to live in someone's hand. Inside the cohort, I read each Fellow's tool for the tricks my books teach people to spot, before it launches. Survivors know where to find words for what happened to them. What has changed: people ask for technology they own, by name. And I'm proof a person can rebuild a life, and a business, by giving the good stuff away.
+A year from now I run a team, and every Fellow knows who to call when their work needs to live in someone's hand. Inside the cohort, I read each Fellow's tool for the tricks my books teach people to spot, before it launches. Survivors find words for what happened to them, and carers find answers they can hold. What has changed: people ask for technology they own, by name.
 
-### What's Next?  (72/150 words)
+Bring me any obstacle in the interview. I'll program the answer while we talk.
 
-The business that abuse interrupted comes back: NFC for cafes, artists and families who want to own their tools instead of renting them. Its profits keep the books free and the reviewers paid.
+### What's Next?  (74/150 words)
+
+The business that abuse interrupted comes back: NFC for cafes, artists, care homes and families who want to own their tools instead of renting them. Its profits keep the books free and the reviewers paid.
 
 Then the checked decoder becomes a test AI companions can be held to. Who has to say yes: a shelter network to carry the kit, and one AI safety team willing to be tested. Mozilla can open both doors.
 
 ### External Support  (10/100 words)
 
-None. I paid for every page and every pendant myself.
+None. I paid for every page and every piece myself.
 
-### Builder Profile (links)  (29/200 words)
+### Builder Profile (links)  (33/200 words)
 
 Start here: https://noblefathercreations.com/foshizzlemozilla (my intro, a video for each Fellow, and every book)
 https://noblefathercreations.com (the full free library)
 https://noblefathercreations.com/playbook (the Pattern Decoder)
 https://noblefathercreations.com/nfc (the free 139-recipe NFC guide)
+https://noblefathercreations.com/portals (the glowing pieces)
 [TikTok]
 
-### AI and Translation Disclosure (how used)  (67 words)
+### AI and Translation Disclosure (how used)  (88 words)
 
-Yes. I used Claude to study the call, count words and turn my notes into drafts, then put every answer into my own voice. It also helped write my note-encryption tool, which I tried on phones myself, and gave my manipulation decoder a first-pass safety read. A first pass from software is no substitute for a licensed psychologist, so paying human ones is part of this plan.
+Yes. I used Claude to study the call, count words and turn my notes into drafts, then put every answer into my own voice. When someone brings me an obstacle, Claude helps me list possible uses fast; I choose, program and test each one myself. It also helped write my note-encryption tool, which I tried on phones myself, and gave my manipulation decoder a first-pass safety read. A first pass from software is no substitute for a licensed psychologist, so paying human ones is part of this plan.
 
 ---
 
-## Fallback lines (use only if the Fellow pieces aren't finished by 4 PM)
+## Fallback lines (only if the Fellow pieces aren't finished by 4 PM)
 
-- One-Liner: change "I've built one for each of last year's Fellows" to "I've designed one for each of last year's Fellows".
-- Summary: change "built a piece for each" to "designed a piece for each".
-- Experience: change "three of the ten pieces I built" to "three of the ten pieces I designed". Change "The other seven, and me programming one pendant three times live:" to "All ten, and the free library:".
-- Emoji close: if you want less risk, change "I hope you aren't narcissists. 😅" to "I hope you aren't narcissists. (Kidding. Mostly.)"
+- **Summary:** change "Last year's ten Fellows each got one" to "I worked one out for each of last year's ten Fellows".
+- **Experience:** change "three of the ten pieces I built" to "three of the ten pieces I designed", and change "The other seven, and me programming one pendant three times live:" to "All ten, and the free library:".
+- **Closing line, if you want less risk:** "I hope you aren't narcissists. (Kidding. Mostly.)"
 
-Form choices, the ten Fellow scripts and the intro script are unchanged. They are in `MOZILLA-LOI-OPTION-C.md` (v3).
+The form choices, the ten Fellow scripts and the intro script are in `MOZILLA-LOI-OPTION-C.md`. One addition for the intro script: end on a box of glowing pieces and the line "Name your obstacle. I'll have one ready."
