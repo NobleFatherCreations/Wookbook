@@ -1,3 +1,5 @@
+**HARD RULES, READ FIRST, EVERY SESSION: `.claude/HONESTY-RULES.md`** (do exactly what the owner asked; no "done/verified/10" without a check run this turn after the last edit; say what is NOT done first). A hook prints the rules on every prompt.
+
 # Noble Father Creations — Standing Rules
 
 **Read `MEMORY.md` first, every session** — it's the actual cross-session
