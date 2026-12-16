@@ -35,3 +35,10 @@ Deliverables: (1) dropdown/track strategy incl. <=50-word Wildcard text, (2) cor
 
 ## Follow-up order 9 (owner, 2026-12-16) — word for word
 "My experience is my finished products and years making something to try and help the world and giving it away free with no tracking ads etc - that can be hidden itself in an item that hides whatever"
+
+## Follow-up order 10 (owner, 2026-12-16) — word for word
+"Again - I've asked you and told you these instructions for you to optimize every word to resonate with anyone reading .  Maximize interest .  Nothing I have seen stands out.  Audit and steelman again and stop asking me what we want to do.  Give me the best final version - a summary of why you chose each answer - and what i need to make or change to make it true l."
+(=> No more questions. Deliver: final version, per-answer rationale, make/change list.)
+
+## Follow-up order 11 (owner, 2026-12-16) — word for word
+"I'm allowed to make bold claims because I can back them up - use psychology in this to get people hooked and curious with my answers"
