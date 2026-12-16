@@ -1,22 +1,24 @@
 URL="https://noblefathercreations.com/foshizzlemozilla"
 F=[
-("Current Role & Organization/Affiliation",150,(70,95),"c",
-"Noble Father Creations: free books about manipulation, and NFC objects their owners run."),
-("Proposed Project Title",10,(4,7),"w","Yours to Rewrite: Built for Every Fellow"),
+("Current Role & Organization/Affiliation",150,(70,110),"c",
+"Noble Father Creations: free books about manipulation, and NFC objects their owners program and control."),
+("Proposed Project Title",10,(4,8),"w","Yours to Rewrite: Technology That Answers to You"),
 ("Your One-Liner",30,(14,26),"w",
 "Any object can carry what matters to whoever holds it, and only they decide what. I already built one for each of last year's Fellows."),
-("Project Summary",200,(90,135),"w",
-"""In 2022 I found what I was put here to build: tiny chips tucked inside ordinary things, loyal only to their owner. Then narcissistic abuse came for nearly everything, that included.
+("Project Summary",200,(120,175),"w",
+"""In 2022 I found what I was put here to build: tiny chips tucked inside ordinary things, loyal only to their owner. Then narcissistic abuse came for nearly everything, including that.
 
-So I learned how manipulation works, wrote it down and gave it away. That became fifteen books, free, finished and online today.
+So I learned how manipulation works, wrote it down and gave it away: fifteen books, free, finished and online today. Then I went back to the chips and built something for each of last year's Fellows. The proof is one link away, at /foshizzlemozilla. Yes, that's the real address.
 
-Then I went back to the chips. For each of last year's Fellows I programmed something for their mission and filmed myself explaining it to them. It's at /foshizzlemozilla. Yes, that's the real address. You won't forget it.
+Those years cost me people. As I healed, learned boundaries and took apart what a narcissist had built in my head, many fell away. I got comfortable in solitude and learned to rely only on myself. That kept me alive. It also means I built all of this alone.
 
-I'll keep building either way. Mozilla's support buys what one person can't: licensed psychologists checking every page, and a team. I'd rather build alongside people who already believe what I believe."""),
+It would be a dream to finally work beside people who believe you change the world by doing it. Mozilla's support pays licensed psychologists to check every page and turns one person into a team.
+
+I hope you aren't narcissists. 😅"""),
 ("Target Users",50,(18,30),"w",
 "Anyone whose information, attention or mind is being steered by someone else. And the shelters, newsrooms and community groups who protect them."),
-("Traction to Date",50,(18,32),"w",
-"""More than a thousand people carry something I made and rewrite it themselves. Six harm-reduction organizations hand out my festival guide. One psychologist's verdict on it: "could save lives." """.strip()),
+("Traction to Date",50,(18,38),"w",
+"""More than a thousand people carry something I made, and every one of them can rewrite it. My festival guide went to the six major harm-reduction organizations. One psychologist's verdict on it: "could save lives." """.strip()),
 ("Project Impact",150,(55,85),"w",
 """When this works, the most personal technology people carry takes orders from them. No account to lose, no subscription to cancel, no company to outlive. A pendant holds a mother's recipes. A wax seal opens the wedding vows. A clerk's desk explains the court's AI before anyone has to trust it.
 
@@ -28,17 +30,19 @@ Each Fellow's work gets a front door you can hold. Mozilla gets proof that ownin
 
 Months 4-6: At MozFest, people program their own badges and take them home. Psychologists finish reviewing the books' crisis guidance.
 
-Months 7-9: I build out the Fellow examples with the Fellows who want them, and test them with real users.
+Months 7-9: The strongest Fellow examples become working pilots, with any Fellow who wants one, tested by real users.
 
 Months 10-12: Everything goes public under open licences, with an honest list of what didn't work."""),
 ("Public benefit",150,(55,85),"w",
 """Everything I make is free to read and open to copy, and it runs on the cheapest sticker you can find, no purchase from me required. Shelters, newsrooms and schools get tools that collect nothing about the people using them. Researchers get 335 manipulation tactics, openly licensed.
 
 My books finally get what they've always needed: licensed professionals checking every page before more people lean on them. I'm the survivor. They're the experts. Both belong in the room."""),
-("Most Relevant Professional Experience",150,(40,65),"w",
-f"""Don't take my word for any of this. One link: {URL}
+("Most Relevant Professional Experience",150,(45,80),"w",
+f"""If linking a video in a letter of intent is cheating, don't click it. You'll have to take my word for all of this. But do forward it to last year's ten Fellows, because I built something for each of them, and they'll want to see theirs.
 
-First, me programming a pendant for everyday life, three times, in real time. Then a short video for each of last year's Fellows, spoken to them by name, with something I built for their work. Every free book is one click away."""),
+{URL}
+
+It opens with me programming one pendant three times in real time. Every free book is one click from there."""),
 ("Technical Expertise",100,(40,65),"w",
 """Chips go into resin, wax and fabric, survive daily life and still rewrite cleanly. My pages load fast, ask for no login and offer a one-tap escape for people on watched phones. I wrote encryption small enough to fit a whole private note on one chip, plus a fake code that opens something harmless. AI assistants help me code; I test every piece by hand."""),
 ("Your Role in the Field",150,(45,75),"w",
@@ -46,7 +50,7 @@ First, me programming a pendant for everyday life, three times, in real time. Th
 ("What's Next?",150,(45,75),"w",
 """The business that abuse interrupted comes back: NFC for cafes, artists and families who want to own their tools instead of renting them. Its profits keep the books free and the reviewers paid.
 
-Then the checked decoder turns into a test AI companions have to pass, and Mozilla can open the doors that need opening."""),
+Then the checked decoder becomes a test AI companions can be held to, and Mozilla can open the doors that need opening."""),
 ("External Support",100,(6,15),"w","None. I paid for every page and every pendant myself."),
 ("Builder Profile (links)",200,(15,60),"w",
 f"""Start here: {URL} (my intro, a video for each Fellow, and every book)
