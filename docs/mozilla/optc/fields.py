@@ -4,11 +4,11 @@ F=[
 "Noble Father Creations: free books about manipulation, and glowing NFC pieces that turn anyone's obstacle into something they hold."),
 ("Proposed Project Title",10,(4,8),"w","Yours to Rewrite: Technology That Answers to You"),
 ("Your One-Liner",30,(14,28),"w",
-"Name any obstacle and within minutes I hand you an object that solves it, answers only to you and changes whenever you say."),
+"Name any obstacle and within minutes I hand you an object that carries the answer, obeys only you and changes whenever you say."),
 ("Project Summary",200,(120,195),"w",
 """In 2022 I found what I was put here to build: tiny chips tucked inside ordinary things, loyal only to their owner. Then narcissistic abuse came for nearly everything, including that.
 
-So I learned how manipulation works, wrote it down and gave it away: fifteen books, free, finished and online today. Then I went back to the chips. Hundreds of glowing pieces sit ready on my shelves, but the real product is the method: name an obstacle, and minutes later you hold the answer. Last year's ten Fellows each got one, at noblefathercreations.com/foshizzlemozilla. Yes, that's the real address.
+So I learned how manipulation works, wrote it down and gave it away: fifteen books, free, finished and online today. Then I went back to the chips. Hundreds of glowing pieces sit ready on my shelves, but the real work is the method: name an obstacle, and minutes later you hold the answer. I made one for each of last year's ten Fellows, at noblefathercreations.com/foshizzlemozilla. Yes, that's the real address.
 
 Those years cost me people. As I healed, learned boundaries and took apart what a narcissist had built in my head, many fell away. I got comfortable in solitude and learned to rely only on myself. That kept me alive. It also means I built all of this alone.
 
@@ -44,11 +44,11 @@ f"""If linking a video in a letter of intent is cheating, don't click it. You'll
 
 For Rose's Open Elections Kenya: a polling-station notice with a locked chip that opens the official result, harder to swap than a QR sticker. For Valentina's security framework: a notebook sticker that opens an encrypted note, while a second code opens a harmless one. For Arghya's court AI: a desk plate that explains the AI at that desk before anyone has to trust it.
 
-The other seven, and me programming one pendant three times live: {URL}
+The other seven, and me programming one pendant three times in real time: {URL}
 
 Behind them, all finished alone: fifteen free books on how control works, the Pattern Decoder, and over a thousand pieces their owners can rewrite."""),
 ("Technical Expertise",100,(40,80),"w",
-"""Chips go into glowing resin, wax and fabric, survive daily life and still rewrite cleanly. The glow charges in daylight and shows in the dark with no battery. An NFC phone with a free app programs a piece in under a minute. My pages ask for no login and offer a one-tap escape for people on watched phones. I wrote encryption that fits a private note on one chip, plus a second code that opens something harmless."""),
+"""Chips go into glow-in-the-dark resin, wax and fabric, survive daily life and still rewrite cleanly. The glow charges in daylight and shows in the dark with no battery. An NFC phone with a free app programs a piece in under a minute. My pages ask for no login and offer a one-tap escape for people on watched phones. I wrote encryption that fits a private note on one chip, plus a second code that opens something harmless."""),
 ("Your Role in the Field",150,(45,110),"w",
 """A year from now I run a team, and every Fellow knows who to call when their work needs to live in someone's hand. Inside the cohort, I read each Fellow's tool for the tricks my books teach people to spot, before it launches. Survivors find words for what happened to them, and carers find answers they can hold. What has changed: people ask for technology they own, by name.
 
@@ -66,5 +66,5 @@ https://noblefathercreations.com/nfc (the free 139-recipe NFC guide)
 https://noblefathercreations.com/portals (the glowing pieces)
 [TikTok]"""),
 ("AI and Translation Disclosure (how used)",None,(50,110),"w",
-"""Yes. I used Claude to study the call, count words and turn my notes into drafts, then put every answer into my own voice. When someone brings me an obstacle, Claude helps me list possible uses fast; I choose, program and test each one myself. It also helped write my note-encryption tool, which I tried on phones myself, and gave my manipulation decoder a first-pass safety read. A first pass from software is no substitute for a licensed psychologist, so paying human ones is part of this plan."""),
+"""Yes. I used Claude to study the call, count words and turn my notes into drafts, then put every answer into my own voice. When someone brings me an obstacle, Claude helps me list possible uses fast; I choose, program and test each one myself. It also helped write my note-encryption tool, which I tested on real phones, and gave my manipulation decoder a first-pass safety read. A first pass from software is no substitute for a licensed psychologist, so paying human ones is part of this plan."""),
 ]
