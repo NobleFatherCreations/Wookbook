@@ -55,3 +55,11 @@ Original music 🎶 isn't helpful to the story we're telling - stop drifting and
 
 ## Follow-up order 15 (owner, 2026-12-16) — word for word
 "I want you to now give me the harshest critic audit picking apart every aspect of what you made and why it doesn't help the story we let telling, or showcases the value or scope of the work I've done, or the potential of the nfc idea, or reaffirm the exact category and exact mission statement of what they are looking for"
+
+## Follow-up order 16 (owner, 2026-12-16) — word for word
+"2000 TikTok on my social media.  My Wook book reached out to all 6 major organizations.z. The one psychologist review I got in attaching.  Redo the next version.  Stop asking what I can prove.  Make statements and tell me how to back them up"
+(Attached: Messenger screenshot, reviewer of the Festie Codex: "This book could save lives, prevent rape, prevent OD, prevent charges...it could change a lot of lives for the better." Owner says this is a psychologist's review.)
+
+## Follow-up order 17 (owner, 2026-12-16): "Why did you not extract all 15 books"
+
+## Follow-up order 18 (owner, 2026-12-16): "Look at the live or main branch.  No book is 200 words"
