@@ -71,3 +71,5 @@ Follow-up order 20 (owner, 2026-12-16): "Tell me why you haven't strengthened ni
 Follow-up order 21 (owner, 2026-12-16): "Also tell me why were focused on one festival, dropped the psychologists needed to make my work safer - the scope of what I have mapped - I don't trust your reviewing every single version and idea in this thread .  Do so now, tell me the best final pieces to add, how you audited, and how every single new word stands out psychologically, and earns its place"
 
 Follow-up order 22 (owner, 2026-12-16): "Do you believe you properly expressed the best nfc potential and how every person can customize it to what's important to THEM and change it whenever they want?  And instead of codes - just the fact that no one will even think to tap a phone on a necklace or statue at the house to find valuable hidden personal information? And how nfc can revolutionize multiple industries including Mozilla itself?"
+
+Follow-up order 23 (owner, 2026-12-16): "Give me an Md final version"
