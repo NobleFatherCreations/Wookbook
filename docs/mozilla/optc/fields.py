@@ -5,14 +5,14 @@ F=[
 ("Proposed Project Title",10,(4,9),"w","Yours to Rewrite: Technology That Answers to You"),
 ("Your One-Liner",30,(14,27),"w",
 "I make arguments you can hold in your hand: objects that obey only their owner, and I built one for each of last year's ten Fellows."),
-("Project Summary",200,(120,180),"w",
+("Project Summary",200,(120,186),"w",
 """In 2022 I found what I was put here to build: tiny chips a phone reads with a tap, tucked inside ordinary things, loyal only to their owner. Then narcissistic abuse came for nearly everything, including that.
 
 So I learned how control works, wrote it down and gave it away: fifteen books, all free. The books show people who is controlling them. The objects hand control back. I made one for each of last year's Fellows, at noblefathercreations.com/foshizzlemozilla. Yes, that's the real address.
 
 Those years cost me people. As I healed, learned boundaries and took apart what a narcissist had built in my head, many fell away. I got comfortable in solitude and learned to rely only on myself. That kept me alive. It also means I built all of this alone.
 
-It would be a dream to work beside people who believe you change the world by doing it. So help me change it. Give me a year to put technology that answers to its owner into people's hands, in public.
+It would be a dream to work beside people who believe you change the world by doing it. So help me change it. Give me a year to put technology that answers to its owner into people's hands, in public, with licensed psychologists checking my work.
 
 I hope you aren't narcissists. 😅"""),
 ("Target Users",50,(18,45),"w",
@@ -54,7 +54,7 @@ The other eight: {URL}. Forward it to them. They'll want to see theirs."""),
 ("Technical Expertise",100,(40,90),"w",
 """I seal chips into glow-in-the-dark resin, wax and fabric so they survive daily life. The glow charges in daylight, no battery. A chip holds the words themselves or a link its owner can repoint, and an NFC phone with a free app reprograms it in under a minute. The Decoder has a one-tap Leave button for watched phones. I built a note-encryption page where a second code opens something harmless. AI assistants help me code; I test every piece by hand."""),
 ("Your Role in the Field",150,(45,135),"w",
-"""I turn other people's obstacles into answers they can hold. At the end of the year I'm the trickster who put technology that answers to its owner into strangers' hands, then gave the method away. Fellows call when their work needs to live in an object. Shelters and carers call when help has to fit in a pocket. When a Fellow asks, I read their tool for the tricks my books teach people to spot. What I take from the cohort is everything a self-taught person can't learn alone.
+"""I turn other people's obstacles into answers they can hold. At the end of the year I'm the trickster who put technology that answers to its owner into strangers' hands, then gave the method away. I bring a portable studio to every cohort gathering, and Fellows call when their work needs to live in an object. Shelters and carers call when help has to fit in a pocket. When a Fellow asks, I read their tool for the tricks my books teach people to spot. What I take from the cohort is everything a self-taught person can't learn alone.
 
 What has changed: people ask their technology one question. Who does it answer to?
 
