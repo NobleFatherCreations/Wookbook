@@ -13,3 +13,10 @@ Deliverables: (1) dropdown/track strategy incl. <=50-word Wildcard text, (2) cor
 
 ## Follow-up order 2 (owner, 2026-12-16)
 "I also expect you to look at past winners, research the company - an align my letter to my work and their values perfectly"
+
+## Follow-up order 3 (owner, 2026-12-16) — word for word
+"Leverage everything I do to hit every mark.  No analytics, several public commons changes, etc. over 1000 people have keychains or stuff I've made.  NFC's can be useful to every single person .  They can change.  They are hidden in plaincsigjt and useful.  I would use the money to build a team that allows me to both pursue my business idea fully - and also afford paying psychologists and professionals to professionally review all of my work for better safety checks and better understanding of how my work I've spent 2 years making and giving away free can truly help as many people as possible.  How I've done everything I can and now need professionals for this next step.  Money to market the free guides to shelters and places who need it.  Literally brainstorm all angles of this - and output your audited and steelmanned against other ideas final version - 100% written like a human and touching on everything possible.  I'll change some words at the end but I need you not to overlook any opportunity"
+
+## Follow-up order 4 (owner, 2026-12-16) — word for word
+"We're not changing anything yet - your researching and designing and auditing until you output the final submission letter of intent.  A list of what we change to make the letter accurate comes after"
+(=> NO production changes. Deliver final LOI first; then a list of site/repo changes needed to make every claim true.)
