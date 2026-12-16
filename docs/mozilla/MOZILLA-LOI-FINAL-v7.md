@@ -70,9 +70,9 @@ Sovereignty You Can Hold in Your Hand
 
 When you tap your bank card, the bank decides what happens. When you tap something I made, you decide, for life, and no company, including mine, can take that back. Defiantly.
 
-### Project Summary (194/200 words)
+### Project Summary (198/200 words)
 
-I'm one person with no team, no funding and no backing. Everything below is already finished.
+I'm one person, a father of four, with no team, no funding and no backing. Everything below is already finished.
 
 My dream was NFC: tiny chips that let a person, or a small business, decide what happens when someone taps. Then narcissistic abuse took over my life and the dream stopped. I spent two years, unpaid, learning how manipulation works to get my own mind back, and gave it all away: fourteen finished books and the Pattern Decoder, 335 tactics in plain words.
 
@@ -123,18 +123,17 @@ Everything the Fellowship produces will be free and openly licensed, and none of
 
 I'm not a clinician, and work survivors rely on shouldn't be checked only by the person who wrote it. Paid psychologists and survivor advocates will review it first, and anything they flag as risky doesn't ship. The guidance will say plainly what a chip can't protect you from.
 
-### Most Relevant Professional Experience (149/150 words)
+### Most Relevant Professional Experience (146/150 words)
 
 I'd rather show you. Here's one minute: [video link]
 
-It's me saying hi, then tapping a keychain to read the note I wrote myself on a calm day, rewriting a statue in thirty seconds, and opening a sealed note with the real code and then the decoy.
+My experience is what I've finished. For two years I made things to help people and gave all of it away, with no ads, no tracking and no sign-up:
 
-If you can't watch it, here's what's finished:
-1. Fourteen free books and the Pattern Decoder: 335 tactics, each with what it looks like, what it isn't, and a safe next step. I ran 351 entries through a structured clinical-style review with AI; 348 passed and 3 were held back. That's as far as AI and I can take it.
-2. Handmade NFC pieces owned by more than 1,000 people.
-3. A free guide with 139 recipes, and sealed notes with a decoy code.
+1. Fourteen books and the Pattern Decoder, 335 manipulation tactics in plain words. I ran every entry through a structured clinical-style review with AI; 348 of 351 passed. That's as far as AI and I can take it.
+2. More than 1,000 handmade NFC pieces in people's hands, each one rewritable by its owner.
+3. A free guide with 139 recipes, sealed notes with a decoy code, and an album of original music.
 
-I'm not a professional. I'm a father of four who got out and taught himself all of this.
+And all of it can hide inside one of those pieces. A keychain on a hook can open the whole library, the Decoder, or whatever its owner needs, and nobody looking at it would know.
 
 ### Technical Expertise (94/100 words)
 

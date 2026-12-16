@@ -32,3 +32,6 @@ Deliverables: (1) dropdown/track strategy incl. <=50-word Wildcard text, (2) cor
 
 ## Follow-up order 8 (owner, 2026-12-16) — word for word
 "I want the stand out application angle as people read it - the dichotomy of me just as one person submitting my idea with no backing or team - looking to build one (which they care about) - juxtaposed by the sheer amount of finished product idea etc that I'm showing and can show them.  All books are done.  NFC idea is done,  hundreds of items and ideas done.  They get a real story with a finished project that they themselves can benefit from with nfc tech helping them in their endeavors"
+
+## Follow-up order 9 (owner, 2026-12-16) — word for word
+"My experience is my finished products and years making something to try and help the world and giving it away free with no tracking ads etc - that can be hidden itself in an item that hides whatever"
