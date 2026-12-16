@@ -65,3 +65,7 @@ Original music 🎶 isn't helpful to the story we're telling - stop drifting and
 ## Follow-up order 18 (owner, 2026-12-16): "Look at the live or main branch.  No book is 200 words"
 
 ## Follow-up order 19 (owner, 2026-12-16): "The loop is 80,000 words" + pasted note: new Loop saved in Books repo library/_undeployed/<short-name>-v5 (not live yet; one of four remakes held back).
+
+Follow-up order 20 (owner, 2026-12-16): "Tell me why you haven't strengthened night light and secret note idea to a better idea"
+
+Follow-up order 21 (owner, 2026-12-16): "Also tell me why were focused on one festival, dropped the psychologists needed to make my work safer - the scope of what I have mapped - I don't trust your reviewing every single version and idea in this thread .  Do so now, tell me the best final pieces to add, how you audited, and how every single new word stands out psychologically, and earns its place"
