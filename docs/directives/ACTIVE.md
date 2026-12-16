@@ -52,3 +52,6 @@ Deliverables: (1) dropdown/track strategy incl. <=50-word Wildcard text, (2) cor
 ## Follow-up order 14 (owner, 2026-12-16) — word for word
 "Don't settle on what you've written if there is a better idea out there
 Original music 🎶 isn't helpful to the story we're telling - stop drifting and focus"
+
+## Follow-up order 15 (owner, 2026-12-16) — word for word
+"I want you to now give me the harshest critic audit picking apart every aspect of what you made and why it doesn't help the story we let telling, or showcases the value or scope of the work I've done, or the potential of the nfc idea, or reaffirm the exact category and exact mission statement of what they are looking for"
