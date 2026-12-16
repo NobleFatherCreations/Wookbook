@@ -51,9 +51,9 @@ What I can't do alone: psychologists and survivors reviewing everything, 400 Nig
 
 Anyone being worked on by a partner, a scammer, a group or an app, and the people who love them: survivors who need a plan nobody will find, older adults targeted by scams, teenagers, people with dementia and their carers. And shelter workers and librarians who'll hand them out.
 
-### Traction to Date (47/50 words)
+### Traction to Date (46/50 words)
 
-Finished today, by one person, unfunded: fourteen books, the 335-tactic Pattern Decoder, a 139-recipe NFC guide, sealed notes, an album of original music, and more than 1,000 pieces in people's hands. I don't know who most of those owners are. I built it that way. [TikTok numbers.]
+Finished today, by one person, unfunded: fourteen books, the 335-tactic Pattern Decoder, a 139-recipe NFC guide, sealed notes, and over 1,000 chips hidden in statues, pendants, wax seals and stickers. I don't know who most of those owners are. I built it that way. [TikTok numbers.]
 
 ### Project Impact (149/150 words)
 
@@ -87,7 +87,7 @@ Everything the Fellowship produces will be free and openly licensed, and none of
 
 I'm not a clinician, and work survivors rely on shouldn't be checked only by the person who wrote it. Paid psychologists and survivor advocates review it first, and anything they flag as risky doesn't ship. The guidance says plainly what a chip can't protect you from.
 
-### Most Relevant Professional Experience (148/150 words)
+### Most Relevant Professional Experience (149/150 words)
 
 I'd rather show you. Here's one minute: [video link]
 
@@ -95,7 +95,7 @@ My experience is what I've finished. Two years, no ads, no tracking, no sign-ups
 
 1. Fourteen books and the Pattern Decoder, 335 manipulation tactics in plain words. I put it through a structured clinical-style review with AI: 348 of 351 items passed. That's as far as AI and I can take it.
 2. More than 1,000 handmade NFC pieces in people's hands, each one rewritable by its owner as often as they like.
-3. A free guide with 139 recipes, sealed notes with a decoy code, and an album of original music.
+3. A free guide with 139 recipes, and sealed notes with a decoy code for when someone forces them open.
 
 And all of it can hide in plain sight. A statue on a shelf, a sticker under a desk or a keychain on a hook can open the whole library, the Decoder, or anything its owner wants, and nobody would know.
 
@@ -162,15 +162,15 @@ Each field was read the way a tired reviewer on their 200th letter reads it: doe
 | Current Role | **Left out the organization's name,** which this field asks for. "Decoder" meant nothing without context | "Noble Father Creations." comes first; "a 335-tactic manipulation decoder" |
 | One-Liner | "Sits in more than a thousand homes" was a stretch: people *own* pieces, and you don't know where they keep them. The line also never said they can change it | "Over a thousand people own something I made. Only they know what it does, and they can change it whenever they like…" It's true, keeps the curiosity, and adds ownership. Still 31 words, ending "Defiantly." |
 | Summary | **"All of it is… free" was false** (pieces are sold). "Finished" appeared twice in two lines. **No mention of AI**, Mozilla's top priority. "What I can't do alone is next" was clumsy | "the knowledge free"; one "finished"; "Now the moves I mapped are being built into AI companions"; "What I can't do alone:" plus "an open kit anyone can build on" (Mozilla's commons language). Phrasing tightened throughout to make room, with no content lost |
-| Traction | "Finished and ready today, built by one person with no funding" used 11 words where 6 work | "Finished today, by one person, unfunded." The saved words name the album and leave room for your TikTok numbers |
+| Traction | "Finished and ready today, built by one person with no funding" used 11 words where 6 work | "Finished today, by one person, unfunded." The saved words show where the chips hide (statues, pendants, wax seals, stickers) and leave room for your TikTok numbers. The album was cut: it doesn't serve this story |
 | Milestones | A double colon ("Q1…: Build the team: two…"). No AI work in the year itself | Cleaner Q1. Q3 adds **"Survivors test three AI companions against the Decoder; results published."** That puts Mozilla's AI focus inside the 12 months, and it makes What's Next's "bigger door" credible |
-| Experience | "351 entries" beside "335 tactics" would make a careful reviewer think the numbers don't match (the review covered 351 items: entries plus video hooks) | "348 of 351 items passed" |
+| Experience | The album line drifted off-story; it's now the decoy code's purpose ("for when someone forces them open"). Also, "351 entries" beside "335 tactics" would make a careful reviewer think the numbers don't match (the review covered 351 items: entries plus video hooks) | "348 of 351 items passed" |
 | Technical | "each takes 100,000+ rewrites" sat after "pieces," so "each" read as the pieces, not the chips | "Sealing chips, good for 100,000+ rewrites each, inside…" |
 | What's Next | "the dream abuse paused" kept. Wordy middle | "set up once, theirs for good, no monthly fee"; the AI door now builds on the Q3 pilot |
 
 **Checked and left alone, because they earn their place:** Title; Target Users; Impact (149/150, every line does a job: the bank-card principle, AI urgency, survivors as experts, three scenes, and "none of it depends on me"); Disruption; Public benefit; Role; External Support; Builder Profile; AI disclosure.
 
-**Space used:** every capped field is within 2–15 words of its limit (Builder Profile is deliberately short, since links speak for themselves). Summary 198/200, Impact 149/150, What's Next 149/150, Milestones 148/150, Experience 148/150, Technical 99/100.
+**Space used:** every capped field is within 1–15 words of its limit (Builder Profile is deliberately short, since links speak for themselves). Summary 198/200, Impact 149/150, What's Next 149/150, Milestones 148/150, Experience 148/150, Technical 99/100.
 
 **Scans** (all run on this text): no banned words, no em dashes, no accidental doubled words.
 
@@ -249,7 +249,7 @@ Ranked by how much each point moves a Mozilla reviewer, judged against their thr
 - "Finished and ready to use today": every link in Builder Profile must load cleanly on the day you submit.
 - "335 tactics" / "348 of 351 passed": the Decoder and docs/DECODER-PSYCH-REVIEW.md.
 - "No ads, no tracking, no sign-ups": a clean network tab once item 6 is done.
-- "An album of original music": The Listening Room.
+- "Over 1,000 chips hidden in statues, pendants, wax seals and stickers": photos of each kind.
 - "Self-funded, not a grant, a loan or an investor": true as you've told me. Make sure nothing contradicts it.
 
 **Plan now for the Q3 pilot (not needed before submitting):** a short list of three AI companion apps, and survivor testers willing to take part, paid.

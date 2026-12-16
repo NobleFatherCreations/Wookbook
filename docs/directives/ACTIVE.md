@@ -48,3 +48,7 @@ Deliverables: (1) dropdown/track strategy incl. <=50-word Wildcard text, (2) cor
 
 ## Follow-up order 13 (owner, 2026-12-16) — word for word
 "When your done - one last audit.  Every word matters in every section.  Every word earns its spot.  Anything can be rephrased so more can be added, etc .  I want the hardest audit to ensure the writing packs as much as it can in every way that matters to them"
+
+## Follow-up order 14 (owner, 2026-12-16) — word for word
+"Don't settle on what you've written if there is a better idea out there
+Original music 🎶 isn't helpful to the story we're telling - stop drifting and focus"
