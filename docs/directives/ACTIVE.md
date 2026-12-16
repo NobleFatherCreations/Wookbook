@@ -26,3 +26,6 @@ Deliverables: (1) dropdown/track strategy incl. <=50-word Wildcard text, (2) cor
 
 ## Follow-up order 6 (owner, 2026-12-16): "You should be looking in the main repo"
 - Owner decision (2026-12-16): frame = "Sovereignty stack" (mind, information, object; clear-self note; Creative Advocacy).
+
+## Follow-up order 7 (owner, 2026-12-16) — word for word
+"I also want to take risks they would appreciate.  I one category of "tell us about this in 150 words - I write "idn rather show you!  Www.noblefwther) etc with a link to a video saying hi Mozilla I'm Shae - here's a quick 1 minute demonstration etc). We're playing the angle of I'm not a business yet / I'm not a professional - just a guy trying to make a difference in the world from narcissistic abuse and manipulation which paused my dream idea for the past 2b years of using NFC's to change the world for businesses and people.  Have one field be one word over limit - that's the kinda approach I want while also maxing everything I can"
