@@ -42,3 +42,6 @@ Deliverables: (1) dropdown/track strategy incl. <=50-word Wildcard text, (2) cor
 
 ## Follow-up order 11 (owner, 2026-12-16) — word for word
 "I'm allowed to make bold claims because I can back them up - use psychology in this to get people hooked and curious with my answers"
+
+## Follow-up order 12 (owner, 2026-12-16) — word for word
+"It's not just keychains - I put them in statues - on stickers even - there's infinite ways to hide them andnjnfitinen ways to program them and you can do it infinite amount of times .  Ensure the app tells them all this is finished and ready. Make it endearing and relatable .  Audit v8.  Then steelman it against which points make the most amount of impact to them - how does this help them and me."
