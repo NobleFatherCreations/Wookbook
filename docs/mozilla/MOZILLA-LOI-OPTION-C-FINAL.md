@@ -185,27 +185,27 @@ Yes. The ideas, the story and the jokes are mine. I worked with Claude to study 
 
    Arghya's desk plate and Violeta's costume chip are named in the letter.
 3. **Make the eleventh piece, "for you".** Suggestion: a glowing desk piece for a reviewer with hundreds of letters to read. One tap plays a minute of your voice telling them to take a break. Keep it kind and funny.
-5. **Put /foshizzlemozilla live.**
+4. **Put /foshizzlemozilla live.**
    - Host the video files yourself and add captions.
    - Link every book.
    - Add the line "No Fellow asked for these or endorses them. They are gifts."
    - Keep the page out of search engines.
-6. **Turn off Cloudflare analytics in the Cloudflare dashboard as well as in the files.** The live site carries the script on pages whose repo copies don't have it, so Cloudflare is adding it on the way out.
-7. **Publish and test the note-encryption page** (branch `claude/kind-bohr-13zjap`, `workshop/nfcguide/seal.html`).
+5. **Turn off Cloudflare analytics in the Cloudflare dashboard as well as in the files.** The live site carries the script on pages whose repo copies don't have it, so Cloudflare is adding it on the way out.
+6. **Publish and test the note-encryption page** (branch `claude/kind-bohr-13zjap`, `workshop/nfcguide/seal.html`).
    - Cap the text box to what fits on one chip.
    - Seal a real note and a decoy onto one chip, and open both on an iPhone and an Android phone.
-8. **Program one tag that holds plain words and read it in airplane mode.** Technical says "readable with no signal".
-9. **Program one tag that plays a voice.** Technical and Impact say a tap can speak for people who can't read a screen.
-10. **Add the CC BY-SA line** to the Decoder and the NFC guide.
-11. **Fix the Decoder menu** from "310 tactics" to 335.
-12. **Ask the psychologist** if you may quote "could save lives".
-13. **Check "None" is true** in External Support. If you applied to the Freyd program or any other, name it.
-14. **Replace `[TikTok]`** with your link.
+7. **Program one tag that holds plain words and read it in airplane mode.** Technical says "readable with no signal".
+8. **Program one tag that plays a voice.** Technical and Impact say a tap can speak for people who can't read a screen.
+9. **Add the CC BY-SA line** to the Decoder and the NFC guide.
+10. **Fix the Decoder menu** from "310 tactics" to 335.
+11. **Ask the psychologist** if you may quote "could save lives".
+12. **Check "None" is true** in External Support. If you applied to the Freyd program or any other, name it.
+13. **Replace `[TikTok]`** with your link.
 
 ### When you paste
 
-15. Compare the form's counter with the counts here. Check the 😅 survives. Save a copy of what you submit.
-16. Leave the site alone until results. Shortlists go out February 16.
+14. Compare the form's counter with the counts here. Check the 😅 survives. Save a copy of what you submit.
+15. Leave the site alone until results. Shortlists go out February 16.
 
 ## Fallback lines
 
