@@ -105,3 +105,5 @@ Follow-up order 37 (owner, 2026-12-16): "as your notes from this thread should h
 STANDING RULE from order 37 (repeated by the owner many times): write the statement; the owner builds or changes whatever is needed to make it true. Do not cut a claim because it is not built yet. Only hold back a claim the owner cannot make true by building (facts about the past, or about what other people did).
 
 Follow-up order 38 (owner, 2026-12-16): "To be clear we not doing the wildcard slot we're doing public service concious creatorn"
+
+Follow-up order 39 (owner, 2026-12-17): "How can we focus more on the potential of my idea , the scope of ky free resources / instead of trickster.  Make me just as in depth of a l.o.i without that being the focus"
