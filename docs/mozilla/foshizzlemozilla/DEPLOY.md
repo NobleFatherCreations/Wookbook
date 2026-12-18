@@ -1,6 +1,6 @@
 # How /foshizzlemozilla is served
 
-- **Page site:** Netlify site `noble-mozilla-ideas` (id `ff56c575-a3dd-4d0c-b193-25a8cfcbc21b`), one file, `index.html`. Deploy `6b24a85ad0e0603d47102bac` (18 Dec 2026). Live at https://noble-mozilla-ideas.netlify.app/ and byte-identical to `index.html` here.
+- **Page site:** Netlify site `noble-mozilla-ideas` (id `ff56c575-a3dd-4d0c-b193-25a8cfcbc21b`), one file, `index.html`. Deploy `6b24a9def773debde4588ffd` (18 Dec 2026, personal notes version). Live at https://noble-mozilla-ideas.netlify.app/ and byte-identical to `index.html` here.
 - **Address on the main domain:** needs two lines in the hub's `_redirects` (`hub/catalogue-redesign._redirects` in the Books repo), then a hub deploy:
 
 ```

@@ -70,19 +70,72 @@ fellows = [
  "Notebook", ["A contact", "A meeting point", "In words only she understands", "Nobody knows to scan it"]),
 ]
 
+notes = {
+"arghya": (
+ "I read what Mozilla published about your adoption playbook, and one idea in it stuck with me: a tool can win every meeting and still lose at the desk, where one clerk decides whether to trust it.",
+ "A small plate on the clerk's desk, with a chip inside. She taps it with her own phone and a page opens in her language: what the AI does at this desk, what it doesn't do, who approved it, and who to tell when it gets something wrong.",
+ "The chip is locked, so nobody can quietly change what it says, and it points to a page you control, so one update reaches every desk on the same day. There is no login, no app and no training session. You will know far better than I do what that page should say. I would just like to make the plate.",
+ "If you want one, I'll make a first plate and send it."),
+"rose": (
+ "I read about Open Elections Kenya and the blueprint you are building for other democracies to copy. Here is an idea for the last few feet between your open data and a voter standing in front of a wall.",
+ "A chip sealed inside the polling-station notice. After the count, a voter holds her phone to the notice and the published result for that exact station opens, drawn from your open data. She compares it with the form posted beside it. If the two disagree, the same page tells her where to report it.",
+ "A printed QR code can be covered by a fake sticker in seconds. A locked chip sealed inside the notice is much harder to swap, and it costs pennies a station, so any country that copies your blueprint can copy the notice too.",
+ "I'd be glad to make a few for a pilot, whenever it suits you."),
+"rudy": (
+ "I read about permissioned posts for the AT Protocol, and the idea that a community should be able to run a space it governs itself. Here is a small thing for the front door.",
+ "A wax-sealed invitation. A moderator presses the seal onto an envelope and hands it to someone she trusts. He taps the seal with his phone and the join page for that one space opens. No feed recommended him and no algorithm ranked him. A person who already belongs vouched for him by hand.",
+ "The moderator can rewrite the seal when the invitation changes, or retire it. For your reference implementation it is also a demo people remember, because they can watch a permission pass from one hand to another.",
+ "If it is useful, I'll seal a set for your next community call."),
+"tazin": (
+ "I read about No Clear Remedy: the documentary, the policy memo, the research brief and the training framework for law enforcement. I came up with two pieces, one for each audience.",
+ "A card on every seat at a screening. One tap opens the policy memo, and beside it a plain page for anyone in the room this has happened to: what to save tonight, who can help, and what the law currently offers. Later, a second card sits on the front desk of a police station and opens the first-response steps from your training framework.",
+ "A film moves a room for one evening. The seat card sends the next step home in a pocket, for the policymaker and the survivor alike. The desk card keeps the training in the building after the officer who took it has moved on. For a survivor who needs privacy, the same idea fits inside a piece of jewellery, which is the work I know best.",
+ "Tell me which screening comes first and I'll have the cards made."),
+"violeta": (
+ "I read about Paqarina, and the idea that Indigenous communities in Bolivia should own and license the movement data that embodied AI learns from. Here is what I came up with.",
+ "A chip sewn into the hem of a dancer's costume. Before a camera rolls, the crew taps it and the community's own terms open: who may record this dance, for what, what a licence allows, and who to ask. The dancer does not have to explain anything or carry any paperwork. The answer is already in the cloth.",
+ "The terms travel with the dancer to any festival, studio or lab. When the community changes its rules, it rewrites the cloth. Nothing sits on someone else's server. I would only ever make this with the community's say-so, and the words on it would be theirs, not mine.",
+ "If the community is interested, I'd start with one costume and one conversation."),
+"ammara": (
+ "I read about Euqda, and how it makes the hidden dependencies of civil society in West Asia and North Africa visible. Your threat models live in reports. The dependencies live in the room. Here is an idea that connects the two.",
+ "A sticker on each laptop, router and phone. An office manager walks around with her phone and taps each one. Every device opens its own page: which services it depends on, where those services are based, and the first step to take if they are cut off. She reads it in Arabic. Her colleague reads it in English.",
+ "The report becomes a walk any staff member can take without technical training. On the day a service is withdrawn, the first step is already on the device that just stopped working. The stickers cost cents, and the office rewrites them as its setup changes.",
+ "If it helps, I'll make a set for one office and you can tell me what's wrong with it."),
+"delphine": (
+ "I read about Bias Lens, how you co-designed it with communities through hackathons and piloted it with more than a hundred journalists. Bias is easiest to record in the moment and hardest to remember a week later, so here is a way to catch it at the moment.",
+ "A press card with a chip inside. A reporter in the field runs an interview through an AI tool and it gets a local phrase badly wrong. She taps the card on her lanyard and a short form opens. In twenty seconds she has logged what the tool said, what the speaker meant, and where it happened. A sticker on the shared newsroom computer opens the same form.",
+ "The checklist and the logging form sit within reach of every journalist in the pilot, in their own words. At a hackathon, participants can program their own cards in a minute, so the people you build with also shape how it is carried.",
+ "I'd be glad to make a batch for the next pilot."),
+"iara": (
+ "I read about Fogo Cruzado's expansion to all 27 states, the sovereign language pipeline, and the micro-grants for people who audit what the AI gets wrong, including regional police jargon.",
+ "A card that arrives with every micro-grant. An auditor far from São Paulo is reading a police report where the AI has misread a local term. She taps the card and a one-screen form opens: the term, what it means here, and where she saw it. Her correction goes straight to your pipeline.",
+ "Twenty-seven states means twenty-seven vocabularies, and the people who know them are your grantees. The card makes each of them a contributor from the first day, with no account to set up and nothing to install. That is how a language pipeline becomes sovereign in practice as well as in name.",
+ "If you like it, I'll make the first batch to go out with the next round of grants."),
+"mathys": (
+ "I read about the open-source community you are growing around emlint, through workshops, hackathons and calls. A link in a chat scrolls away by evening, so here is something that doesn't.",
+ "A small glowing piece for the workshop table. At the start of the day each participant picks one up, and a tap opens the tutorial for exactly the concept on the table. At the end of the day they rewrite it themselves so it points to their first open issue. It goes home in a pocket and ends up beside a keyboard.",
+ "An object on a desk is still there next month. Rewriting it is also a first small act of contribution, done with their own hands. A year later the same piece can open the next community call, or the pull request they are proudest of.",
+ "I'll make a set for your next workshop if you'd like."),
+"valentina": (
+ "I read about your security audit of open-source investigation tools, including Bellingcat's toolkit. This one is a request as much as an idea.",
+ "A sticker inside a notebook cover, holding a short note: a contact and a meeting point, in words only the investigator understands. To a border officer it is a notebook. Nobody knows there is anything to scan, so nobody scans it.",
+ "The chip needs no battery, no app and no account, so there is nothing on her phone to find. The honest part is that hiding works only while nobody knows to look. A tool that asks people to trust it with their safety should be tested by someone who does that for a living, and your framework is the right test. Whatever you find, I will publish.",
+ "I'd be grateful if you attacked it."),
+}
+
 moz = [
 ("A MozFest badge you keep",
- "Every attendee receives a badge with a chip inside. At a table near the door, they write whatever they want onto it in under a minute: their project, their contact, the session they are running. For three days the badge is their introduction. On the fourth day it is still theirs, and they can rewrite it for the rest of its life.",
- "Conference badges usually send data to an organiser. This one stores nothing anywhere except in the attendee's hand. A festival about who controls technology hands every guest a small working answer."),
+ "I would like every attendee to arrive to a badge with a chip inside. At a table near the door they write whatever they like onto it in under a minute: their project, their contact, the session they are running. For three days it is their introduction. On the fourth day it is still theirs, and they can rewrite it for the rest of its life.",
+ "How NFC helps: conference badges usually send data to an organiser. This one stores nothing anywhere except in the attendee's hand, so a festival about who controls technology gets to hand every guest a small, working answer."),
 ("A poster that answers back",
- "Mozilla's wildposting already puts arguments on walls. Behind the paper of each poster sits a locked chip. Someone walking past holds up a phone, and the poster answers: the action to take, the story behind the line, or a recording of it read aloud.",
- "A QR code can be covered by a fake in seconds and tells everyone it is there. A chip behind the paper is far harder to tamper with, and it turns a wall into a conversation. The stunt becomes a campaign people can act on while they are still standing in front of it."),
+ "Your wildposting already puts arguments on walls. I would put a locked chip behind the paper of each poster. Someone walking past holds up a phone and the poster answers: the action to take, the story behind the line, or a recording of it read aloud.",
+ "How NFC helps: a QR code can be covered by a fake in seconds, and it tells everyone it is there. A chip behind the paper is far harder to tamper with, and it turns a wall into a conversation. The stunt becomes a campaign people can act on while they are still standing in front of it."),
 ("A piece for every Fellow",
- "At the July kick-off, each Fellow is handed a piece made for their project. It opens their current work with one tap. As the project moves, they rewrite it themselves. By the end of the year the cohort carries its own living directory in its pockets.",
- "Fellows spend a year explaining difficult work to funders, journalists and strangers. A piece that opens the newest version of that work, with no card to reprint and no link to go stale, is a small daily kindness. I will make them at my own bench and bring the portable studio to every gathering."),
+ "At the July kick-off I would hand each Fellow a piece made for their project. One tap opens their current work. As the project moves, they rewrite it themselves, and by the end of the year the cohort carries its own living directory in its pockets.",
+ "How NFC helps: Fellows spend a year explaining difficult work to funders, journalists and strangers. A piece that opens the newest version, with no card to reprint and no link gone stale, is a small daily kindness. I will make them at my own bench and bring my portable studio to every gathering."),
 ("Common Voice at the library desk",
- "A small glowing piece sits on the front desk of a public library. A visitor taps it, and Common Voice opens in the local language. In under a minute they have given a sentence of their voice, with nothing to install.",
- "Common Voice grows when contributing is easy for people who would never go looking for it. Libraries already serve every language in a town. One piece per desk costs less than a cup of coffee and can be repointed to a new language whenever a librarian chooses."),
+ "A small glowing piece sits on the front desk of a public library. A visitor taps it and Common Voice opens in the local language. In under a minute they have given a sentence of their voice, with nothing to install.",
+ "How NFC helps: Common Voice grows when contributing is easy for people who would never go looking for it, and libraries already serve every language in a town. One piece per desk costs less than a cup of coffee, and a librarian can repoint it to a new language whenever they choose."),
 ]
 
 uses = [
@@ -200,10 +253,11 @@ panels = "".join(f'''<article class="fellow" id="{i}">
 <p class="where">{e(place)}</p>
 <h3>{e(name)}</h3>
 <p class="proj">{e(proj)}</p>
-<h4>What they are building</h4><p>{e(build)}</p>
-<h4>The piece</h4><p class="piece">{e(piece)}.</p>
-<h4>The moment it is for</h4><p>{e(moment)}</p>
-<h4>Why it helps the work</h4><p>{e(why)}</p>
+<p class="hello">{e(name.split()[0])},</p>
+<p>{e(notes[i][0])}</p>
+<h4>What I came up with</h4><p>{e(notes[i][1])}</p>
+<h4>How NFC could help</h4><p>{e(notes[i][2])}</p>
+<p class="close">{e(notes[i][3])} <span class="sig">Shae</span></p>
 </div>
 {phone(pt, pr, piece)}
 </article>''' for k, (i, name, proj, place, build, piece, moment, why, pt, pr) in enumerate(fellows, 1))
@@ -293,7 +347,7 @@ section:not(.alt):not(.dark) .card{background:var(--alt)}
 .fellow .proj{font-size:21px;color:var(--soft);margin:0 0 8px}
 .fellow h4{font-size:13px;font-weight:600;color:var(--soft);margin:32px 0 8px;letter-spacing:.01em}
 .fellow p{margin:0;max-width:38em}
-.fellow .piece{font-size:21px;font-weight:600;letter-spacing:-.01em}
+.fellow .hello{font-size:24px;font-weight:600;letter-spacing:-.01em;color:var(--ink);margin:32px 0 8px}.fellow .close{margin-top:32px;color:var(--ink);font-weight:500}.fellow .sig{display:block;margin-top:4px;color:var(--soft);font-weight:400}.fellow .piece{font-size:21px;font-weight:600;letter-spacing:-.01em}
 .note{margin:32px 0 0;font-size:15px;color:var(--soft);max-width:44em}
 .list{list-style:none;margin:0;padding:0;display:grid;gap:0 48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
 .list a{display:block;padding:16px 0;border-top:1px solid var(--line);color:var(--ink)}
@@ -357,7 +411,7 @@ page = f'''<!DOCTYPE html>
 <p class="eyebrow">For the Mozilla Foundation Fellowships team</p>
 <h1>Hidden in plain sight.</h1>
 <p class="lede">I hide a rewritable chip inside glowing jewellery and everyday objects. It carries whatever its owner needs and changes whenever they say. <strong>For someone living under another person's control, it carries the way out.</strong></p>
-<p class="aside">Yes, this is the real address. Below: the pieces, an idea for each 2026 Fellow, four for Mozilla, and a free library.</p>
+<p class="aside">I'm Shae. I read what each of the ten 2026 Fellows is building and wrote each of them a short note, with an idea for how a hidden chip could help. Four more notes are for Mozilla itself.</p>
 <div class="btnrow"><a class="b" href="#fellows">See the ten ideas</a><a class="b alt" href="#library">Read the free books</a></div>
 </div>
 <div class="demo">
@@ -421,16 +475,16 @@ page = f'''<!DOCTYPE html>
 </div></section>
 
 <section class="alt" id="fellows"><div class="wrap">
-<h2>One idea for each 2026 Fellow</h2>
-<p class="sub">I read what each Fellow is building and asked one question: where would it help to put this work in someone's hand?</p>
+<h2>A note for each of the 2026 Fellows</h2>
+<p class="sub">If you are one of the ten, hello. I read what Mozilla published about your project and asked where it might help to put your work in someone's hand. These are my answers.</p>
 <div class="chips" aria-label="Jump to a Fellow">{chips}</div>
 {panels}
-<p class="note">These are designs, offered as gifts with no strings. No Fellow asked for them or endorses them, and each one uses only what the Fellow has published about their project. The phone screens are sketches of what a tap could open. If any of these is useful, I would be glad to build it.</p>
+<p class="note">Nobody asked me to write these, and no Fellow has seen them or endorses them. I used only what Mozilla published about each project, so I may have details wrong. If I have, tell me and I will fix it. Every idea is a gift, with no strings.</p>
 </div></section>
 
 <section id="mozilla"><div class="wrap">
 <h2>Four ideas for Mozilla itself</h2>
-<p class="sub">Mozilla already argues that people should control their technology. These put that argument in people's hands.</p>
+<p class="sub">To the Fellowships team: the phrase in your call that stayed with me was \"an argument you can hold in your hand\". Here are four, written for you.</p>
 <div class="grid two">{mozc}</div>
 </div></section>
 
