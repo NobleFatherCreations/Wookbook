@@ -8,9 +8,9 @@ F=[
 ("Project Summary",200,(120,190),"w",
 """It is built. Hundreds of glowing pendants and bracelets sit finished, each hiding a chip a phone reads. To whoever searches her bag, it is jewellery. To the woman wearing it, it holds her way out: a safety plan, a number, a note only she can read.
 
-Its owner rewrites it in a minute, so it can hold a recipe or a medical card. A thousand ordinary pieces are already worn, each cover for hers.
+Its owner rewrites it in a minute, so it can hold a recipe. A thousand ordinary pieces are already worn, each cover for hers.
 
-Paid survivors, shelter workers and psychologists with a veto shape every piece. One on a shelter's intake desk opens all fifteen books with a tap; five hundred personal ones go home free. A public campaign hands strangers a piece and one question: who does it answer to?
+Paid survivors, shelter workers and psychologists with a veto shape every piece. One at a shelter desk, festival gate or church door opens all fifteen books with a tap; five hundred personal ones go home free. A public campaign hands strangers a piece and one question: who does it answer to?
 
 Nobody funds this yet: too physical for technology funders, too technical for shelter funders.
 
@@ -18,7 +18,7 @@ I survived narcissistic abuse and wrote fifteen free books on how control works.
 
 I built all of this alone, and I'd rather not. So help me change the world. I hope you aren't narcissists. 😅"""),
 ("Target Users",50,(18,45),"w",
-"Everyone, because each owner programs their piece for their own life. It starts with people living under someone else's control: survivors planning to leave, elders being robbed, people with dementia and their carers, teenagers whose feeds are learning them, and the shelters that protect them."),
+"Everyone, because owners program their own pieces. It starts with people living under someone else's control: survivors planning to leave, elders being robbed, people with dementia and their carers, teenagers whose feeds are learning them, and the shelters, festivals and faith communities that protect them."),
 ("Traction to Date",50,(18,45),"w",
 """Over a thousand people carry a piece I made, and hundreds more sit finished. Live and free today: fifteen books, 335 decoded tactics, 139 NFC recipes. I counted by hand, because nothing I make reports back. One psychologist said my festival guide "could save lives." """.strip()),
 ("Project Impact",150,(55,135),"w",
@@ -26,7 +26,7 @@ I built all of this alone, and I'd rather not. So help me change the world. I ho
 
 A woman wears a glowing pendant her partner has seen a hundred times. Inside are her safety plan and the shelter's number. He searches her phone and finds nothing. At the shelter's door, one glowing stone opens every book with a tap. A man with dementia walks out at night, and his coat tag tells whoever finds him who to call.
 
-In the field, every shelter keeps one at the door like a phone number, and makers everywhere copy the kit. People ask one question of every device, app and AI: who does it answer to? A billion of them stop accepting "not you." Mozilla gets to say it started here."""),
+In the field, every shelter, festival and congregation keeps one at the door like a phone number, and makers everywhere copy the kit. People ask one question of every device, app and AI: who does it answer to? A billion of them stop accepting "not you." Mozilla gets to say it started here."""),
 ("Disruption",50,(8,45),"w",
 "It disrupts stalkerware and every controller who reads a phone, because her way out no longer lives there. It also disrupts companies that charge rent to reach your own things. Once you have held technology that answers only to you, the rent looks optional."),
 ("Project Milestones",150,(65,135),"w",
@@ -34,13 +34,13 @@ In the field, every shelter keeps one at the door like a phone number, and maker
 
 Q1 (June-August): I pay survivors, shelter workers, psychologists and a security expert, and give them a veto. The $25,000 pays them and materials. At the July kick-off, every Fellow gets a piece.
 
-Q2 (September-November): The campaign opens at MozFest: name an obstacle, leave with a piece you own. A thousand more sit in libraries, cafes and bus shelters for strangers to rewrite.
+Q2 (September-November): The campaign opens at MozFest: name an obstacle, leave with a piece you own. A thousand more sit in cafes and bus shelters for strangers to rewrite.
 
-Q3 (December-February): Reviewers finish 335 Decoder tactics and the crisis guidance in fifteen books. Each partner shelter gets an intake piece that opens the library with a tap, and residents get five hundred personal pieces, each programmed with the person who will wear it.
+Q3 (December-February): Reviewers finish 335 Decoder tactics and crisis guidance in fifteen books. Each partner shelter, festival and faith community gets a piece that opens the library with a tap, and residents get five hundred personal pieces, each programmed with the person who will wear it.
 
 Q4 (March-May): The open kit ships: the reviewed library, the method, a guide to when hiding is the wrong answer, and an honest list of failures."""),
 ("Public benefit",150,(55,135),"w",
-"""Shelter staff get a kit and a reviewed library, journalists get a plain map of how control works, AI builders get the Decoder as a test, and makers get every design to copy. The library is free, with books for women recovering, men in coercive relationships, children, the adult child of a parent being robbed, and people facing a coercive workplace, a faith turned into machinery, or a feed that learns them.
+"""Shelter staff, festival medics and faith leaders get a kit and a reviewed library, journalists get a plain map of how control works, AI builders get the Decoder as a test, and makers get every design to copy. The library is free, with books for women recovering, men in coercive relationships, children, the adult child of a parent being robbed, and people facing a coercive workplace, a faith turned into machinery, or a feed that learns them.
 
 Shelters get an intake piece and personal pieces free; one tap gives every resident the library, no paper to find. Any NFC chip works, at cents each. Every page I publish runs with no analytics and no cookies. I'd rather be copied than be the only one.
 

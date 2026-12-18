@@ -207,9 +207,9 @@ work = [
 ]
 quarters = [
 ("Q1", "June to August", "Experts first", "I pay survivors, shelter workers, psychologists and a security expert, and give them a veto. The $25,000 pays them and the materials. At the July kick-off, every Fellow gets a piece for their project."),
-("Q2", "September to November", "Into the open", "The campaign opens at MozFest: name an obstacle, leave with a piece you own. A thousand more sit in libraries, cafes and bus shelters for strangers to rewrite."),
-("Q3", "December to February", "Into shelters", "Reviewers finish the 335 Decoder tactics and the crisis guidance in fifteen books. Five hundred hidden pieces go to shelters free, each programmed with the person who will wear it."),
-("Q4", "March to May", "Open kit", "The kit ships: the reviewed library, the method, a guide to when hiding is the wrong answer, and an honest list of what failed."),
+("Q2", "September to November", "Into the open", "The wildposted campaign opens at MozFest: name an obstacle, leave with a piece you own. A thousand more sit in cafes and bus shelters, labelled \"Answers to you,\" for strangers to rewrite."),
+("Q3", "December to February", "Into shelters", "Reviewers finish the 335 Decoder tactics and the crisis guidance in fifteen books. Each partner shelter, festival and faith community gets a piece that opens the library with a tap, and residents get five hundred personal pieces, each programmed with its wearer."),
+("Q4", "March to May", "Open kit", "The kit ships: the reviewed library, the phone-history test, a guide to when hiding is the wrong answer, and an honest list of what failed."),
 ]
 faq = [
 ("If the method is public, can't someone just look for it?", "Anyone can scan any object with a phone. That is why the pieces exist in the thousands. Most hold a recipe, a menu or a name, so a scan finds nothing worth finding. The hidden ones carry words that mean nothing to anyone but the wearer. And the open kit includes a guide to when hiding is the wrong answer, because for some people it is."),
@@ -416,6 +416,7 @@ section.dark .card:hover{border-color:color-mix(in srgb,var(--glow) 40%,#2a2a2e)
 @media(max-width:820px){#fellows .fellow{padding:32px 24px;border-radius:24px}#fellows .fellow::before{left:24px}}
 body{--sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif}.why .kick,#fellows .fellow .screen *,#fellows .fellow .where,#fellows .fellow .proj{font-family:var(--sans)!important}
 #fellows .fellow .screen .k{font-size:12px;line-height:1.3}#fellows .fellow .screen .t{font-size:21px;line-height:1.2;font-weight:600}#fellows .fellow .screen li{font-size:15px;line-height:1.35}
+#doors .card{display:flex;flex-direction:column;justify-content:flex-start}#doors .card .bk{margin-top:auto;padding-top:16px;color:var(--ink);font-size:15px}#doors .grid{align-items:stretch}
 details{transition:background .2s}details[open]{background:color-mix(in srgb,var(--acc) 5%,transparent)}
 @media (prefers-reduced-motion:reduce){.orb,.orb::before,.orb::after{animation:none}.card:hover,.uses li:hover{transform:none;padding-left:0}}
 
@@ -453,7 +454,7 @@ page = f'''<!DOCTYPE html>
 <style>{CSS}</style>
 </head>
 <body>
-<nav aria-label="Sections"><div class="wrap"><b><a href="{B}">Noble Father Creations</a></b><a href="#hidden">Hidden</a><a href="#year">The year</a><a href="#fellows">Fellows</a><a href="#mozilla">Mozilla</a><a href="#library">Books</a><a href="{B}">Home</a></div></nav>
+<nav aria-label="Sections"><div class="wrap"><b><a href="{B}">Noble Father Creations</a></b><a href="#hidden">Hidden</a><a href="#doors">Where</a><a href="#year">The year</a><a href="#fellows">Fellows</a><a href="#mozilla">Mozilla</a><a href="#cohort">Cohort</a><a href="#library">Books</a><a href="{B}">Home</a></div></nav>
 
 <header><div class="wrap hero">
 <div>
@@ -478,7 +479,7 @@ page = f'''<!DOCTYPE html>
 <h2>I started before I applied.</h2>
 <p class="big2">Mozilla's call asks for someone who takes initiative, so I took some. I read what each of the ten 2026 Fellows is building. For each one I came up with something that might help, and I wrote it to them directly. For Mozilla I came up with four more. Nobody asked me to, and nobody paid me.</p>
 <p>This is what working with me looks like. I listen to what is in your way, I come back with an object you can hold, and I make it by hand. Then I give away what I learned, so the next person can make their own.</p>
-<p>I built all of this alone, and I'd rather not. That is what the cohort is for.</p>
+<p>I built all of this alone, and I'd rather not. That is what the cohort is for.</p><p>If you would like to hold one, tell me where to send it and I will mail it to you.</p>
 <div class="btnrow"><a class="b" href="#fellows">Read the ten notes</a><a class="b alt" href="#mozilla">The four for Mozilla</a></div>
 </div></section>
 
@@ -518,7 +519,22 @@ page = f'''<!DOCTYPE html>
 </div>
 </div></section>
 
-<section id="potential"><div class="wrap">
+<section id="doors"><div class="wrap">
+<p class="kick">One piece, many doors</p>
+<h2>It does not stop at the shelter door.</h2>
+<p class="sub">A wearable helps one person. A piece in the right place helps everyone who walks past it. My books already reach each of these places, so I put the piece where the book is needed.</p>
+<div class="grid">
+<article class="card"><h3>A shelter's intake desk</h3><p>One glowing stone on the desk opens the whole library for every woman, man and child who comes in. No stack of printed books sits in a bag for someone to find.</p><p class="bk"><a href="{B}/feminine">Sovereign Divine Feminine</a> · <a href="{B}/silence">The Silence</a> · <a href="{B}/children">Playground Protectors</a></p></article>
+<article class="card"><h3>A festival gate or medic tent</h3><p>A piece on the gate or the medic tent opens the harm-reduction guides and the way to help, for a guest or a friend who needs them in the field with no signal to search.</p><p class="bk"><a href="{B}/festival">The Festie Bible</a> · <a href="{B}/wook">The Festie Codex</a></p></article>
+<article class="card"><h3>A faith community's welcome table</h3><p>A small piece on the table opens a book that honors the faith and names the machinery, for a member who suspects a leader is using their trust. I would only make this with the community's own leaders, and the care contacts on it would be theirs.</p><p class="bk"><a href="{B}/faith">The Sacred Divide</a></p></article>
+<article class="card"><h3>A care home or a carer's kitchen</h3><p>A piece by the door tells a visitor how a loved one is being looked after, and gives the adult child the plain guide to elder financial exploitation. A coat tag brings a man with dementia home.</p><p class="bk"><a href="{B}/slowtake">The Slow Take</a></p></article>
+<article class="card"><h3>A break room or a union hall</h3><p>A piece on the wall gives a worker the language for what a coercive workplace is doing, without a search that the employer's network can see.</p><p class="bk"><a href="{B}/atwill">At Will</a></p></article>
+<article class="card"><h3>A library, a clinic, a school</h3><p>Anywhere people wait, a piece can hold the book for the person who needs it and never say so out loud: recovery, leaving, and the long after.</p><p class="bk"><a href="{B}/longafter">The Long After</a> · <a href="{B}/repair">The Repair</a></p></article>
+</div>
+<article class="card honest" style="margin-top:24px"><h3>What a tap leaves behind</h3><p>A fixed piece in a public place carries a link, and a phone's browser keeps a record of a link it opens. So for anything private, I write the words onto the chip itself, which leaves no history, and I suggest each place keeps a tablet beside the piece so nobody has to use their own phone. A chip holds only a few hundred characters, so it can never hold a book. It holds the way to one. Before I ship any of these I will test exactly what a tap leaves on an iPhone and on an Android, and publish the answer.</p></article>
+</div></section>
+
+<section class="alt" id="potential"><div class="wrap">
 <h2>One chip. No end of uses.</h2>
 <p class="sub">The piece that hides a safety plan is the same piece that does all of these. Each owner programs it for their own life, which is why it is for everyone.</p>
 <ul class="uses">{usec}</ul>
@@ -544,6 +560,20 @@ page = f'''<!DOCTYPE html>
 <h2>Four ideas for Mozilla itself</h2>
 <p class="sub">To the Fellowships team: the phrase in your call that stayed with me was \"an argument you can hold in your hand\". Here are four, written for you.</p>
 <div class="grid two">{mozc}</div>
+</div></section>
+
+<section class="alt" id="cohort"><div class="wrap">
+<p class="kick">If I am in the cohort</p>
+<h2>What you get from me.</h2>
+<p class="sub">A fellowship asks what a person will take. Here is what I would bring, and every item costs the cohort nothing.</p>
+<div class="grid">
+<article class="card"><h3>A piece for your project</h3><p>Every Fellow gets a piece made for their own work at the July kick-off, with a note like the ones above. Nothing to sign and nothing to return.</p></article>
+<article class="card"><h3>An answer on any call</h3><p>Bring me any obstacle, on any call. I will program the answer while we talk, and you will see it work in your hand before we hang up.</p></article>
+<article class="card"><h3>A studio you can borrow</h3><p>I bring a portable studio to cohort gatherings. Anyone can write, rewrite and test a chip at the table, and leave with a piece they own.</p></article>
+<article class="card"><h3>A second pair of eyes on the tricks</h3><p>My books teach people to spot manipulation. When a Fellow asks, I will read their tool or their campaign for the ones it might be using on its own users.</p></article>
+<article class="card"><h3>Everything open, so you can copy it</h3><p>The kit, the method, the phone-history test and the list of what failed are all free, so another Fellow can build on them without asking me.</p></article>
+<article class="card"><h3>What I take</h3><p>Everything a self-taught person cannot learn alone: how to run this as a standard, how to reach the people who fund shelters, and a room of people who will tell me where I am wrong.</p></article>
+</div>
 </div></section>
 
 <section id="questions"><div class="wrap">
