@@ -1,54 +1,30 @@
-# Intro video script for the top of /foshizzlemozilla
+# Intro video, about 2 minutes (about 290 words spoken)
 
-Length: about 90 seconds. One take is fine. Film on your phone, held sideways (landscape), in daylight.
-Say it in your own words. The lines below are a guide, and your version will sound better than mine.
-
-## What to have on the table
-
-- One glowing piece (pendant or keychain) with a chip inside.
-- Your phone, with NFC Tools open and two records ready to write.
-- Three plain things to stand in for the Fellows' ideas: a desk plate or small plaque, a piece of cloth, a sticker.
+Film it on your phone, sideways, in one room with good light. Say it in your own words if they come out better. Only say what the camera shows. Burn in captions (most people watch on mute).
 
 ## The script
 
-**1. You, to camera, holding the piece. (15 seconds)**
+**[0:00 to 0:12] Face to camera, pendant in hand**
+"Hi, I'm Shae. I'm a single dad of four in small-town Wisconsin. I make free books about how control works, and glowing jewellery with a secret inside."
 
-"Hi. I'm Shae Stovell. I'm a single father of four in small-town Wisconsin. I make two things. I write free books about how manipulation works, and I make objects like this one."
+**[0:12 to 0:35] Close on the pendant, tap it with your phone**
+"This looks like jewellery. Because it is. But there's a chip inside. I tap it with my phone and it opens whatever I put there. Watch. I'll change it now."
+*(Rewrite it on camera in one unbroken take: type a new line, hold the phone to it, tap again to show the new text.)*
+"Done. A minute, no app, no account. Whoever owns it decides what it says."
 
-**2. Close on the piece and the phone. (20 seconds)**
+**[0:35 to 1:00] Face to camera**
+"I built these for people being controlled by someone else. Anyone searching her bag sees a pendant. She sees her way out: a safety plan, a number, a note only she can read. I know this because I survived it, and I wrote fifteen books on it."
 
-"Inside this is a chip. It has no battery, and it costs a few cents. When I tap it with a phone, it opens whatever I put on it."
+**[1:00 to 1:30] Screen recording of the page, scroll the Fellow notes**
+"Before I applied, I read what each of last year's ten Fellows is building, and I wrote each of them a note about how a hidden chip could help. Arghya, a desk plate that holds a court's plain-language guide. Violeta, a costume chip that carries a community's licence terms. Nobody asked me to. It's all on this page."
 
-Tap it. Let the screen show the result.
+**[1:30 to 1:50] Face to camera**
+"If I'm in the cohort, here is what you get: a portable studio, free pieces for every Fellow, and I'll program an answer to any obstacle you bring me, while we're on the call. And five hundred pieces go to shelters free."
 
-"Right now that's my dog's name and my phone number."
+**[1:50 to 2:00] Face to camera, smile**
+"I've built all of this alone, and I'd rather not. Help me change the world."
 
-**3. Rewrite it on camera. Do not cut. (20 seconds)**
-
-"Now watch. I'm changing it."
-
-Write the new record. Tap again. Show the screen.
-
-"Now it's my grandmother's recipe. That took a few seconds. I didn't need an account, and no company sat in the middle. It answers to whoever is holding it."
-
-**4. You, to camera. (20 seconds)**
-
-"I read what each of the ten 2026 Fellows is building. For each one I asked a single question: where would it help to put that work in someone's hand? My ten answers are below, with four more for Mozilla."
-
-**5. Hold up the three props, one at a time. (15 seconds)**
-
-"So when you read them, picture this. A plate on a court clerk's desk. A chip sewn into a dancer's costume. A sticker on a notebook. One tap, and the work opens."
-
-**6. Close. (10 seconds)**
-
-"Nobody asked me to do this, and no Fellow has endorsed it. This is simply how I work. You name the obstacle, and I hand you the answer. Thank you for reading."
-
-## Before you upload
-
-- Swap the dog and the recipe for whatever is true for the piece you film. Only say what the camera shows.
-- Keep the rewrite in one unbroken shot. The whole point is that nobody can say it was edited.
-- Add captions. Many people watch with the sound off, and some reviewers cannot hear.
-- Save the file as `intro.mp4` and upload it into the same folder as the page, so that
-  `https://noblefathercreations.com/foshizzlemozilla/intro.mp4` opens on its own.
-- If the file is missing, the video section removes itself and the page still looks finished. You can submit without it.
-- Keep it under about 25 MB so it starts quickly on a phone.
+## After you film
+- Trim to under 2:15. Export as MP4.
+- Save it as `intro.mp4` and send it to me. I will put it at the top of the page and deploy.
+- Add captions, and say nothing about any number or name that you cannot show.

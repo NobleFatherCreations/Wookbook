@@ -77,37 +77,37 @@ notes = {
  "The chip is locked, so nobody can quietly change what it says, and it points to a page you control, so one update reaches every desk on the same day. There is no login, no app and no training session. You will know far better than I do what that page should say. I would just like to make the plate.",
  "If you want one, I'll make a first plate and send it."),
 "rose": (
- "I read about Open Elections Kenya and the blueprint you are building for other democracies to copy. Here is an idea for the last few feet between your open data and a voter standing in front of a wall.",
+ "Open Elections Kenya is meant to be copied by other democracies, so I thought about the last few feet between your open data and a voter standing in front of a wall.",
  "A chip sealed inside the polling-station notice. After the count, a voter holds her phone to the notice and the published result for that exact station opens, drawn from your open data. She compares it with the form posted beside it. If the two disagree, the same page tells her where to report it.",
  "A printed QR code can be covered by a fake sticker in seconds. A locked chip sealed inside the notice is much harder to swap, and it costs pennies a station, so any country that copies your blueprint can copy the notice too.",
  "I'd be glad to make a few for a pilot, whenever it suits you."),
 "rudy": (
- "I read about permissioned posts for the AT Protocol, and the idea that a community should be able to run a space it governs itself. Here is a small thing for the front door.",
+ "A community that governs its own space still needs a front door. Reading about permissioned posts for the AT Protocol, I kept thinking about invitations.",
  "A wax-sealed invitation. A moderator presses the seal onto an envelope and hands it to someone she trusts. He taps the seal with his phone and the join page for that one space opens. No feed recommended him and no algorithm ranked him. A person who already belongs vouched for him by hand.",
  "The moderator can rewrite the seal when the invitation changes, or retire it. For your reference implementation it is also a demo people remember, because they can watch a permission pass from one hand to another.",
  "If it is useful, I'll seal a set for your next community call."),
 "tazin": (
- "I read about No Clear Remedy: the documentary, the policy memo, the research brief and the training framework for law enforcement. I came up with two pieces, one for each audience.",
+ "No Clear Remedy has to work in a screening room and at a police front desk, and I wanted to help it travel between the two. I came up with two pieces, one for each.",
  "A card on every seat at a screening. One tap opens the policy memo, and beside it a plain page for anyone in the room this has happened to: what to save tonight, who can help, and what the law currently offers. Later, a second card sits on the front desk of a police station and opens the first-response steps from your training framework.",
  "A film moves a room for one evening. The seat card sends the next step home in a pocket, for the policymaker and the survivor alike. The desk card keeps the training in the building after the officer who took it has moved on. For a survivor who needs privacy, the same idea fits inside a piece of jewellery, which is the work I know best.",
  "Tell me which screening comes first and I'll have the cards made."),
 "violeta": (
- "I read about Paqarina, and the idea that Indigenous communities in Bolivia should own and license the movement data that embodied AI learns from. Here is what I came up with.",
+ "Paqarina gives Indigenous communities in Bolivia ownership of the movement data that embodied AI learns from. I wondered what that ownership looks like at the exact moment a camera turns on.",
  "A chip sewn into the hem of a dancer's costume. Before a camera rolls, the crew taps it and the community's own terms open: who may record this dance, for what, what a licence allows, and who to ask. The dancer does not have to explain anything or carry any paperwork. The answer is already in the cloth.",
  "The terms travel with the dancer to any festival, studio or lab. When the community changes its rules, it rewrites the cloth. Nothing sits on someone else's server. I would only ever make this with the community's say-so, and the words on it would be theirs, not mine.",
  "If the community is interested, I'd start with one costume and one conversation."),
 "ammara": (
- "I read about Euqda, and how it makes the hidden dependencies of civil society in West Asia and North Africa visible. Your threat models live in reports. The dependencies live in the room. Here is an idea that connects the two.",
+ "Euqda makes the hidden dependencies of civil society in West Asia and North Africa visible. Your threat models live in reports. The dependencies live in the room, so I came up with a way to connect the two.",
  "A sticker on each laptop, router and phone. An office manager walks around with her phone and taps each one. Every device opens its own page: which services it depends on, where those services are based, and the first step to take if they are cut off. She reads it in Arabic. Her colleague reads it in English.",
  "The report becomes a walk any staff member can take without technical training. On the day a service is withdrawn, the first step is already on the device that just stopped working. The stickers cost cents, and the office rewrites them as its setup changes.",
  "If it helps, I'll make a set for one office and you can tell me what's wrong with it."),
 "delphine": (
- "I read about Bias Lens, how you co-designed it with communities through hackathons and piloted it with more than a hundred journalists. Bias is easiest to record in the moment and hardest to remember a week later, so here is a way to catch it at the moment.",
+ "Bias Lens grew out of hackathons with communities and a pilot with more than a hundred journalists. Bias is easiest to record in the moment and hardest to remember a week later, so I looked for a way to catch it as it happens.",
  "A press card with a chip inside. A reporter in the field runs an interview through an AI tool and it gets a local phrase badly wrong. She taps the card on her lanyard and a short form opens. In twenty seconds she has logged what the tool said, what the speaker meant, and where it happened. A sticker on the shared newsroom computer opens the same form.",
  "The checklist and the logging form sit within reach of every journalist in the pilot, in their own words. At a hackathon, participants can program their own cards in a minute, so the people you build with also shape how it is carried.",
  "I'd be glad to make a batch for the next pilot."),
 "iara": (
- "I read about Fogo Cruzado's expansion to all 27 states, the sovereign language pipeline, and the micro-grants for people who audit what the AI gets wrong, including regional police jargon.",
+ "Fogo Cruzado is going to all 27 states, and an AI that reads police reports has to learn 27 ways of talking. The people who know those words are the grantees you are already funding.",
  "A card that arrives with every micro-grant. An auditor far from São Paulo is reading a police report where the AI has misread a local term. She taps the card and a one-screen form opens: the term, what it means here, and where she saw it. Her correction goes straight to your pipeline.",
  "Twenty-seven states means twenty-seven vocabularies, and the people who know them are your grantees. The card makes each of them a contributor from the first day, with no account to set up and nothing to install. That is how a language pipeline becomes sovereign in practice as well as in name.",
  "If you like it, I'll make the first batch to go out with the next round of grants."),
@@ -357,7 +357,7 @@ h4.h{font-size:21px;font-weight:600;margin:48px 0 8px}
 footer{padding:64px 0 96px;color:var(--soft);font-size:15px;border-top:1px solid var(--line)}
 footer p{margin:0 0 8px;max-width:44em}
 footer .big{font-size:clamp(24px,3.4vw,32px);line-height:1.25;color:var(--ink);font-weight:600;letter-spacing:-.015em;margin-bottom:24px;max-width:24em}
-.btnrow{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 0}
+.why{padding:0 0 96px}.why .wrap{max-width:760px}.why h2{margin-bottom:24px}.why p{font-size:19px;color:var(--soft);margin:0 0 16px}.why .big2{font-size:clamp(21px,2.6vw,26px);line-height:1.4;color:var(--ink);letter-spacing:-.01em}.btnrow{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 0}
 .b{display:inline-flex;align-items:center;min-height:48px;padding:12px 24px;border-radius:980px;font-size:17px;font-weight:500;background:#0a7d5a;color:#fff;transition:background .2s,transform .2s}
 .b:hover{background:#0c8f67;text-decoration:none}.b:active{transform:scale(.97)}
 .b.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}.b.alt:hover{background:var(--alt)}
@@ -423,6 +423,15 @@ page = f'''<!DOCTYPE html>
 </div></header>
 
 {FILMSEC}
+
+<section class="why" id="why"><div class="wrap">
+<p class="kick">Why you are reading this</p>
+<h2>I started before I applied.</h2>
+<p class="big2">Mozilla's call asks for someone who takes initiative, so I took some. I read what each of the ten 2026 Fellows is building. For each one I came up with something that might help, and I wrote it to them directly. For Mozilla I came up with four more. Nobody asked me to, and nobody paid me.</p>
+<p>This is what working with me looks like. I listen to what is in your way, I come back with an object you can hold, and I make it by hand. Then I give away what I learned, so the next person can make their own.</p>
+<p>I built all of this alone, and I'd rather not. That is what the cohort is for.</p>
+<div class="btnrow"><a class="b" href="#fellows">Read the ten notes</a><a class="b alt" href="#mozilla">The four for Mozilla</a></div>
+</div></section>
 
 <section class="dark" id="hidden"><div class="wrap">
 <h2>To whoever searches her bag, it is jewellery.</h2>
