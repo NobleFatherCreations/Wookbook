@@ -151,3 +151,6 @@ Follow-up order 49 (owner, 2026-12-17): "Read everything.  Tweak it and ensure i
 
 ## Order 57
 "Last time - find the hidden potential in what I do with nfc and books - and refine every aspect and detail of the LOI - and what the webpage says.  Do not use any of my wants - use your entire potential to make this LOI and page I link in letter the best powerful statement and showing of potential of what I can do"
+
+## Order 58
+[Photo of the Mozilla form: Current Role, Company / Organization / Affiliation *, LinkedIn Profile URL, GitHub URL, Builder Profile "Do you have a public link that we can open..." * with Yes selected.] "Please rewrite anything for the webpage and then deploy it.  Do a check of tracker they should all be removed from live sites . And tell me how to folll this o it"

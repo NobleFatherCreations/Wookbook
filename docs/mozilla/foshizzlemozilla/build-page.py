@@ -214,7 +214,9 @@ quarters = [
 faq = [
 ("If the method is public, can't someone just look for it?", "Anyone can scan any object with a phone. That is why the pieces exist in the thousands. Most hold a recipe, a menu or a name, so a scan finds nothing worth finding. The hidden ones carry words that mean nothing to anyone but the wearer. And the open kit includes a guide to when hiding is the wrong answer, because for some people it is."),
 ("What if someone checks her phone?", "Nothing about her plan lives on her phone. There is no account, no message and no history to find. Reading the words takes a free tag-reader app, the same one people use for recipes and wifi cards. The help sits in an object that looks like jewellery."),
-("Who is it for?", "Everyone, because each owner programs their own piece for their own life. It starts with the people who have the least control: survivors planning to leave, elders being robbed, people with dementia and their carers, teenagers whose feeds are learning them, and the shelters that protect them."),
+("Who is it for?", "It starts with people whose attacker is close, the one a privacy tool cannot help: survivors planning to leave, elders being robbed, people with dementia and their carers, teenagers whose feeds are learning them, and the shelters, festivals and faith communities that protect them. Then it is for everyone, because each owner programs their own piece for their own life."),
+("Why not just use an app?", "An app needs an account, a server and a place on her phone, and any of those can be found, switched off or read by someone who lives with her. A chip needs none of them. Nobody can log in to it, and no company can end it."),
+("Can a stranger write something bad onto a public piece?", "Not onto the ones I leave in public. I lock them against rewriting, so they can only be read. The pieces people rewrite are the ones they take home, and I teach them to make their own."),
 ("Is it safe? Who has checked it?", "Today, one survivor who writes and makes. That is the honest answer, and it is why the year starts by paying licensed psychologists, shelter workers, survivors and a security expert, and giving them a veto. Until they have checked the work, the books and the Decoder are not professionally reviewed."),
 ("How is it paid for?", "A chip costs cents, and any NFC chip works. My craft studio sells custom pieces to cafes, artists, care homes and families who would rather own their tools than rent them, and for every piece it sells, one goes to a shelter free. Sales pay for the library and the free pieces, so the work never waits on another grant. No Fellowship money goes into the studio."),
 ("Does this page track me?", "No analytics, no cookies, no accounts, and nothing loaded from anywhere else. My host keeps the standard server logs every web host keeps, and I do not use them to follow anyone."),
@@ -498,11 +500,11 @@ page = f'''<!DOCTYPE html>
 
 <section class="alt" id="built"><div class="wrap">
 <h2>It is already built.</h2>
-<p class="sub">I did not wait for funding to start. Nothing on this page is waiting for it to exist. A chip costs a few cents and needs no battery. I seal it inside an object, and a phone reads it with a tap.</p>
+<p class="sub">I did not wait for funding to start. Nothing on this page is waiting for it to exist. A chip costs a few cents and needs no battery. I seal it inside an object, and any phone reads it with a tap. A free tag app writes to it.</p>
 <div class="grid">
 <article class="card"><h3>Any object</h3><p>A pendant, a wax seal, a desk plate, a coat tag or a sticker. Many of mine glow in the dark, so they can be found at night.</p></article>
 <article class="card"><h3>Only its owner decides</h3><p>There is no account to lose, no subscription to cancel and no company in the middle. The owner chooses what it carries.</p></article>
-<article class="card"><h3>Rewritten in a minute</h3><p>When life changes, the owner taps the piece with a phone and writes something new. Nothing reports back to me, ever.</p></article>
+<article class="card"><h3>Rewritten in a minute</h3><p>When life changes, the owner taps the piece with a free tag app and writes something new. Nothing reports back to me, ever.</p></article>
 </div>
 <ol class="steps">
 <li><b>Name the obstacle</b>A person, a shelter, a cafe or a court says what is getting in the way.</li>

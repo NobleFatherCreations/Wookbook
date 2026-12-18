@@ -13,3 +13,5 @@
 - **Warning for any hub deploy:** the hub deploy replaces the whole site. Whoever deploys the hub next must keep the two lines above in `_redirects`, or the address stops working. The hub staging used was commit `08a9e4dc2` of branch `claude/laughing-lamport-n1mgkw`, with `catalogue-redesign.html` as `index.html` and `catalogue-redesign._redirects` as `_redirects`. All 158 other files matched the live site byte for byte.
 
 Hub deployed 2026-12-18: deploy 6b24b3e43007fd52f9faa2e5 (previous 6b24a37d77b0b02d2cdac9ce). /foshizzlemozilla now proxies noble-mozilla-ideas.netlify.app.
+
+Hub redeployed 2026-12-18 21:3x PT as 6b24c0f0e8f48b5e3c39fea2 after the other session deployed hub v23 (6b24ba99) WITHOUT the /foshizzlemozilla lines (the address 404ed). Staged from Books branch claude/laughing-lamport-n1mgkw hub/ plus the two lines. ANY future hub deploy from that branch must include these two rules in hub/catalogue-redesign._redirects or the address breaks again. Page site deploy: 6b24c0d49966ac9f318747d0.
