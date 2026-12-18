@@ -38,7 +38,7 @@ Months 10-12: The open kit ships. It holds the reviewed library, the method as a
 ("Public benefit",150,(55,135),"w",
 """The whole library is free: books for women recovering, for men in coercive relationships, for children and their guardians, for the adult child of a parent being robbed, and for people facing a coercive workplace, a faith turned into machinery, or a feed that is learning them. Around them sit the Pattern Decoder, twenty-one festival safety guides and the NFC guide.
 
-Everything runs on the cheapest sticker you can find, no purchase from me required, and collects nothing about the people using it. Other makers can copy every object and sell their own. I'd rather be copied than be the only one.
+Everything runs on the cheapest sticker you can find, no purchase from me required, and collects nothing about the people using it. Every page I publish runs with no tracking and no cookies. Other makers can copy every object and sell their own. I'd rather be copied than be the only one.
 
 And my work finally gets licensed professionals checking it. I'm the survivor. They're the experts. Both belong in the room."""),
 ("Most Relevant Professional Experience",150,(45,135),"w",

@@ -85,11 +85,11 @@ Months 7-9: I publish free recipe sets for twenty kinds of people and work, from
 
 Months 10-12: The open kit ships. It holds the reviewed library, the method as a worksheet, the note-encryption code, a guide to when a hidden tag is the wrong answer, and an honest list of what failed.
 
-### Public benefit  (123 of 150 words, strictest count)
+### Public benefit  (134 of 150 words, strictest count)
 
 The whole library is free: books for women recovering, for men in coercive relationships, for children and their guardians, for the adult child of a parent being robbed, and for people facing a coercive workplace, a faith turned into machinery, or a feed that is learning them. Around them sit the Pattern Decoder, twenty-one festival safety guides and the NFC guide.
 
-Everything runs on the cheapest sticker you can find, no purchase from me required, and collects nothing about the people using it. Other makers can copy every object and sell their own. I'd rather be copied than be the only one.
+Everything runs on the cheapest sticker you can find, no purchase from me required, and collects nothing about the people using it. Every page I publish runs with no tracking and no cookies. Other makers can copy every object and sell their own. I'd rather be copied than be the only one.
 
 And my work finally gets licensed professionals checking it. I'm the survivor. They're the experts. Both belong in the room.
 
@@ -163,7 +163,7 @@ Yes. The ideas, the story and the jokes are mine. I worked with Claude to study 
 
 ## To make true as soon as you can (reviewers may click for weeks)
 
-- **Turn off Cloudflare analytics in the Cloudflare dashboard.** The letter says your tools "collect nothing", and the page says it has no tracking. Cloudflare adds the script on the way out, so deleting it from the files will not remove it.
+- **Finish removing tracking from every page (you said this is under way).** The letter now says "Every page I publish runs with no tracking and no cookies", and the ideas page says the same. Before you submit, open any page, view source, and search for "cloudflareinsights". It must be gone. Cloudflare adds the script on the way out, so deleting it from the files will not remove it.
 - **Publish the note-encryption page** (branch `claude/kind-bohr-13zjap`, `workshop/nfcguide/seal.html`), and seal a real note and a decoy onto one chip.
 - **Program one tag with plain words** and read it in airplane mode, and one that plays a voice.
 - **Add the CC BY-SA line** to the Decoder and the NFC guide, and change the Decoder menu from "310 tactics" to 335.

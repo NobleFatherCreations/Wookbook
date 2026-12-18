@@ -61,12 +61,25 @@ tools=[
 ("How to Program NFC Tags","A free guide with 139 recipes.","nfc"),
 ("The glowing pieces","The objects themselves.","portals"),
 ]
+building={
+"arghya":"An adoption playbook for AI inside cautious public institutions, drawn from Adalat AI's work in India's courts.",
+"rose":"Open Elections Kenya, finished before the 2027 election and published as an open-source blueprint other democracies can build on.",
+"rudy":"Permissioned posts for the AT Protocol, with a spec, documentation and a reference implementation, so communities can run spaces they govern themselves.",
+"tazin":"No Clear Remedy, which asks what restitution looks like after AI-generated image abuse, through a documentary, a policy memo, a research brief and a training framework for law enforcement.",
+"violeta":"Paqarina, community-governed movement datasets, so Indigenous communities in Bolivia can own and license the movement data that embodied AI learns from.",
+"ammara":"Euqda, which makes the hidden infrastructure dependencies of civil society in West Asia and North Africa visible, with a network toolkit, a legal database, and reports and threat models in Arabic and English.",
+"delphine":"Bias Lens, co-designed with communities through hackathons and piloted with more than a hundred journalists.",
+"iara":"Fogo Cruzado's expansion to all 27 Brazilian states with a sovereign language pipeline, and micro-grants for journalists and activists who audit what the AI gets wrong, including regional police jargon.",
+"mathys":"An open-source community around emlint, grown through workshops, hackathons and calls, so more people can work with quantum software.",
+"valentina":"A security audit of open-source investigation tools, including Bellingcat's Online Investigation Toolkit, with an open security framework and practical safety guidance for investigators.",
+}
 chips="".join(f'<a href="#{i}">{e(n.split()[0])}</a>' for i,n,*_ in fellows)
 cards="".join(f'''<article class="card" id="{i}">
 <p class="where">{e(loc)}</p>
 <h3>{e(n)}</h3>
 <p class="proj">{e(p)}</p>
 <dl>
+<dt>What they are building</dt><dd>{e(building[i])}</dd>
 <dt>The object</dt><dd>{e(o)}.</dd>
 <dt>One tap opens</dt><dd>{e(t)}</dd>
 <dt>Why it helps</dt><dd>{e(w)}</dd>
@@ -106,7 +119,7 @@ h1{{font-size:clamp(40px,8vw,80px);line-height:1.05;letter-spacing:-.025em;font-
 .aside{{margin:24px 0 0;font-size:15px;color:var(--soft)}}
 .orb{{width:120px;height:120px;margin:56px auto 88px;border-radius:50%;background:radial-gradient(circle at 50% 45%,#fff 0,var(--glow) 38%,color-mix(in srgb,var(--glow) 35%,transparent) 62%,transparent 72%);position:relative}}
 .orb::after{{content:"";position:absolute;inset:-28px;border-radius:50%;border:1px solid color-mix(in srgb,var(--acc) 30%,transparent);box-shadow:0 0 0 22px color-mix(in srgb,var(--acc) 5%,transparent)}}
-section{{padding:96px 0}}section.alt{{background:var(--alt)}}
+section{{padding:96px 0}}section.film{{padding:0 0 96px;text-align:center}}.film video{{width:100%;max-width:880px;aspect-ratio:16/9;border-radius:18px;background:#000;display:block;margin:0 auto}}.film .cap{{margin:16px 0 0;font-size:15px;color:var(--soft)}}section.alt{{background:var(--alt)}}
 h2{{font-size:clamp(32px,5vw,48px);line-height:1.1;letter-spacing:-.02em;font-weight:600;margin:0 0 16px}}
 .sub{{font-size:21px;line-height:1.4;color:var(--soft);max-width:36em;margin:0 0 48px}}
 .grid{{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}}
@@ -150,6 +163,14 @@ footer p{{margin:0 0 8px;max-width:44em}}footer .big{{font-size:24px;line-height
 <p class="lede">A chip inside any object can carry whatever its owner needs and change whenever they say. <strong>This page shows what that could do for each of the ten 2026 Fellows, and for Mozilla itself.</strong></p>
 <p class="aside">Yes, this is the real address.</p>
 </div></header>
+
+<section class="film" id="film"><div class="wrap">
+<video controls playsinline preload="metadata" aria-label="A short introduction from Shae Stovell">
+<source src="https://noblefathercreations.com/foshizzlemozilla/intro.mp4" type="video/mp4">
+<source src="intro.mp4" type="video/mp4">
+</video>
+<p class="cap">A short hello, and one object rewritten on camera.</p>
+</div></section>
 
 <section class="alt" id="idea"><div class="wrap">
 <h2>The idea</h2>
@@ -197,8 +218,11 @@ footer p{{margin:0 0 8px;max-width:44em}}footer .big{{font-size:24px;line-height
 <footer id="about"><div class="wrap">
 <p class="big">I'm Shae Stovell. I made all of this alone, and I would rather not keep doing it alone.</p>
 <p>Noble Father Creations is one person in small-town Wisconsin: a single father of four who writes free books about manipulation and makes objects that answer only to their owner.</p>
-<p>This page uses no tracking, no cookies and no outside files. <a href="{B}">noblefathercreations.com</a></p>
+<p>This page and every page on my site use no tracking and no cookies. <a href="{B}">noblefathercreations.com</a></p>
 </div></footer>
+<script>
+{{const f=document.getElementById('film'),v=f&&f.querySelector('video');if(v){{const last=v.querySelector('source:last-of-type');last.addEventListener('error',()=>f.remove());}}}}
+</script>
 </body>
 </html>
 '''
