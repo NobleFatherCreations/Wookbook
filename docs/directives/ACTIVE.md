@@ -117,3 +117,5 @@ Follow-up order 42 (owner, 2026-12-17): "Knowing everything you know - do not us
 Follow-up order 43 (owner, 2026-12-17): "The focus is on the application.  Does every box best align with what they look for.  The funding model, etc.  I need the LOI to be powerful enough to bring people to the link, while also standing on its own if they don't.  We will adjust the site after that.  I do not want wasted words on my backstory that other words can better help get me accepted"
 
 Follow-up order 44 (owner, 2026-12-17): "The hidden note can just be in an object no one knows about except the owner.  It doesn't need anything else if a statue or a pendant has it"
+
+Follow-up order 45 (owner, 2026-12-17): "Please now audit the final submission and recommend changes that would help me in any way .  This whole process your not helping me with .  Explaining your response what my best version looks like"
