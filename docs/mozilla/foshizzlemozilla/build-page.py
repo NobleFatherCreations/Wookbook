@@ -65,9 +65,9 @@ fellows = [
 ("valentina", "Valentina Aguana Villegas", "Auditing open-source investigation tools", "Venezuela and Spain",
  "A security audit of open-source investigation tools, including Bellingcat's Online Investigation Toolkit, with an open security framework and practical safety guidance for investigators.",
  "A sticker inside a notebook cover, holding a sealed note",
- "An investigator crosses a border with an ordinary notebook. Inside the cover is a sticker. With her code, a tap opens a contact and a meeting point, encrypted on the chip itself. With any other code, the same tap opens a harmless note. Nothing leaves the phone, and nothing shows that a second note exists.",
+ "An investigator crosses a border with an ordinary notebook. Inside the cover is a sticker. With her code, a tap opens a contact and a meeting point, encrypted on the chip itself. With a second code, the same tap opens a harmless note. Nothing leaves the phone, and nothing shows that a second note exists.",
  "This is the idea I would most like her to attack. A tool that asks people to trust it with their safety should be audited by someone who does that for a living before anyone relies on it. The encryption is a single open page of code, small enough to read in one sitting, so it fits inside her framework like any other tool. Whatever she finds, I will publish.",
- "Enter your code", ["The right code opens the real note", "Any other code opens a harmless one", "Nothing leaves this phone", "Open code, one page"]),
+ "Enter your code", ["The right code opens the real note", "A second code opens a harmless one", "Nothing leaves this phone", "Open code, one page"]),
 ]
 
 moz = [
@@ -302,8 +302,8 @@ page = f'''<!DOCTYPE html>
 <p class="sub">To the woman wearing it, it is her way out. A person who controls someone reads their phone, their messages and their accounts. So I put the help somewhere else.</p>
 <div class="grid">
 <article class="card"><h3>It looks like nothing</h3><p>A glowing pendant, a bracelet, a keychain, a wax seal on a letter. The chip is sealed inside the resin, where nobody can see it or feel it. The piece has no screen, no battery and no light that blinks.</p></article>
-<article class="card"><h3>It carries the way out</h3><p>A safety plan. The number that answers at night. The list of documents to take. Where to go and who is waiting. The words sit on the chip itself, so they open with no signal and leave nothing in a browser history.</p></article>
-<article class="card"><h3>Two codes, one chip</h3><p>The most private note is encrypted on the chip. Her code opens the real note. Any other code opens a harmless one, and nothing shows that a second note exists.</p></article>
+<article class="card"><h3>It carries the way out</h3><p>A safety plan. The number that answers at night. The list of documents to take. Where to go and who is waiting. Plain words sit on the chip itself and open with no signal. The private note opens through one small page, and the guide shows how to clear the history.</p></article>
+<article class="card"><h3>Two codes, one chip</h3><p>The most private note is encrypted on the chip. Her code opens the real note. A second code opens a harmless one, for anyone who makes her open it, and nothing shows that a second note exists. Any other code shows nothing.</p></article>
 <article class="card"><h3>It changes when her life does</h3><p>She rewrites it in a minute with any phone she trusts. The plan for leaving becomes the plan for staying safe, then one day a recipe, because she no longer needs a plan.</p></article>
 <article class="card"><h3>Made with the people who wear it</h3><p>The Fellowship year pays survivors, shelter workers and licensed psychologists to shape every piece, and the first five hundred go to shelters free.</p></article>
 <article class="card honest"><h3>When hiding is the wrong answer</h3><p>Some people check everything, and any phone can read an unlocked chip. For some people, carrying one would add danger. That is why the private note is encrypted, why a security expert holds a veto over this work, and why the open kit will say plainly who should not use it.</p></article>

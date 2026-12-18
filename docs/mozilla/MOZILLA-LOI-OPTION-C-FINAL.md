@@ -60,7 +60,7 @@ I hide rewritable chips in glowing jewellery anyone can program for anything, so
 
 ### Project Summary  (188 words as a form counts them, 189 on the strictest count, limit 200)
 
-It is built. Hundreds of glowing pendants and bracelets sit finished on my bench, each with a hidden chip a phone reads with a tap. To whoever searches her bag, it is jewellery. To the woman wearing it, it holds her way out: a safety plan, a number, a note that shows a decoy to the wrong code.
+It is built. Hundreds of glowing pendants and bracelets sit finished on my bench, each with a hidden chip a phone reads with a tap. To whoever searches her bag, it is jewellery. To the woman wearing it, it holds her way out: a safety plan, a number, a note that a second code swaps for a decoy.
 
 Its owner rewrites it in a minute, so the same piece can hold a recipe or a medical card. A thousand ordinary pieces are already worn, and each is cover for hers.
 
@@ -142,7 +142,7 @@ The other eight are at https://noblefathercreations.com/foshizzlemozilla, with f
 
 ### Technical Expertise  (90 words as a form counts them, 90 on the strictest count, limit 100)
 
-I seal chips into glowing resin, wax and fabric so that nobody can tell they are there. The glow charges in daylight and needs no battery. A chip holds the words themselves, readable with no signal, and any NFC phone rewrites it in a minute. A tap can play a voice for people who cannot read a screen. My encryption page seals a real note and a decoy onto one chip, and a wrong code opens the decoy. AI assistants help me code, and I test every piece by hand.
+I seal chips into glowing resin, wax and fabric so that nobody can tell they are there. The glow charges in daylight and needs no battery. A chip holds the words themselves, readable with no signal, and any NFC phone rewrites it in a minute. A tap can play a voice for people who cannot read a screen. My encryption page seals a real note and a decoy onto one chip, and a second code opens the decoy. AI assistants help me code, and I test every piece by hand.
 
 *Why this answer:* The form asks which skills equip you to carry out the project. It leads with hiding, then the facts a technical reviewer needs, then honesty about AI help.
 
@@ -216,7 +216,7 @@ Yes. The ideas, the story and the jokes are mine. I worked with Claude to study 
 
 ## Statements the letter now makes that you make true
 
-- **The two-code note.** The Summary, Technical and the page all say a wrong code opens a decoy. The page that does this is on branch `claude/kind-bohr-13zjap` at `workshop/nfcguide/seal.html` and was not deployed when I last checked. Publish it, and seal a real note and a decoy onto one chip. This is the most important item after the upload, because a security-minded reviewer will ask to see it.
+- **The two-code note.** The Summary, Technical and the page all say a second code opens a decoy. (An earlier draft said a wrong code opens it. That was inaccurate: the page shows "Nothing here" for any code that is not the real or the decoy code, and I have corrected the letter and the page.) The page that does this is on branch `claude/kind-bohr-13zjap` at `workshop/nfcguide/seal.html` and was not deployed when I last checked. Publish it, and seal a real note and a decoy onto one chip. This is the most important item after the upload, because a security-minded reviewer will ask to see it.
 - **"Nobody can tell they are there."** Check one finished piece: the chip should not be visible through the resin in daylight.
 - **"Readable with no signal."** Program one tag with plain words and read it in airplane mode. A small chip holds a few hundred characters, so keep a safety note short or use a larger chip.
 - **A tap that plays a voice.** Program one.
@@ -229,7 +229,7 @@ Yes. The ideas, the story and the jokes are mine. I worked with Claude to study 
 
 | If this isn't done | Change |
 |---|---|
-| The encryption page won't be live soon | Summary: "a note that shows a decoy to the wrong code" becomes "a note only her code opens". Technical: "My encryption page seals" becomes "I am finishing an encryption page that seals" |
+| The encryption page won't be live soon | Summary: "a note that a second code swaps for a decoy" becomes "a note only her code opens". Technical: "My encryption page seals" becomes "I am finishing an encryption page that seals" |
 | Tracking can't be removed soon | Public benefit: delete "Every page I publish runs with no tracking and no cookies." |
 | The psychologist says no | Delete the last sentence of Traction |
 | The emoji breaks | "I hope you aren't narcissists. (Kidding. Mostly.)" |

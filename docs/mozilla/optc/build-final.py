@@ -75,7 +75,7 @@ o.append("""## Form choices
 
 ## Statements the letter now makes that you make true
 
-- **The two-code note.** The Summary, Technical and the page all say a wrong code opens a decoy. The page that does this is on branch `claude/kind-bohr-13zjap` at `workshop/nfcguide/seal.html` and was not deployed when I last checked. Publish it, and seal a real note and a decoy onto one chip. This is the most important item after the upload, because a security-minded reviewer will ask to see it.
+- **The two-code note.** The Summary, Technical and the page all say a second code opens a decoy. (An earlier draft said a wrong code opens it. That was inaccurate: the page shows "Nothing here" for any code that is not the real or the decoy code, and I have corrected the letter and the page.) The page that does this is on branch `claude/kind-bohr-13zjap` at `workshop/nfcguide/seal.html` and was not deployed when I last checked. Publish it, and seal a real note and a decoy onto one chip. This is the most important item after the upload, because a security-minded reviewer will ask to see it.
 - **"Nobody can tell they are there."** Check one finished piece: the chip should not be visible through the resin in daylight.
 - **"Readable with no signal."** Program one tag with plain words and read it in airplane mode. A small chip holds a few hundred characters, so keep a safety note short or use a larger chip.
 - **A tap that plays a voice.** Program one.
@@ -88,7 +88,7 @@ o.append("""## Form choices
 
 | If this isn't done | Change |
 |---|---|
-| The encryption page won't be live soon | Summary: "a note that shows a decoy to the wrong code" becomes "a note only her code opens". Technical: "My encryption page seals" becomes "I am finishing an encryption page that seals" |
+| The encryption page won't be live soon | Summary: "a note that a second code swaps for a decoy" becomes "a note only her code opens". Technical: "My encryption page seals" becomes "I am finishing an encryption page that seals" |
 | Tracking can't be removed soon | Public benefit: delete "Every page I publish runs with no tracking and no cookies." |
 | The psychologist says no | Delete the last sentence of Traction |
 | The emoji breaks | "I hope you aren't narcissists. (Kidding. Mostly.)" |
