@@ -127,3 +127,6 @@ Follow-up order 47 (owner, 2026-12-18): "I have begun the process of removing tr
 Follow-up order 48 (owner, 2026-12-17): "How can you tell me your auditing the words when you have things like "yes this is the real asdfesss" when they are already on the site.  Where is the personal conversation tone addressed to each member saying here is what I came up with for your project and how nfc could help.  Where is the audit that looks at what you wrote and throws it in the trash the way it's setup now and writes what I asked you to"
 
 Follow-up order 49 (owner, 2026-12-17): "Read everything.  Tweak it and ensure it shows initiative and the value I bring in a human friendly way.  Then give me an updated 2 Minute script to make a Video to send you to add to the top.  I'll send that and we will deploy after"
+
+## Order 50
+"Why are you not doing the things you can do but didn't"
