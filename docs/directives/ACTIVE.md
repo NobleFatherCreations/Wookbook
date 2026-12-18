@@ -107,3 +107,5 @@ STANDING RULE from order 37 (repeated by the owner many times): write the statem
 Follow-up order 38 (owner, 2026-12-16): "To be clear we not doing the wildcard slot we're doing public service concious creatorn"
 
 Follow-up order 39 (owner, 2026-12-17): "How can we focus more on the potential of my idea , the scope of ky free resources / instead of trickster.  Make me just as in depth of a l.o.i without that being the focus"
+
+Follow-up order 40 (owner, 2026-12-18): "I want plain full sentences - I want you to analyze both ideas and give me the most powerful aligned final version that lands on everything they look for - spoken with confidence - and I won't have time to do the videos so we're going to make a document sheet that has ideas for each member, and Mozilla itself I'll upload.  Design it as a beautiful Apple simplistic quality html with easy to navigate display that explains everything I need it to"
