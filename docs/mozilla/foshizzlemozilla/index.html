@@ -47,8 +47,11 @@ h1{font-size:clamp(44px,7.4vw,84px);line-height:1.03;letter-spacing:-.03em;font-
 .demo small{display:block;margin-top:12px;font-size:13px;color:var(--soft)}
 section{padding:96px 0}
 section.film{padding:0 0 96px;text-align:center}
-.film video{width:100%;max-width:880px;aspect-ratio:16/9;border-radius:18px;background:#000;display:block;margin:0 auto}
-.film .cap{margin:16px 0 0;font-size:15px;color:var(--soft)}
+.vids{display:flex;flex-wrap:wrap;gap:32px;justify-content:center;align-items:flex-start}
+.vid{margin:0;flex:0 1 340px}
+.vid h3{font-size:21px;font-weight:600;letter-spacing:-.01em;margin:0 0 16px}
+.vid video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:24px;background:#000;display:block;box-shadow:var(--shadow)}
+.vid figcaption{margin:12px 0 0;font-size:15px;color:var(--soft)}
 section.alt{background:var(--alt)}
 section.dark{background:#000;color:#f5f5f7;--ink:#f5f5f7;--soft:#a1a1a6;--line:#2c2c2e;--card:#1c1c1e;--acc:#5fe0ad;--glow:#5fe0ad;background-image:radial-gradient(60% 50% at 50% 0,rgba(95,224,173,.16),transparent 70%)}
 h2{font-size:clamp(32px,5vw,56px);line-height:1.07;letter-spacing:-.025em;font-weight:600;margin:0 0 16px}
@@ -193,7 +196,7 @@ details{transition:background .2s}details[open]{background:color-mix(in srgb,var
 </div>
 </div></header>
 
-
+<section class="film" id="film"><div class="wrap"><div class="vids"><figure class="vid"><h3>Demonstration of how it works</h3><video controls playsinline preload="metadata" aria-label="Demonstration of how it works"><source src="demo.mp4" type="video/mp4"></video><figcaption>Real pieces, rewritten on camera with a free app.</figcaption></figure></div></div></section>
 
 <section class="why" id="why"><div class="wrap">
 <p class="kick">Why you are reading this</p>
@@ -466,8 +469,7 @@ details{transition:background .2s}details[open]{background:color-mix(in srgb,var
 </div></footer>
 <script>
 (function(){
-var f=document.getElementById('film'),v=f&&f.querySelector('video');
-if(v){v.querySelector('source:last-of-type').addEventListener('error',function(){f.remove()})}
+document.querySelectorAll('.vid video source').forEach(function(x){x.addEventListener('error',function(){var g=x.closest('.vid');if(g)g.remove();var f=document.getElementById('film');if(f&&!f.querySelector('.vid'))f.remove()})});
 var D=[["A grandmother's recipe", ["Sunday bread, in her handwriting", "Read aloud in her voice"]], ["A way home", ["My name is Walter", "Please call my daughter"]], ["A medical card", ["Allergies and medication", "Who to call first"]], ["A safety plan", ["Where to go tonight", "The number that answers"]], ["A cafe menu", ["Today's soup and allergens", "Changed every morning"]], ["Anything its owner needs", ["No account, no server", "No company in the middle"]]],i=0,s=document.getElementById('demo'),b=document.getElementById('rewrite');
 function esc(x){var d=document.createElement('div');d.textContent=x;return d.innerHTML}
 b.addEventListener('click',function(){

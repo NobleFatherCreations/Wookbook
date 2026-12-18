@@ -154,3 +154,6 @@ Follow-up order 49 (owner, 2026-12-17): "Read everything.  Tweak it and ensure i
 
 ## Order 58
 [Photo of the Mozilla form: Current Role, Company / Organization / Affiliation *, LinkedIn Profile URL, GitHub URL, Builder Profile "Do you have a public link that we can open..." * with Yes selected.] "Please rewrite anything for the webpage and then deploy it.  Do a check of tracker they should all be removed from live sites . And tell me how to folll this o it"
+
+## Order 59
+[Attached video c3933b80-v12044gd0000dbbsvrnog65v0v2rtlvg.mov] "Give me a new 2 minute script to film introducing myself.  It's going to pair with this video I've made in the past showing how the items change .  So make the first video say introducing myself with the title for this one saying \"demonstration of how it works\" .  Don't deploy yet until I give you the video for the script your gonna give me"

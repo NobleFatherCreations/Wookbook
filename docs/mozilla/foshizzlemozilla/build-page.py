@@ -309,8 +309,11 @@ h1{font-size:clamp(44px,7.4vw,84px);line-height:1.03;letter-spacing:-.03em;font-
 .demo small{display:block;margin-top:12px;font-size:13px;color:var(--soft)}
 section{padding:96px 0}
 section.film{padding:0 0 96px;text-align:center}
-.film video{width:100%;max-width:880px;aspect-ratio:16/9;border-radius:18px;background:#000;display:block;margin:0 auto}
-.film .cap{margin:16px 0 0;font-size:15px;color:var(--soft)}
+.vids{display:flex;flex-wrap:wrap;gap:32px;justify-content:center;align-items:flex-start}
+.vid{margin:0;flex:0 1 340px}
+.vid h3{font-size:21px;font-weight:600;letter-spacing:-.01em;margin:0 0 16px}
+.vid video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:24px;background:#000;display:block;box-shadow:var(--shadow)}
+.vid figcaption{margin:12px 0 0;font-size:15px;color:var(--soft)}
 section.alt{background:var(--alt)}
 section.dark{background:#000;color:#f5f5f7;--ink:#f5f5f7;--soft:#a1a1a6;--line:#2c2c2e;--card:#1c1c1e;--acc:#5fe0ad;--glow:#5fe0ad;background-image:radial-gradient(60% 50% at 50% 0,rgba(95,224,173,.16),transparent 70%)}
 h2{font-size:clamp(32px,5vw,56px);line-height:1.07;letter-spacing:-.025em;font-weight:600;margin:0 0 16px}
@@ -436,14 +439,16 @@ details{transition:background .2s}details[open]{background:color-mix(in srgb,var
 @media (max-width:600px){nav b{display:none}nav .wrap{gap:12px;justify-content:space-between}header{padding:56px 0 64px}section{padding:64px 0}.card{padding:24px}.sub{font-size:19px;margin-bottom:32px}}
 '''
 
-VIDEO = False  # set True once intro.mp4 is uploaded beside the page
-FILMSEC = f'''<section class="film" id="film"><div class="wrap">
-<video controls playsinline preload="metadata" aria-label="A short introduction from Shae Stovell">
-<source src="{B}/foshizzlemozilla/intro.mp4" type="video/mp4">
-<source src="intro.mp4" type="video/mp4">
-</video>
-<p class="cap">A short hello, and one piece rewritten on camera in a single take.</p>
-</div></section>''' if VIDEO else ""
+# Two films, each shown only when its file sits beside this script (intro.mp4, demo.mp4).
+FILMS = [
+ ("intro.mp4", "Introducing myself", "A short hello from Shae."),
+ ("demo.mp4", "Demonstration of how it works", "Real pieces, rewritten on camera with a free app."),
+]
+_figs = ""
+for _fn, _title, _cap in FILMS:
+    if os.path.exists(os.path.join(HERE, _fn)):
+        _figs += f'''<figure class="vid"><h3>{_title}</h3><video controls playsinline preload="metadata" aria-label="{_title}"><source src="{_fn}" type="video/mp4"></video><figcaption>{_cap}</figcaption></figure>'''
+FILMSEC = f'''<section class="film" id="film"><div class="wrap"><div class="vids">{_figs}</div></div></section>''' if _figs else ""
 d0 = demo[0]
 page = f'''<!DOCTYPE html>
 <html lang="en">
@@ -617,8 +622,7 @@ page = f'''<!DOCTYPE html>
 </div></footer>
 <script>
 (function(){{
-var f=document.getElementById('film'),v=f&&f.querySelector('video');
-if(v){{v.querySelector('source:last-of-type').addEventListener('error',function(){{f.remove()}})}}
+document.querySelectorAll('.vid video source').forEach(function(x){{x.addEventListener('error',function(){{var g=x.closest('.vid');if(g)g.remove();var f=document.getElementById('film');if(f&&!f.querySelector('.vid'))f.remove()}})}});
 var D={json.dumps(demo)},i=0,s=document.getElementById('demo'),b=document.getElementById('rewrite');
 function esc(x){{var d=document.createElement('div');d.textContent=x;return d.innerHTML}}
 b.addEventListener('click',function(){{
