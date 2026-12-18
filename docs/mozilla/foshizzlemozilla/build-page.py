@@ -447,7 +447,7 @@ FILMS = [
 _figs = ""
 for _fn, _title, _cap in FILMS:
     if os.path.exists(os.path.join(HERE, _fn)):
-        _figs += f'''<figure class="vid"><h3>{_title}</h3><video controls playsinline preload="metadata" aria-label="{_title}"><source src="{_fn}" type="video/mp4"></video><figcaption>{_cap}</figcaption></figure>'''
+        _figs += f'''<figure class="vid"><h3>{_title}</h3><video controls playsinline preload="metadata" poster="poster-{_fn[:-4]}.jpg" aria-label="{_title}"><source src="{_fn}" type="video/mp4"></video><figcaption>{_cap}</figcaption></figure>'''
 FILMSEC = f'''<section class="film" id="film"><div class="wrap"><div class="vids">{_figs}</div></div></section>''' if _figs else ""
 d0 = demo[0]
 page = f'''<!DOCTYPE html>
