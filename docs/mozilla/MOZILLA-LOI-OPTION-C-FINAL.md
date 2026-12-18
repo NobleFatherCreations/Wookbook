@@ -58,9 +58,9 @@ I hide rewritable chips in glowing jewellery anyone can program for anything, so
 
 *Why this answer:* The form asks: 'In one sentence, what makes your project interesting?' The interesting thing is the last clause. Because anyone can program a piece for anything, thousands of ordinary pieces exist, and that is exactly what hides hers. The potential and the hidden use stop being two ideas and become one.
 
-### Project Summary  (188 words as a form counts them, 189 on the strictest count, limit 200)
+### Project Summary  (185 words as a form counts them, 186 on the strictest count, limit 200)
 
-It is built. Hundreds of glowing pendants and bracelets sit finished on my bench, each with a hidden chip a phone reads with a tap. To whoever searches her bag, it is jewellery. To the woman wearing it, it holds her way out: a safety plan, a number, a note that a second code swaps for a decoy.
+It is built. Hundreds of glowing pendants and bracelets sit finished on my bench, each with a hidden chip a phone reads with a tap. To whoever searches her bag, it is jewellery. To the woman wearing it, it holds her way out: a safety plan, a number, a note in words only she understands.
 
 Its owner rewrites it in a minute, so the same piece can hold a recipe or a medical card. A thousand ordinary pieces are already worn, and each is cover for hers.
 
@@ -102,7 +102,7 @@ It disrupts anyone whose control depends on reading another person's phone, beca
 
 *Why this answer:* The form asks who and why. Two answers, each with its reason: the person whose control depends on reading a phone, and the companies that charge rent.
 
-### Project Milestones  (135 words as a form counts them, 140 on the strictest count, limit 150)
+### Project Milestones  (132 words as a form counts them, 137 on the strictest count, limit 150)
 
 Everything already exists. The year puts experts behind it and puts it in public.
 
@@ -112,7 +112,7 @@ Q2 (September-November): The campaign opens at MozFest, where people name an obs
 
 Q3 (December-February): Reviewers finish 335 Decoder tactics and the crisis guidance in fifteen books. Five hundred hidden pieces go to shelters, free.
 
-Q4 (March-May): The open kit ships: the reviewed library, the method, the encryption code, a guide to when hiding is the wrong answer, and an honest list of what failed.
+Q4 (March-May): The open kit ships: the reviewed library, the method, a guide to when hiding is the wrong answer, and an honest list of what failed.
 
 *Why this answer:* The form asks for a quarterly timeline with deliverables, so it is now Q1 to Q4 with the real months. MozFest is in October, which is Q2; version 12 had it in the wrong quarter. Q2 is new and is what makes this a Creative Advocacy project: Mozilla's call asks for 'participatory stunts' and 'a stunt into a campaign', and a thousand pieces left for strangers to rewrite is both. It also makes more ordinary pieces, which is more cover for the hidden ones.
 
@@ -140,11 +140,11 @@ The other eight are at https://noblefathercreations.com/foshizzlemozilla, with f
 
 *Why this answer:* The form asks for two or three examples with impact or leadership. It gives three. The opening joke is the reason to click, and the box still proves everything if they don't. The two Fellows named are two of the four Mozilla's own call showcases.
 
-### Technical Expertise  (90 words as a form counts them, 90 on the strictest count, limit 100)
+### Technical Expertise  (89 words as a form counts them, 89 on the strictest count, limit 100)
 
-I seal chips into glowing resin, wax and fabric so that nobody can tell they are there. The glow charges in daylight and needs no battery. A chip holds the words themselves, readable with no signal, and any NFC phone rewrites it in a minute. A tap can play a voice for people who cannot read a screen. My encryption page seals a real note and a decoy onto one chip, and a second code opens the decoy. AI assistants help me code, and I test every piece by hand.
+I seal chips into glowing resin, wax and fabric so that nobody can tell they are there. The glow charges in daylight and needs no battery. A chip holds the words themselves, readable with no signal, and any NFC phone rewrites it in a minute. A tap can play a voice for people who cannot read a screen. Hiding works because nobody knows to look, so I write the words to mean nothing to anyone but her. AI assistants help me code, and I test every piece by hand.
 
-*Why this answer:* The form asks which skills equip you to carry out the project. It leads with hiding, then the facts a technical reviewer needs, then honesty about AI help.
+*Why this answer:* The form asks which skills equip you to carry out the project. It leads with hiding, then the facts a technical reviewer needs, then why concealment is the protection, then honesty about AI help.
 
 ### Your Role in the Field  (135 words as a form counts them, 136 on the strictest count, limit 150)
 
@@ -187,9 +187,9 @@ https://noblefathercreations.com/portals (the glowing pieces)
 
 *Why this answer:* The first link is described so a reviewer knows what the click gets them.
 
-### AI and Translation Disclosure (how used)  (108 words, no limit)
+### AI and Translation Disclosure (how used)  (101 words, no limit)
 
-Yes. The ideas, the story and the jokes are mine. I worked with Claude to study the call, organise my notes into drafts and cut them to the word limits, then went through every answer and put it in my own words. I also build with AI: Claude helps me code my pages, draft, edit and check my writing, and list possible uses when someone brings me an obstacle. It wrote the note-encryption page with me. I choose, program and test every piece myself. Software's first pass is no substitute for a licensed psychologist. That is exactly why this plan pays human ones and gives them a veto.
+Yes. The ideas, the story and the jokes are mine. I worked with Claude to study the call, organise my notes into drafts and cut them to the word limits, then went through every answer and put it in my own words. I also build with AI: Claude helps me code my pages, draft, edit and check my writing, and list possible uses when someone brings me an obstacle. I choose, program and test every piece myself. Software's first pass is no substitute for a licensed psychologist. That is exactly why this plan pays human ones and gives them a veto.
 
 *Why this answer:* Unchanged. It is specific, it matches the Technical field, and it turns the weakness into the reason for the plan.
 
@@ -216,7 +216,7 @@ Yes. The ideas, the story and the jokes are mine. I worked with Claude to study 
 
 ## Statements the letter now makes that you make true
 
-- **The two-code note.** The Summary, Technical and the page all say a second code opens a decoy. (An earlier draft said a wrong code opens it. That was inaccurate: the page shows "Nothing here" for any code that is not the real or the decoy code, and I have corrected the letter and the page.) The page that does this is on branch `claude/kind-bohr-13zjap` at `workshop/nfcguide/seal.html` and was not deployed when I last checked. Publish it, and seal a real note and a decoy onto one chip. This is the most important item after the upload, because a security-minded reviewer will ask to see it.
+- **The hidden note.** The letter says the safety is that nobody knows the object holds a chip, and that the words are written to mean nothing to anyone but her. The encryption page is no longer mentioned anywhere. Make sure a finished piece really is unremarkable: chip not visible through the resin in daylight, and no logo or wording that hints at it.
 - **"Nobody can tell they are there."** Check one finished piece: the chip should not be visible through the resin in daylight.
 - **"Readable with no signal."** Program one tag with plain words and read it in airplane mode. A small chip holds a few hundred characters, so keep a safety note short or use a larger chip.
 - **A tap that plays a voice.** Program one.
@@ -229,7 +229,6 @@ Yes. The ideas, the story and the jokes are mine. I worked with Claude to study 
 
 | If this isn't done | Change |
 |---|---|
-| The encryption page won't be live soon | Summary: "a note that a second code swaps for a decoy" becomes "a note only her code opens". Technical: "My encryption page seals" becomes "I am finishing an encryption page that seals" |
 | Tracking can't be removed soon | Public benefit: delete "Every page I publish runs with no tracking and no cookies." |
 | The psychologist says no | Delete the last sentence of Traction |
 | The emoji breaks | "I hope you aren't narcissists. (Kidding. Mostly.)" |

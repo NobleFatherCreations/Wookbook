@@ -6,7 +6,7 @@ F=[
 ("Your One-Liner",30,(14,28),"w",
 "I hide rewritable chips in glowing jewellery anyone can program for anything, so someone under another's control wears their way out, and every ordinary piece is their cover."),
 ("Project Summary",200,(120,190),"w",
-"""It is built. Hundreds of glowing pendants and bracelets sit finished on my bench, each with a hidden chip a phone reads with a tap. To whoever searches her bag, it is jewellery. To the woman wearing it, it holds her way out: a safety plan, a number, a note that a second code swaps for a decoy.
+"""It is built. Hundreds of glowing pendants and bracelets sit finished on my bench, each with a hidden chip a phone reads with a tap. To whoever searches her bag, it is jewellery. To the woman wearing it, it holds her way out: a safety plan, a number, a note in words only she understands.
 
 Its owner rewrites it in a minute, so the same piece can hold a recipe or a medical card. A thousand ordinary pieces are already worn, and each is cover for hers.
 
@@ -38,7 +38,7 @@ Q2 (September-November): The campaign opens at MozFest, where people name an obs
 
 Q3 (December-February): Reviewers finish 335 Decoder tactics and the crisis guidance in fifteen books. Five hundred hidden pieces go to shelters, free.
 
-Q4 (March-May): The open kit ships: the reviewed library, the method, the encryption code, a guide to when hiding is the wrong answer, and an honest list of what failed."""),
+Q4 (March-May): The open kit ships: the reviewed library, the method, a guide to when hiding is the wrong answer, and an honest list of what failed."""),
 ("Public benefit",150,(55,135),"w",
 """Beyond the people who carry a piece, anyone can read the library free: books for women recovering, for men in coercive relationships, for children and their guardians, for the adult child of a parent being robbed, and for people facing a coercive workplace, a faith turned into machinery, or a feed that is learning them. Around them sit the Pattern Decoder, twenty-one festival safety guides and the NFC guide.
 
@@ -56,7 +56,7 @@ Third, I designed a piece for each of last year's ten Fellows, uninvited. Arghya
 
 The other eight are at {URL}, with four ideas for Mozilla itself. Please forward it to them."""),
 ("Technical Expertise",100,(40,90),"w",
-"""I seal chips into glowing resin, wax and fabric so that nobody can tell they are there. The glow charges in daylight and needs no battery. A chip holds the words themselves, readable with no signal, and any NFC phone rewrites it in a minute. A tap can play a voice for people who cannot read a screen. My encryption page seals a real note and a decoy onto one chip, and a second code opens the decoy. AI assistants help me code, and I test every piece by hand."""),
+"""I seal chips into glowing resin, wax and fabric so that nobody can tell they are there. The glow charges in daylight and needs no battery. A chip holds the words themselves, readable with no signal, and any NFC phone rewrites it in a minute. A tap can play a voice for people who cannot read a screen. Hiding works because nobody knows to look, so I write the words to mean nothing to anyone but her. AI assistants help me code, and I test every piece by hand."""),
 ("Your Role in the Field",150,(45,135),"w",
 """I turn other people's obstacles into answers they can hold. At the end of the year I am the person people call when they want technology that answers to them: a shelter, a carer, a Fellow, a journalist. Every piece I hand over is an argument you can hold in your hand. I bring a portable studio to cohort gatherings, and when a Fellow asks, I read their tool for the tricks my books teach people to spot. What I take from the cohort is everything a self-taught person cannot learn alone.
 
@@ -83,5 +83,5 @@ https://noblefathercreations.com/nfc (the free 139-recipe NFC guide)
 https://noblefathercreations.com/portals (the glowing pieces)
 [TikTok]"""),
 ("AI and Translation Disclosure (how used)",None,(50,130),"w",
-"""Yes. The ideas, the story and the jokes are mine. I worked with Claude to study the call, organise my notes into drafts and cut them to the word limits, then went through every answer and put it in my own words. I also build with AI: Claude helps me code my pages, draft, edit and check my writing, and list possible uses when someone brings me an obstacle. It wrote the note-encryption page with me. I choose, program and test every piece myself. Software's first pass is no substitute for a licensed psychologist. That is exactly why this plan pays human ones and gives them a veto."""),
+"""Yes. The ideas, the story and the jokes are mine. I worked with Claude to study the call, organise my notes into drafts and cut them to the word limits, then went through every answer and put it in my own words. I also build with AI: Claude helps me code my pages, draft, edit and check my writing, and list possible uses when someone brings me an obstacle. I choose, program and test every piece myself. Software's first pass is no substitute for a licensed psychologist. That is exactly why this plan pays human ones and gives them a veto."""),
 ]

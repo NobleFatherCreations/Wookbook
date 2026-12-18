@@ -64,10 +64,10 @@ fellows = [
  "emlint workshop", ["Today's tutorial", "Your first open issue", "Next community call", "Rewrite this piece"]),
 ("valentina", "Valentina Aguana Villegas", "Auditing open-source investigation tools", "Venezuela and Spain",
  "A security audit of open-source investigation tools, including Bellingcat's Online Investigation Toolkit, with an open security framework and practical safety guidance for investigators.",
- "A sticker inside a notebook cover, holding a sealed note",
- "An investigator crosses a border with an ordinary notebook. Inside the cover is a sticker. With her code, a tap opens a contact and a meeting point, encrypted on the chip itself. With a second code, the same tap opens a harmless note. Nothing leaves the phone, and nothing shows that a second note exists.",
- "This is the idea I would most like her to attack. A tool that asks people to trust it with their safety should be audited by someone who does that for a living before anyone relies on it. The encryption is a single open page of code, small enough to read in one sitting, so it fits inside her framework like any other tool. Whatever she finds, I will publish.",
- "Enter your code", ["The right code opens the real note", "A second code opens a harmless one", "Nothing leaves this phone", "Open code, one page"]),
+ "A sticker inside a notebook cover, holding a short note",
+ "An investigator crosses a border with an ordinary notebook. Inside the cover is a sticker. Written on it, in words only she understands, are a contact and a meeting point. To a border officer it is a notebook. Nobody knows there is anything to scan, so nobody scans it.",
+ "This is the idea I would most like her to attack. Hiding works only while nobody knows to look, and a tool that asks people to trust it with their safety should be tested by someone who does that for a living. Her framework is the right test, and whatever she finds, I will publish.",
+ "Notebook", ["A contact", "A meeting point", "In words only she understands", "Nobody knows to scan it"]),
 ]
 
 moz = [
@@ -302,11 +302,11 @@ page = f'''<!DOCTYPE html>
 <p class="sub">To the woman wearing it, it is her way out. A person who controls someone reads their phone, their messages and their accounts. So I put the help somewhere else.</p>
 <div class="grid">
 <article class="card"><h3>It looks like nothing</h3><p>A glowing pendant, a bracelet, a keychain, a wax seal on a letter. The chip is sealed inside the resin, where nobody can see it or feel it. The piece has no screen, no battery and no light that blinks.</p></article>
-<article class="card"><h3>It carries the way out</h3><p>A safety plan. The number that answers at night. The list of documents to take. Where to go and who is waiting. Plain words sit on the chip itself and open with no signal. The private note opens through one small page, and the guide shows how to clear the history.</p></article>
-<article class="card"><h3>Two codes, one chip</h3><p>The most private note is encrypted on the chip. Her code opens the real note. A second code opens a harmless one, for anyone who makes her open it, and nothing shows that a second note exists. Any other code shows nothing.</p></article>
+<article class="card"><h3>It carries the way out</h3><p>A safety plan. The number that answers at night. The list of documents to take. Where to go and who is waiting. The words sit on the chip itself, so they open with no signal and leave nothing in a browser history.</p></article>
+<article class="card"><h3>Nobody knows to look</h3><p>The strongest protection is that no one knows the object holds anything. A pendant, a statue on a shelf, a bracelet she has worn for years. The note on the chip is written in words that mean nothing to anyone but her.</p></article>
 <article class="card"><h3>It changes when her life does</h3><p>She rewrites it in a minute with any phone she trusts. The plan for leaving becomes the plan for staying safe, then one day a recipe, because she no longer needs a plan.</p></article>
 <article class="card"><h3>Made with the people who wear it</h3><p>The Fellowship year pays survivors, shelter workers and licensed psychologists to shape every piece, and the first five hundred go to shelters free.</p></article>
-<article class="card honest"><h3>When hiding is the wrong answer</h3><p>Some people check everything, and any phone can read an unlocked chip. For some people, carrying one would add danger. That is why the private note is encrypted, why a security expert holds a veto over this work, and why the open kit will say plainly who should not use it.</p></article>
+<article class="card honest"><h3>When hiding is the wrong answer</h3><p>Some people check everything, and any phone can read an unlocked chip. For some people, carrying one would add danger. That is why the words are written so only she understands them, why a security expert holds a veto over this work, and why the open kit will say plainly who should not use it.</p></article>
 </div>
 </div></section>
 
@@ -320,7 +320,7 @@ page = f'''<!DOCTYPE html>
 </div>
 <ol class="steps">
 <li><b>Name the obstacle</b>A person, a shelter, a cafe or a court says what is getting in the way.</li>
-<li><b>Choose what the tap opens</b>The words themselves, a contact, a page, a recorded voice or an encrypted note.</li>
+<li><b>Choose what the tap opens</b>The words themselves, a contact, a page, or a recorded voice.</li>
 <li><b>Hand it over</b>The piece belongs to them from then on.</li>
 </ol>
 <div class="stats">
