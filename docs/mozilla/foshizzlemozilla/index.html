@@ -468,7 +468,7 @@ details{transition:background .2s}details[open]{background:color-mix(in srgb,var
 (function(){
 var f=document.getElementById('film'),v=f&&f.querySelector('video');
 if(v){v.querySelector('source:last-of-type').addEventListener('error',function(){f.remove()})}
-var D=[["A grandmother's recipe", ["Sunday bread, in her handwriting", "Read aloud in her voice"]], ["A way home", ["My name is Walter", "Please call my daughter"]], ["A medical card", ["Allergies and medication", "Who to call first"]], ["A safety plan", ["Where to go tonight", "The number that answers"]], ["A cafe menu", ["Today's soup and allergens", "Changed every morning"]], ["Anything its owner needs", ["No account, no app", "No company in the middle"]]],i=0,s=document.getElementById('demo'),b=document.getElementById('rewrite');
+var D=[["A grandmother's recipe", ["Sunday bread, in her handwriting", "Read aloud in her voice"]], ["A way home", ["My name is Walter", "Please call my daughter"]], ["A medical card", ["Allergies and medication", "Who to call first"]], ["A safety plan", ["Where to go tonight", "The number that answers"]], ["A cafe menu", ["Today's soup and allergens", "Changed every morning"]], ["Anything its owner needs", ["No account, no server", "No company in the middle"]]],i=0,s=document.getElementById('demo'),b=document.getElementById('rewrite');
 function esc(x){var d=document.createElement('div');d.textContent=x;return d.innerHTML}
 b.addEventListener('click',function(){
 i=(i+1)%D.length;s.classList.add('swap');

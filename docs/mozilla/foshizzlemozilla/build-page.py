@@ -232,7 +232,7 @@ demo = [
 ("A medical card", ["Allergies and medication", "Who to call first"]),
 ("A safety plan", ["Where to go tonight", "The number that answers"]),
 ("A cafe menu", ["Today's soup and allergens", "Changed every morning"]),
-("Anything its owner needs", ["No account, no app", "No company in the middle"]),
+("Anything its owner needs", ["No account, no server", "No company in the middle"]),
 ]
 
 def phone(title, rows, tag=None):
