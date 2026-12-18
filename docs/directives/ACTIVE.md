@@ -157,3 +157,6 @@ Follow-up order 49 (owner, 2026-12-17): "Read everything.  Tweak it and ensure i
 
 ## Order 59
 [Attached video c3933b80-v12044gd0000dbbsvrnog65v0v2rtlvg.mov] "Give me a new 2 minute script to film introducing myself.  It's going to pair with this video I've made in the past showing how the items change .  So make the first video say introducing myself with the title for this one saying \"demonstration of how it works\" .  Don't deploy yet until I give you the video for the script your gonna give me"
+
+## Order 60
+"Please type the teleprompter script"
