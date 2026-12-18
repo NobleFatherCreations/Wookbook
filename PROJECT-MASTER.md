@@ -169,8 +169,8 @@ question, and next action by category. This file is the map; `chapters.json`
 
 **Decided:**
 - The gap between cheap and expensive is restraint + intentionality, not
-  more decoration: generous whitespace, a tight 2-font type system with a
-  real scale, one restrained accent color, subtle micro-interactions,
+  more decoration: (WITHDRAWN by the owner, 18 Dec 2026: no house look; see the `redesign` skill) ~~generous space, a tight 2-font type system with a
+  real scale, one accent colour, subtle micro-interactions~~,
   strict grid/alignment, high-quality imagery.
 - Technique: give Claude **named references**, not adjectives ("make it
   look like Stripe/Linear/Apple," not "make it look premium").

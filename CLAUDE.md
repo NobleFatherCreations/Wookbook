@@ -27,23 +27,16 @@ offline-capable — including THE HOUSE nav tab. Never add a CDN `<script>` or
 `<link>` tag. Always inline:
 - Fonts → self-hosted `@font-face` (see `tools/fonts/`), subset/base64 as needed.
 - Icons → inline SVG (see `tools/lucide-icons-lucide/icons/`), never an icon font.
-- Animation → copy CSS keyframes from `tools/animate-css-animate.css/` piecemeal;
-  scroll fades use native `IntersectionObserver`, no library.
+- Animation → native first; locally vendored GSAP, ScrollTrigger, Lenis, Three.js/GLSL allowed (owner, 18 Dec 2026), never a CDN.
 - Reading typography → Tufte CSS principles (`tools/edwardtufte-tufte-css/`).
 
 ## Design standard
 
-Target: press.stripe.com (typography + a title/cover moment per book),
-aeon.co (reading-progress bar, ~60–70 char measure), waitbutwhy.com /
-The Marginalian (a real chapter-index page, a resources hub). Confirm/replace
-these references with the user's own if named later.
+**PERMANENT DESIGN RULE (owner, 18 Dec 2026): Any request to design, redesign, restyle, remake or visually overhaul any site, page or book MUST immediately invoke the `redesign` skill (it lives in the Books repo: `Books/.claude/skills/redesign/SKILL.md`) and advance strictly through `Books/scripts/redesign/rd.py`. Never improvise, never skip steps, and never build past hero mock-ups or polish without owner approval. At a HUMAN GATE, send the pictures and end the turn. No design is called good, done or award-level by anyone but the owner. A reported visual fault uses the fix track of the same skill. There is no house look: older notes that prescribe one are void. Standards and taste: `content/design/OWNER-TASTE.md`. Why: `docs/redesign/ROOT-CAUSES.md`.**
 
-Rules: generous whitespace, max 2 fonts with a dramatic scale, one restrained
-accent only, strict 8px spacing grid, subtle micro-interactions (0.2–0.3s
-hover/scroll easing). Iterate in passes — structure, type, space, motion,
-then a self-critique pass ("what would a $100k agency art director cut?").
-Preserve the dark theme, MOVEMENT labels, numbered chapter cards, and THE
-HOUSE tab across every book.
+The older house-look rules that stood here (fixed reference sites, "max 2 fonts", one accent, keep the dark theme and
+numbered cards) were withdrawn by the owner. The standards now live in the Books repo:
+`Books/.claude/rules/book-design-and-versioning.md` and `Books/content/design/OWNER-TASTE.md`.
 
 ## Book system architecture
 

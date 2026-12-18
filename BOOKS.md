@@ -34,7 +34,7 @@ matters.
 *"The machine that learns you."* 47 chapters, 8 movements. Content: algorithmic
 manipulation, engagement-mechanic design, ad auctions, dark patterns.
 
-**Design status:** already excellent. Self-hosted Fraunces + Public Sans,
+**Design status:** look rejected by the owner (18 Dec 2026); redesign pending (Books repo, skill `redesign`). What is live: Self-hosted Fraunces + Public Sans,
 20 proper `@font-face` rules, own scroll fade-ins (`.fx-reveal`), own
 sticky nav bar, own THE HOUSE tab (was the source of the original leak,
 fix ready in `fixes/loop.html`).
