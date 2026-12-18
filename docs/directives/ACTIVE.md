@@ -163,3 +163,6 @@ Follow-up order 49 (owner, 2026-12-17): "Read everything.  Tweak it and ensure i
 
 ## Order 61
 [Attached intro film bb8e587f-Teleprompter-2026-18-12_00-33-27.mp4] "Here's the intro .  Load both and deploy the final site"
+
+## Note 62
+[Owner pasted the Mozilla confirmation and his submitted LOI as it appeared on the form, submitted 12/18/2026 01:30:50 AM. Saved verbatim-in-substance to docs/mozilla/SUBMITTED-LOI-2026-12-18.md with an audit.]
