@@ -133,3 +133,9 @@ Follow-up order 49 (owner, 2026-12-17): "Read everything.  Tweak it and ensure i
 
 ## Order 51
 "Where the fuck are the nice looking fixes wtf are you doing"
+
+## Order 52
+"Deploy the page"
+
+## Order 53
+"Deploy the hub"
