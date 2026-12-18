@@ -141,7 +141,7 @@ Q4 (March-May): The open kit ships: the reviewed library, the method, a guide to
 
 Beyond carriers: shelter staff get a kit and a reviewed library, journalists and policymakers get a plain-language map of how control works, AI builders get the Decoder as a test, and other makers get every design to copy. The library is free, with books for women recovering, men in coercive relationships, children, the adult child of a parent being robbed, and people facing a coercive workplace, a faith turned into machinery, or a feed that learns them.
 
-Shelters get the hidden pieces free. Any NFC chip works, and it costs cents. Every page I publish runs with no tracking and no cookies. I'd rather be copied than be the only one.
+Shelters get the hidden pieces free. Any NFC chip works, and it costs cents. Every page I publish runs with no analytics and no cookies. I'd rather be copied than be the only one.
 
 Every survivor after me gets a library that licensed professionals have checked. I'm the survivor. They're the experts. Both belong in the room.
 
@@ -159,7 +159,7 @@ The other eight are at https://noblefathercreations.com/foshizzlemozilla, with f
 
 ### Technical Expertise  (90 of 100 words, strictest count)
 
-I seal chips into glowing resin, wax and fabric so nobody can tell they are there. The glow charges in daylight, with no battery. Any NFC phone rewrites a chip in a minute, and a tap can play a voice for people who cannot read a screen. Every book, the Decoder and the guide is one offline file with no dependencies and no tracking. Publishing the method exposes no one: scanning any piece finds a recipe, and her words mean nothing to a stranger. I test every piece by hand.
+I seal chips into glowing resin, wax and fabric so nobody can tell they are there. The glow charges in daylight, with no battery. Any NFC phone rewrites a chip in a minute, and a tap can play a voice for people who cannot read a screen. Every book, the Decoder and the guide is one offline file with no dependencies and no analytics. Publishing the method exposes no one: scanning any piece finds a recipe, and her words mean nothing to a stranger. I test every piece by hand.
 
 ### Your Role in the Field  (136 of 150 words, strictest count)
 
@@ -213,7 +213,7 @@ Yes. The ideas, the story and the jokes are mine. I worked with Claude to study 
 
 | If this isn't true by submission | Change |
 |---|---|
-| Tracking can't be removed | Public benefit: delete "Every page I publish runs with no tracking and no cookies." Technical: delete "and no tracking". |
+| Analytics can't be removed | Public benefit: delete "Every page I publish runs with no analytics and no cookies." Technical: delete "and no analytics". |
 | The page can't be uploaded | Do not submit the link lines. Delete "Yes, that's the real address." and the first and last paragraphs of Experience, and make Builder Profile start with the library. Tell me and I will rewrite those boxes. |
 | The psychologist says no | Delete the last sentence of Traction |
 | You will not keep "one free piece for every piece sold" | What's Next: "A share of every sale pays for free shelter pieces." |

@@ -75,18 +75,18 @@ moz = [
  "Every attendee receives a badge with a chip inside. At a table near the door, they write whatever they want onto it in under a minute: their project, their contact, the session they are running. For three days the badge is their introduction. On the fourth day it is still theirs, and they can rewrite it for the rest of its life.",
  "Conference badges usually send data to an organiser. This one stores nothing anywhere except in the attendee's hand. A festival about who controls technology hands every guest a small working answer."),
 ("A poster that answers back",
- "Mozilla's wildposting already puts arguments on walls. Behind the paper of each poster sits a locked chip. Someone walking past holds up a phone, and the poster answers: the action to take, the story behind the line, or a voice reading it aloud.",
+ "Mozilla's wildposting already puts arguments on walls. Behind the paper of each poster sits a locked chip. Someone walking past holds up a phone, and the poster answers: the action to take, the story behind the line, or a recording of it read aloud.",
  "A QR code can be covered by a fake in seconds and tells everyone it is there. A chip behind the paper is far harder to tamper with, and it turns a wall into a conversation. The stunt becomes a campaign people can act on while they are still standing in front of it."),
 ("A piece for every Fellow",
  "At the July kick-off, each Fellow is handed a piece made for their project. It opens their current work with one tap. As the project moves, they rewrite it themselves. By the end of the year the cohort carries its own living directory in its pockets.",
  "Fellows spend a year explaining difficult work to funders, journalists and strangers. A piece that opens the newest version of that work, with no card to reprint and no link to go stale, is a small daily kindness. I will make them at my own bench and bring the portable studio to every gathering."),
 ("Common Voice at the library desk",
- "A small glowing piece sits on the front desk of a public library. A visitor taps it, and Common Voice opens in the local language. In under a minute they have given a sentence of their voice, with no account to create first.",
+ "A small glowing piece sits on the front desk of a public library. A visitor taps it, and Common Voice opens in the local language. In under a minute they have given a sentence of their voice, with nothing to install.",
  "Common Voice grows when contributing is easy for people who would never go looking for it. Libraries already serve every language in a town. One piece per desk costs less than a cup of coffee and can be repointed to a new language whenever a librarian chooses."),
 ]
 
 uses = [
-("A coat", "It tells whoever finds a man with dementia his name and who to call."),
+("A coat", "It tells whoever finds a man with dementia his first name and who to call, and nothing more."),
 ("A jar", "It says what is inside, out loud, for a neighbour who cannot see the label."),
 ("A care-home door", "It tells the night staff what calms the woman who lives there."),
 ("A cafe table", "It carries today's menu and allergens, changed by the owner each morning."),
@@ -123,6 +123,50 @@ books = [
 ("The Festie Codex", "Festival and field harm reduction.", "wook"),
 ("The Festie Bible", "Twenty-one field guides for the festival world.", "festival"),
 ]
+groups = [
+("If you are living it", "Written for the person inside it, and for the people around them.", [
+ ("The Sovereign Divine Feminine", "Recovery for women, in 42 chapters.", "feminine"),
+ ("The Silence", "For men in coercive relationships.", "silence"),
+ ("Playground Protectors", "For children and their guardians.", "children"),
+ ("The Slow Take", "Elder financial exploitation, for the adult child.", "slowtake"),
+ ("At Will", "The coercive workplace.", "atwill")]),
+("How control works", "The machinery, laid out so it can be seen.", [
+ ("The Fractal", "The architecture of control, 29 sectors wide.", "fractal"),
+ ("The Fracture", "The wealth transfer, with 195 citations.", "fracture"),
+ ("The Loop", "The machine that learns you.", "loop"),
+ ("The Weighing", "How to be right about people.", "scale")]),
+("After, and the other side", "Leaving, repairing, and what faith and shadow have to do with it.", [
+ ("The Long After", "What happens once you have left.", "longafter"),
+ ("The Repair", "For the person on the other side of it.", "repair"),
+ ("The Sacred Divide", "Honor the faith and name the machinery.", "faith"),
+ ("The Root", "Shadow work, guided.", "shadowroot")]),
+("Field guides", "Harm reduction for the festival world.", [
+ ("The Festie Codex", "Festival and field harm reduction.", "wook"),
+ ("The Festie Bible", "Twenty-one field guides for the festival world.", "festival")]),
+]
+work = [
+("The Pattern Decoder", "335 manipulation tactics in plain words, each with a safe next step.", "playbook"),
+("How to Program NFC Tags", "A free guide with 139 recipes. Make your own.", "nfc"),
+("The glowing pieces", "The objects themselves, in resin.", "portals"),
+("The wax seals", "NFC wax seals, pressed by hand.", "press"),
+("The resin work", "Castings with a chip inside.", "resin"),
+("The Listening Room", "Original music, free to play.", "music"),
+]
+quarters = [
+("Q1", "June to August", "Experts first", "I pay survivors, shelter workers, psychologists and a security expert, and give them a veto. The $25,000 pays them and the materials. At the July kick-off, every Fellow gets a piece for their project."),
+("Q2", "September to November", "Into the open", "The campaign opens at MozFest: name an obstacle, leave with a piece you own. A thousand more sit in libraries, cafes and bus shelters for strangers to rewrite."),
+("Q3", "December to February", "Into shelters", "Reviewers finish the 335 Decoder tactics and the crisis guidance in fifteen books. Five hundred hidden pieces go to shelters free, each programmed with the person who will wear it."),
+("Q4", "March to May", "Open kit", "The kit ships: the reviewed library, the method, a guide to when hiding is the wrong answer, and an honest list of what failed."),
+]
+faq = [
+("If the method is public, can't someone just look for it?", "Anyone can scan any object with a phone. That is why the pieces exist in the thousands. Most hold a recipe, a menu or a name, so a scan finds nothing worth finding. The hidden ones carry words that mean nothing to anyone but the wearer. And the open kit includes a guide to when hiding is the wrong answer, because for some people it is."),
+("What if someone checks her phone?", "Nothing about it lives on her phone. There is no app, no account and no message to find. The help sits in an object that looks like jewellery."),
+("Who is it for?", "Everyone, because each owner programs their own piece for their own life. It starts with the people who have the least control: survivors planning to leave, elders being robbed, people with dementia and their carers, teenagers whose feeds are learning them, and the shelters that protect them."),
+("Is it safe? Who has checked it?", "Today, one survivor who writes and makes. That is the honest answer, and it is why the year starts by paying licensed psychologists, shelter workers, survivors and a security expert, and giving them a veto. Until they have checked the work, the books and the Decoder are not professionally reviewed."),
+("How is it paid for?", "A chip costs cents, and any NFC chip works. My craft studio sells custom pieces to cafes, artists, care homes and families who would rather own their tools than rent them, and for every piece it sells, one goes to a shelter free. Sales pay for the library and the free pieces, so the work never waits on another grant. No Fellowship money goes into the studio."),
+("Does this page track me?", "No analytics, no cookies, no accounts, and nothing loaded from anywhere else. My host keeps the standard server logs every web host keeps, and I do not use them to follow anyone."),
+("Who made this page?", "I did. I used Claude to help write the code and tidy the wording. The ideas are mine. Each Fellow idea uses only what the Fellow has published about their project, and no Fellow has asked for it or endorses it."),
+]
 tools = [
 ("The Pattern Decoder", "335 manipulation tactics in plain words, each with a safe next step.", "playbook"),
 ("How to Program NFC Tags", "A free guide with 139 recipes.", "nfc"),
@@ -143,6 +187,12 @@ def phone(title, rows, tag=None):
     t = f'<figcaption><span class="dot" aria-hidden="true"></span>{e(tag)}</figcaption>' if tag else ""
     return f'<figure class="phone"><div class="screen"><p class="k">One tap opens</p><p class="t">{e(title)}</p><ul>{r}</ul></div>{t}</figure>'
 
+def bookcard(t,d,sl): return f'<li><a href="{B}/{sl}"><span class="t">{e(t)}</span><span class="d">{e(d)}</span><span class="go">Read free</span></a></li>'
+def workcard(t,d,sl): return f'<li><a href="{B}/{sl}"><span class="t">{e(t)}</span><span class="d">{e(d)}</span><span class="go">Open</span></a></li>'
+booksec = "".join(f'<div class="grp"><h3>{e(g)}</h3><p class="gs">{e(gs)}</p><ul class="bk">{"".join(bookcard(*b) for b in bs)}</ul></div>' for g,gs,bs in groups)
+worksec = "".join(workcard(*w) for w in work)
+qsec = "".join(f'<article class="card q"><p class="num sm" aria-hidden="true">{e(q)}</p><p class="when">{e(w)}</p><h3>{e(h)}</h3><p>{e(t)}</p></article>' for q,w,h,t in quarters)
+faqsec = "".join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q,a in faq)
 chips = "".join(f'<a href="#{f[0]}">{e(f[1].split()[0])}</a>' for f in fellows)
 panels = "".join(f'''<article class="fellow" id="{i}">
 <div class="txt">
@@ -253,6 +303,26 @@ h4.h{font-size:21px;font-weight:600;margin:48px 0 8px}
 footer{padding:64px 0 96px;color:var(--soft);font-size:15px;border-top:1px solid var(--line)}
 footer p{margin:0 0 8px;max-width:44em}
 footer .big{font-size:clamp(24px,3.4vw,32px);line-height:1.25;color:var(--ink);font-weight:600;letter-spacing:-.015em;margin-bottom:24px;max-width:24em}
+.btnrow{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 0}
+.b{display:inline-flex;align-items:center;min-height:48px;padding:12px 24px;border-radius:980px;font-size:17px;font-weight:500;background:#0a7d5a;color:#fff;transition:background .2s,transform .2s}
+.b:hover{background:#0c8f67;text-decoration:none}.b:active{transform:scale(.97)}
+.b.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}.b.alt:hover{background:var(--alt)}
+.kick{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);margin:0 0 12px}
+.q .when{font-size:13px;color:var(--soft);margin:0 0 8px}
+details{border-top:1px solid var(--line);padding:0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font-size:19px;font-weight:600;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:28px;font-weight:300;color:var(--acc);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 24px;max-width:42em;color:var(--soft)}
+.mt{margin-top:32px}.grp{margin:0 0 56px}.grp h3{font-size:28px;letter-spacing:-.015em;font-weight:600;margin:0 0 4px}.gs{margin:0 0 20px;color:var(--soft)}
+.bk,.wk{list-style:none;margin:0;padding:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.bk a,.wk a{display:flex;flex-direction:column;height:100%;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;color:var(--ink);transition:transform .25s ease,border-color .25s ease}
+.bk a:hover,.wk a:hover{transform:translateY(-3px);border-color:var(--acc);text-decoration:none}
+.bk .t,.wk .t{font-size:19px;font-weight:600;line-height:1.25;margin-bottom:6px}
+.bk .d,.wk .d{color:var(--soft);font-size:15px;flex:1}
+.go{margin-top:16px;font-size:14px;font-weight:600;color:var(--acc)}.go::after{content:" \\2192"}
 .rise{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
 .rise.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.rise{opacity:1;transform:none}}
@@ -260,6 +330,14 @@ footer .big{font-size:clamp(24px,3.4vw,32px);line-height:1.25;color:var(--ink);f
 @media (max-width:600px){nav b{display:none}nav .wrap{gap:12px;justify-content:space-between}header{padding:56px 0 64px}section{padding:64px 0}.card{padding:24px}.sub{font-size:19px;margin-bottom:32px}}
 '''
 
+VIDEO = False  # set True once intro.mp4 is uploaded beside the page
+FILMSEC = f'''<section class="film" id="film"><div class="wrap">
+<video controls playsinline preload="metadata" aria-label="A short introduction from Shae Stovell">
+<source src="{B}/foshizzlemozilla/intro.mp4" type="video/mp4">
+<source src="intro.mp4" type="video/mp4">
+</video>
+<p class="cap">A short hello, and one piece rewritten on camera in a single take.</p>
+</div></section>''' if VIDEO else ""
 d0 = demo[0]
 page = f'''<!DOCTYPE html>
 <html lang="en">
@@ -272,7 +350,7 @@ page = f'''<!DOCTYPE html>
 <style>{CSS}</style>
 </head>
 <body>
-<nav aria-label="Sections"><div class="wrap"><b>Noble Father Creations</b><a href="#hidden">Hidden</a><a href="#built">Built</a><a href="#potential">Potential</a><a href="#fellows">Fellows</a><a href="#mozilla">Mozilla</a><a href="#library">Library</a></div></nav>
+<nav aria-label="Sections"><div class="wrap"><b><a href="{B}">Noble Father Creations</a></b><a href="#hidden">Hidden</a><a href="#year">The year</a><a href="#fellows">Fellows</a><a href="#mozilla">Mozilla</a><a href="#library">Books</a><a href="{B}">Home</a></div></nav>
 
 <header><div class="wrap hero">
 <div>
@@ -280,6 +358,7 @@ page = f'''<!DOCTYPE html>
 <h1>Hidden in plain sight.</h1>
 <p class="lede">I hide a rewritable chip inside glowing jewellery and everyday objects. It carries whatever its owner needs and changes whenever they say. <strong>For someone living under another person's control, it carries the way out.</strong></p>
 <p class="aside">Yes, this is the real address. Below: the pieces, an idea for each 2026 Fellow, four for Mozilla, and a free library.</p>
+<div class="btnrow"><a class="b" href="#fellows">See the ten ideas</a><a class="b alt" href="#library">Read the free books</a></div>
 </div>
 <div class="demo">
 <div class="orb" aria-hidden="true"></div>
@@ -289,20 +368,14 @@ page = f'''<!DOCTYPE html>
 </div>
 </div></header>
 
-<section class="film" id="film"><div class="wrap">
-<video controls playsinline preload="metadata" aria-label="A short introduction from Shae Stovell">
-<source src="{B}/foshizzlemozilla/intro.mp4" type="video/mp4">
-<source src="intro.mp4" type="video/mp4">
-</video>
-<p class="cap">A short hello, and one piece rewritten on camera in a single take.</p>
-</div></section>
+{FILMSEC}
 
 <section class="dark" id="hidden"><div class="wrap">
 <h2>To whoever searches her bag, it is jewellery.</h2>
 <p class="sub">To the woman wearing it, it is her way out. A person who controls someone reads their phone, their messages and their accounts. So I put the help somewhere else.</p>
 <div class="grid">
 <article class="card"><h3>It looks like nothing</h3><p>A glowing pendant, a bracelet, a keychain, a wax seal on a letter. The chip is sealed inside the resin, where nobody can see it or feel it. The piece has no screen, no battery and no light that blinks.</p></article>
-<article class="card"><h3>It carries the way out</h3><p>A safety plan. The number that answers at night. The list of documents to take. Where to go and who is waiting. The words sit on the chip itself, so they open with no signal and leave nothing in a browser history.</p></article>
+<article class="card"><h3>It carries the way out</h3><p>A safety plan. The number that answers at night. The list of documents to take. Where to go and who is waiting. Plain words sit on the chip itself, so an NFC reader shows them with no signal. A link would need a connection, so the safety words stay as words.</p></article>
 <article class="card"><h3>Nobody knows to look</h3><p>The strongest protection is that no one knows the object holds anything. A pendant, a statue on a shelf, a bracelet she has worn for years. The note on the chip is written in words that mean nothing to anyone but her.</p></article>
 <article class="card"><h3>It changes when her life does</h3><p>She rewrites it in a minute with any phone she trusts. The plan for leaving becomes the plan for staying safe, then one day a recipe, because she no longer needs a plan.</p></article>
 <article class="card"><h3>Made with the people who wear it</h3><p>The Fellowship year pays survivors, shelter workers and licensed psychologists to shape every piece, and the first five hundred go to shelters free.</p></article>
@@ -320,7 +393,7 @@ page = f'''<!DOCTYPE html>
 </div>
 <ol class="steps">
 <li><b>Name the obstacle</b>A person, a shelter, a cafe or a court says what is getting in the way.</li>
-<li><b>Choose what the tap opens</b>The words themselves, a contact, a page, or a recorded voice.</li>
+<li><b>Choose what the tap opens</b>The words themselves, a contact, a page, or a link to a recording.</li>
 <li><b>Hand it over</b>The piece belongs to them from then on.</li>
 </ol>
 <div class="stats">
@@ -329,7 +402,7 @@ page = f'''<!DOCTYPE html>
 <div><b>15</b><span>free books on how control works</span></div>
 <div><b>335</b><span>manipulation tactics decoded</span></div>
 <div><b>139</b><span>free NFC recipes</span></div>
-<div><b>0</b><span>trackers, cookies or accounts</span></div>
+<div><b>0</b><span>analytics, cookies or accounts</span></div>
 </div>
 </div></section>
 
@@ -337,6 +410,14 @@ page = f'''<!DOCTYPE html>
 <h2>One chip. No end of uses.</h2>
 <p class="sub">The piece that hides a safety plan is the same piece that does all of these. Each owner programs it for their own life, which is why it is for everyone.</p>
 <ul class="uses">{usec}</ul>
+</div></section>
+
+<section class="dark" id="year"><div class="wrap">
+<p class="kick">The plan</p>
+<h2>The year, quarter by quarter.</h2>
+<p class="sub">It already exists. The year adds experts and the public. Nobody funds this yet: it is too physical for technology funders and too technical for shelter funders.</p>
+<div class="grid two">{qsec}</div>
+<div class="btnrow"><a class="b" href="#questions">The hard questions</a><a class="b alt" href="{B}/nfc">See how a piece is made</a></div>
 </div></section>
 
 <section class="alt" id="fellows"><div class="wrap">
@@ -353,18 +434,28 @@ page = f'''<!DOCTYPE html>
 <div class="grid two">{mozc}</div>
 </div></section>
 
+<section id="questions"><div class="wrap">
+<p class="kick">Before you ask</p>
+<h2>The hard questions.</h2>
+<p class="sub">The ones I would ask, answered straight.</p>
+{faqsec}
+</div></section>
+
 <section class="alt" id="library"><div class="wrap">
-<h2>The free library</h2>
-<p class="sub">I wrote these after surviving narcissistic abuse. The pieces hand control back. The books show people who took it. Every one is free to read, with no login.</p>
-<ul class="list">{bl}</ul>
-<h4 class="h">Tools</h4>
-<ul class="list">{tl}</ul>
+<p class="kick">What I have built</p>
+<h2>Fifteen books, all free.</h2>
+<p class="sub">I wrote these after surviving narcissistic abuse. The books show people who controls them. The pieces hand control back. Every one is free to read, with no login and no tracking.</p>
+{booksec}
+<h2 class="mt">The tools and the workshop.</h2>
+<p class="sub">Free to use, and free to learn from.</p>
+<ul class="wk">{worksec}</ul>
+<div class="btnrow"><a class="b" href="{B}">Everything, on the home page</a></div>
 </div></section>
 
 <footer id="about"><div class="wrap">
 <p class="big">I'm Shae Stovell. I made all of this alone, and I would rather not keep doing it alone.</p>
 <p>Noble Father Creations is one person in small-town Wisconsin: a single father of four who writes free books about manipulation and makes objects that answer only to their owner.</p>
-<p>This page and every page on my site use no tracking and no cookies. <a href="{B}">noblefathercreations.com</a></p>
+<p>This page uses no analytics and no cookies, and loads nothing from anywhere else. <a href="{B}">noblefathercreations.com</a></p>
 </div></footer>
 <script>
 (function(){{

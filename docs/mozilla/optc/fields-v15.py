@@ -42,7 +42,7 @@ Q4 (March-May): The open kit ships: the reviewed library, the method, a guide to
 ("Public benefit",150,(55,135),"w",
 """Beyond carriers: shelter staff get a kit and a reviewed library, journalists and policymakers get a plain-language map of how control works, AI builders get the Decoder as a test, and other makers get every design to copy. The library is free, with books for women recovering, men in coercive relationships, children, the adult child of a parent being robbed, and people facing a coercive workplace, a faith turned into machinery, or a feed that learns them.
 
-Shelters get the hidden pieces free. Any NFC chip works, and it costs cents. Every page I publish runs with no tracking and no cookies. I'd rather be copied than be the only one.
+Shelters get the hidden pieces free. Any NFC chip works, and it costs cents. Every page I publish runs with no analytics and no cookies. I'd rather be copied than be the only one.
 
 Every survivor after me gets a library that licensed professionals have checked. I'm the survivor. They're the experts. Both belong in the room."""),
 ("Most Relevant Professional Experience",150,(45,135),"w",
@@ -56,7 +56,7 @@ Third, I designed a piece for each of last year's ten Fellows, uninvited. Arghya
 
 The other eight are at {URL}, with four ideas for Mozilla itself. Please forward it to them."""),
 ("Technical Expertise",100,(40,90),"w",
-"""I seal chips into glowing resin, wax and fabric so nobody can tell they are there. The glow charges in daylight, with no battery. Any NFC phone rewrites a chip in a minute, and a tap can play a voice for people who cannot read a screen. Every book, the Decoder and the guide is one offline file with no dependencies and no tracking. Publishing the method exposes no one: scanning any piece finds a recipe, and her words mean nothing to a stranger. I test every piece by hand."""),
+"""I seal chips into glowing resin, wax and fabric so nobody can tell they are there. The glow charges in daylight, with no battery. Any NFC phone rewrites a chip in a minute, and a tap can play a voice for people who cannot read a screen. Every book, the Decoder and the guide is one offline file with no dependencies and no analytics. Publishing the method exposes no one: scanning any piece finds a recipe, and her words mean nothing to a stranger. I test every piece by hand."""),
 ("Your Role in the Field",150,(45,135),"w",
 """I turn other people's obstacles into answers they can hold. At the end of the year I am the person people call when they want technology that answers to them: a shelter, a carer, a Fellow, a journalist. Every piece I hand over is an argument you can hold in your hand. I bring a portable studio to cohort gatherings, and when a Fellow asks, I read their tool for the tricks my books teach people to spot. What I take from the cohort is everything a self-taught person cannot learn alone.
 
