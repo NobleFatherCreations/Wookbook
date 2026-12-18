@@ -148,3 +148,6 @@ Follow-up order 49 (owner, 2026-12-17): "Read everything.  Tweak it and ensure i
 
 ## Order 56
 "Now - seeing as your not using your own reasoning to find the bigger picture value and hidden value yourself, find a way to start doing so.  Give me that versions optimized LOI so I can submit it with the best possible outcome.  Audit it as someone who would be in charge of reading it.  All reflections you come up with should be reflected in the new Mozilla page and final LOI draft"
+
+## Order 57
+"Last time - find the hidden potential in what I do with nfc and books - and refine every aspect and detail of the LOI - and what the webpage says.  Do not use any of my wants - use your entire potential to make this LOI and page I link in letter the best powerful statement and showing of potential of what I can do"

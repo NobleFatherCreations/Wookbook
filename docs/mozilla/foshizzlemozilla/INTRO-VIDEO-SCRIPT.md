@@ -10,10 +10,10 @@ Film it on your phone, sideways, in one room with good light. Say it in your own
 **[0:12 to 0:35] Close on the pendant, tap it with your phone**
 "This looks like jewellery. Because it is. But there's a chip inside. I tap it with my phone and it opens whatever I put there. Watch. I'll change it now."
 *(Rewrite it on camera in one unbroken take: type a new line, hold the phone to it, tap again to show the new text.)*
-"Done. A minute, no app, no account. Whoever owns it decides what it says."
+"Done. A minute, a free app, no account. Whoever owns it decides what it says."
 
 **[0:35 to 1:00] Face to camera**
-"I built these for people being controlled by someone else. Anyone searching her bag sees a pendant. She sees her way out: a safety plan, a number, a note only she can read. I know this because I survived it, and I wrote fifteen books on it."
+"Most privacy tools assume the attacker is far away. I built these for when the attacker lives with you. Anyone searching her bag sees a pendant. She sees her way out: a safety plan, a number, a note only she can read. I know this because I survived it, and I wrote fifteen books on it."
 
 **[1:00 to 1:30] Screen recording of the page, scroll the Fellow notes**
 "Before I applied, I read what each of last year's ten Fellows is building, and I wrote each of them a note about how a hidden chip could help. Arghya, a desk plate that holds a court's plain-language guide. Violeta, a costume chip that carries a community's licence terms. Nobody asked me to. It's all on this page."
